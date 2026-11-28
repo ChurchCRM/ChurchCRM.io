@@ -4,6 +4,8 @@ Official marketing website for [ChurchCRM](https://churchcrm.io/?utm_source=gith
 
 ## Content strategy
 
+Use the [editorial claim-review checklist](EDITORIAL-CHECKLIST.md) before publishing or updating site copy.
+
 This repository implements the approved ChurchCRM marketing strategy. Keep public copy outcome-first: show how ChurchCRM helps churches organize people, groups, events, attendance, giving, volunteers, and related workflows before introducing implementation details. Product claims must be verified against the current CRM application, documentation, and releases.
 
 ## Repository responsibility
@@ -101,10 +103,6 @@ ChurchCRM.io/
 - Never future-date a post. Hugo skips it, and nothing rebuilds the site when that date arrives. `node scripts/check-blog-listing.mjs` (run in CI after `hugo --minify`) fails if a published post is missing from `/blog/`.
 - After merge, check that the deploy run passed and the post appears on `https://churchcrm.io/blog/`. Pages caches HTML for up to 10 minutes, so hard-refresh first.
 
-## Testimonials
-
-Follow the [testimonial permission and publishing guide](docs/testimonials.md) before adding or reusing a quote.
-
 ## Localization
 
 - Site UI strings are in `i18n/*.toml`; translate keys there for each language (use the `i18n/{lang}.toml` files).
@@ -131,3 +129,5 @@ Push to `master` triggers the GitHub Actions workflow which:
 2. Deploys to GitHub Pages
 
 The live site is at [churchcrm.io](https://churchcrm.io/?utm_source=github&utm_medium=referral&utm_campaign=github_content&utm_content=website_readme_live_site).
+## Testimonials
+Follow the [testimonial permission and publishing guide](docs/testimonials.md) before adding or reusing a quote.

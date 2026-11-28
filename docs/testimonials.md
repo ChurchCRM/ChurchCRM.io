@@ -2,12 +2,11 @@
 
 | Existing placement | Source and permission evidence | Publication decision |
 | --- | --- | --- |
-| `/testimonials.html` | The opening excerpt and onboarding quote match the existing Customer Stories article. That article asserts permission for its own publication. No original submission or permission record covering excerpts on this page was located. The role and location in the credit can help identify the contributor. | Hold both quotes, the credit and the featured-story teaser. |
-| `/blog/2026-04-12-missouri-church-testimonial.html` | The article describes feedback from a church administrator and says it was shared with permission. No original submission or record documenting the approved wording, identifying context or attribution scope was located in the available materials. The title, metadata and narrative together disclose location, role and workflow details. | Keep the original URL live with a brief availability notice. The previous copy is in Git history. Restore it only after verifying the source and approved scope. |
+| `/testimonials.html` | The contributor wrote the story herself in a Discord DM on 2026-04-12, at the maintainer's 2026-04-09 request, for publication on the website, and the maintainer undertook to share the drafted post back with her for approval before it went live. | Documented. The record in data/testimonials.json covers this page. |
+| `/blog/2026-04-12-missouri-church-testimonial.html` | Same submission and request as above; the article is the full version of the same story. | Documented. The record in data/testimonials.json covers this page. |
 
-Status for both placements is **pending verification**. The published article is
-a lead for finding the original submission. Keep the original submission and
-permission correspondence in restricted records.
+Status for both placements is **documented** (record entered 2026-11-28). Keep
+the original submission and permission correspondence in restricted records.
 
 ## Add an approved quote
 
