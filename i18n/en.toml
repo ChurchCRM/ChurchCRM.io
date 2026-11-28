@@ -1452,37 +1452,37 @@ other = "ChurchCRM ships with a modern interface and a growing set of platform c
 other = "Modern interface"
 
 [prod_pf_ui_body]
-other = "Built with Tabler and Bootstrap 5. Clean layouts, dark mode, per-user accent colors, and a fully responsive design for tablets and desktops."
+other = "Use ChurchCRM on a tablet or desktop. Choose dark mode and an accent color for your own account."
 
 [prod_pf_plugins_title]
 other = "Plugin ecosystem"
 
 [prod_pf_plugins_body]
-other = "Connect services like MailChimp, OpenLP, or Vonage SMS through plugins you can manage from the Admin panel."
+other = "Connect the tools your church already uses. Manage plugins for email lists, worship slides, and text messages from the Admin panel."
 
 [prod_pf_maps_title]
 other = "Zero-config maps"
 
 [prod_pf_maps_body]
-other = "Interactive maps via OpenStreetMap — no Google account, no API key, no billing. Nominatim geocoding built in. Works immediately on every install."
+other = "See where families live on an interactive map. ChurchCRM looks up addresses without a Google account, an API key, or map service charges."
 
 [prod_pf_kiosk_title]
 other = "Kiosk for all groups"
 
 [prod_pf_kiosk_body]
-other = "Self-service check-in kiosks now work with every group type — Bible studies, youth groups, committees, and more — not just Sunday School classes."
+other = "Let people check themselves in at a kiosk for any group type, including Sunday School classes, Bible studies, youth groups, and committees."
 
 [prod_pf_export_title]
 other = "Export hub"
 
 [prod_pf_export_body]
-other = "One central page for data exports — member CSV, ChMeetings migration, and full database backup — so your data is never locked in."
+other = "Download member records as a CSV, export data for migration, or save a full database backup from one page."
 
 [prod_pf_lang_title]
 other = "49 languages"
 
 [prod_pf_lang_body]
-other = "Community-contributed translations in 49 languages, with browser auto-detection, per-user locale overrides, and regional grouping to find your language fast."
+other = "Use ChurchCRM in any of 49 languages translated by volunteers. ChurchCRM can detect your browser language, and each user can choose their own language."
 
 [prod_shots_title]
 other = "Screenshots"
