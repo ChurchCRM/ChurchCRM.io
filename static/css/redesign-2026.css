@@ -1,6 +1,6 @@
 /* =========================================================================
    ChurchCRM.io — 2026 "Open Source Editorial" visual layer
-   Loaded AFTER Bootstrap / Webpixels / styles.css so it wins the cascade.
+   Loaded AFTER Bootstrap / styles.css so it wins the cascade.
    Scope: pages that opt in with <body class="ed"> (home, demo, install,
    plus the global nav + footer).
    ========================================================================= */
@@ -40,6 +40,8 @@ body.ed {
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
 }
+
+:where(body.ed) p { margin-bottom: 0; }
 
 body.ed h1, body.ed h2, body.ed h3, body.ed h4, body.ed h5, body.ed h6 {
     font-family: var(--font-display);
@@ -187,6 +189,11 @@ body.ed .ed-blue p, body.ed .ed-blue .ed-value-grid p { color: var(--paper); }
 .ed-hero--install .ed-display { font-size: clamp(40px, 4.25vw, 64px); }
 .ed-hero--install .ed-eyebrow { margin-bottom: 12px; }
 .ed-hero--install .ed-lead { margin-top: 16px; max-width: 90ch; }
+@media (min-width: 1200px) {
+    .ed-hero--install .ed-display { font-size: 72px; }
+    .ed-hero--install .ed-lead { max-width: 78ch; font-size: 17px; line-height: 1.45; }
+    .ed-hero--install #approaches > .ed-meta { max-width: 90ch; }
+}
 .ed-hero--install #approaches { margin-top: 32px; }
 .ed-hero--install #approaches .ed-h2 { font-size: clamp(26px, 2.6vw, 34px); }
 .ed-hero .ed-stats { margin-top: clamp(32px, 4vw, 56px); }
@@ -275,7 +282,7 @@ body.ed .ed-blue p, body.ed .ed-blue .ed-value-grid p { color: var(--paper); }
 
 /* ---- device / category toggles (screenshots gallery) ------------------ */
 .ed-device-toggle { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: 999px; background: var(--tint); border: 1px solid rgba(21, 25, 30, 0.1); }
-.ed-device-toggle-btn { border: none; background: transparent; padding: 8px 20px; border-radius: 999px; font-size: 16px; font-weight: 500; color: var(--ink); cursor: pointer; transition: background 0.15s, color 0.15s; white-space: nowrap; }
+.ed-device-toggle-btn { border: none; background: transparent; min-height: 44px; padding: 10px 20px; border-radius: 999px; font-size: 16px; font-weight: 500; color: var(--ink); cursor: pointer; transition: background 0.15s, color 0.15s; white-space: nowrap; }
 .ed-device-toggle-btn:hover { color: var(--ink); }
 .ed-device-toggle-btn.active { background: var(--primary-2026); color: var(--paper); }
 
@@ -391,12 +398,33 @@ body.ed .ed-blue p, body.ed .ed-blue .ed-value-grid p { color: var(--paper); }
 
 /* ---- navbar (2026) ---------------------------------------------------- */
 .navbar.ed-nav {
+    --bs-navbar-padding-x: 1rem;
+    --bs-navbar-padding-y: 0.75rem;
+    --bs-navbar-brand-padding-y: 0.121875rem;
+    --bs-navbar-toggler-padding-x: 0.375rem;
+    --bs-navbar-toggler-border-radius: 0.75rem;
+    --bs-navbar-toggler-border-color: transparent;
     background: rgba(250, 248, 245, 0.88);
     -webkit-backdrop-filter: blur(14px);
     backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--rule-soft);
     box-shadow: none;
 }
+.ed-nav-links { padding-block: 1rem; }
+.ed-nav .dropdown-menu {
+    --bs-dropdown-padding-x: 0.5rem;
+    --bs-dropdown-font-size: 0.875rem;
+    --bs-dropdown-color: #525252;
+    --bs-dropdown-link-color: #525252;
+    --bs-dropdown-border-radius: 1rem;
+    --bs-dropdown-item-padding-x: 0.75rem;
+    --bs-dropdown-item-padding-y: 0.5rem;
+    --bs-dropdown-link-hover-bg: #f5f5f5;
+    --bs-dropdown-link-active-bg: #f5f5f5;
+    --bs-dropdown-link-active-color: #171717;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+.ed-nav .dropdown-item { border-radius: 0.75rem; }
 .ed-nav .navbar-brand { font-family: var(--font-ui); }
 .ed-nav .nav-link { font-family: var(--font-ui); font-size: 16px; color: var(--muted-2026) !important; font-weight: 500; }
 .ed-nav .nav-link:hover, .ed-nav .nav-link.active { color: var(--ink) !important; }
@@ -414,11 +442,26 @@ body.ed .ed-blue p, body.ed .ed-blue .ed-value-grid p { color: var(--paper); }
     .ed-nav .navbar-brand img { width: 144px; }
 }
 @media (max-width: 360px) { .ed-nav .navbar-brand img { width: 128px; } }
+@media (max-width: 991.98px) {
+    .ed-nav .nav-link { padding-block: 0.325rem; }
+    .ed-nav .ed-nav-ctas { margin-top: 0.75rem; }
+}
 @media (min-width: 992px) {
+    .ed-nav-links { padding-block: 0; }
     .ed-nav .nav-link, .ed-nav .ed-nav-ctas a { white-space: nowrap; }
 }
 
-/* ---- footer: left as the original Bootstrap footer (opted out) ------- */
+/* ---- shared navigation and footer ------------------------------------ */
+.ed-nav > .container-xl, .ed-footer > .container-xl { max-width: 1280px; padding-inline: 1rem; }
+.ed-footer { padding: 4rem 0 1.5rem; background-color: #171717; font-size: 0.875rem; }
+.ed-footer h6 { font-size: 0.875rem; line-height: 1.3; margin-bottom: 0.75rem; }
+.ed-footer-divider { margin-top: 4rem; }
+body.ed .ed-footer-space { margin-bottom: 1.25rem; }
+.ed-footer-end { --bs-gutter-x: 1rem; padding-bottom: 1.25rem; }
+.ed-footer-follow { margin-top: 0.75rem; }
+@media (min-width: 768px) { .ed-footer-follow { margin-top: 0; } }
+.ed-footer .text-opacity-100-hover:hover { --bs-text-opacity: 1; }
+.social-icon { vertical-align: -0.125em; }
 body.ed footer :is(h1, h2, h3, h4, h5, h6) { font-family: inherit; font-weight: 600; }
 body.ed footer a.text-white { color: var(--paper); }
 body.ed footer a:not([class*="btn-"]) { color: var(--paper); }
@@ -429,11 +472,11 @@ body.ed .ed-fab {
     position: fixed; bottom: 22px; z-index: 1030;
     display: inline-flex; align-items: center; gap: 7px;
     font-family: var(--font-ui); font-size: 13.5px; font-weight: 500; line-height: 1;
-    padding: 11px 18px; border-radius: 7px;
+    min-height: 44px; padding: 14px 18px; border-radius: 7px;
     border: 1px solid transparent; text-decoration: none;
     box-shadow: 0 10px 30px -12px rgba(21, 25, 30, 0.45);
 }
-body.ed .ed-fab .bi { font-size: 15px; }
+body.ed .ed-fab .social-icon { font-size: 15px; }
 body.ed .ed-fab--help { inset-inline-end: 22px; background: var(--ink); color: var(--paper); }
 body.ed .ed-fab--help:hover { background: #000; color: var(--paper); }
 
@@ -473,7 +516,7 @@ body.ed .ed-fab--help:hover { background: #000; color: var(--paper); }
 }
 
 /* =========================================================================
-   BOOTSTRAP / WEBPIXELS BRIDGE
+   BOOTSTRAP BRIDGE
    Pulls the pages still built on the old utility markup (faq, product,
    connect, blog, tag pages, generic markdown pages) onto the 2026 palette
    and type without rewriting every template. Scoped to body.ed (global).

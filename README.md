@@ -118,7 +118,7 @@ ChurchCRM.io/
 
 ## Screenshots
 
-Screenshots come from the CDN. The `/screenshots/` page and the main pages read the captures and `manifest.json` from `params.cdnBase` (`https://cdn.churchcrm.io`) at build time, so new captures appear on the next build. Nothing is copied into this repo. Blog images still live in `static/images/`.
+Screenshots come from the CDN. The `/screenshots/` page and the main pages read the captures and `manifest.json` from `params.cdnBase` (`https://cdn.churchcrm.io`) at build time, so new captures appear on the next build. Nothing is copied into this repo. Blog artwork is the website's own and lives in `static/images/blogs/`.
 
 ## Deployment
 
