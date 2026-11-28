@@ -1,6 +1,6 @@
 ---
 title: "Démo en direct"
-description: "Découvrez ChurchCRM en action avec notre démo en direct. Aucune configuration requise et les données sont réinitialisées chaque jour."
+description: "Softaculous crée une démo privée et temporaire pour chaque visiteur."
 date: "2026-03-16"
 lastmod: "2026-03-16"
 layout: demo

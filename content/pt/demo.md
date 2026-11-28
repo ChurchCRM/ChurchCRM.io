@@ -1,6 +1,6 @@
 ---
 title: "Demonstração ao vivo"
-description: "Explore o ChurchCRM em ação com nossa demonstração ao vivo. Não requer configuração e os dados são redefinidos diariamente."
+description: "O Softaculous cria uma demonstração privada e temporária para cada visitante."
 date: "2026-03-16"
 lastmod: "2026-03-16"
 layout: demo

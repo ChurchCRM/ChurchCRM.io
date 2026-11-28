@@ -35,7 +35,7 @@
     {{- $shots = merge $shots (dict .name .) -}}
   {{- end -}}
 {{- end -}}
-{{- $posters := dict "kiosk-child-checkin-checkout" "kiosk-guest-checked-in" "kiosk-guest-register" "kiosk-guest-form" "volunteer-staff-sunday" "volunteer-occurrence-staffing" "find-neighbors-search" "people-map-find-neighbors" "setup-demo-dashboards" "dashboard-hero" -}}
+{{- $posters := dict "kiosk-child-checkin-checkout" "kiosk-guest-checked-in" "kiosk-guest-register" "kiosk-guest-form" "find-neighbors-search" "people-map-find-neighbors" "setup-demo-dashboards" "dashboard-hero" -}}
 
 <!-- ============ HERO ============ -->
 <section class="ed-container" style="padding-block: clamp(56px,8vw,120px) clamp(32px,4vw,48px)">
@@ -85,30 +85,6 @@
         &nbsp;&middot;&nbsp;
         <a href="{{ $demo }}" class="ed-textlink">{{ i18n "workflows_demo_link" }}</a>
     </p>
-</section>
-
-<!-- ============ VOLUNTEERS ============ -->
-<section class="ed-section ed-section--tint">
-    <div class="ed-container">
-        <div class="ed-two-up ed-two-up--40-60">
-            <div>
-                <h2 class="ed-h2">{{ i18n "workflows_volunteers_title" }}</h2>
-                <p class="ed-body" style="margin-top:24px;max-width:460px">{{ i18n "workflows_volunteers_body" }}</p>
-                <a href="{{ $shotsPage }}" class="ed-textlink">{{ i18n "workflows_screenshots_link" }}</a>
-            </div>
-            {{- with index $videos "volunteer-staff-sunday" }}
-            <figure style="margin:0">
-                <div class="ed-shot">
-                    <video class="ed-shot-video" width="100%" height="auto" controls preload="none"{{ with index $shots (index $posters "volunteer-staff-sunday") }} poster="{{ printf "%s/%s" $cdn .relativePath }}"{{ end }}>
-                        <source src="{{ printf "%s/%s" $cdn .relativePath }}" type="video/webm">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
-                <figcaption class="ed-meta" style="margin-top:12px">{{ i18n "workflows_volunteers_caption" }}</figcaption>
-            </figure>
-            {{- end }}
-        </div>
-    </div>
 </section>
 
 <!-- ============ PEOPLE AND FAMILIES ============ -->

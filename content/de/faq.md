@@ -6,41 +6,21 @@ lastmod: "2026-03-16"
 layout: faq
 faqs:
   - q: "Ist ChurchCRM wirklich kostenlos und Open Source?"
-    a: "Ja. ChurchCRM ist zu 100% kostenlos und Open Source, ohne Lizenzgebühren."
+    a: >-
+      ChurchCRM ist freie Open-Source-Software unter der MIT-Lizenz, ohne Lizenz- oder Abogebühren.
+
   - q: "Brauche ich einen eigenen Server, oder kann ich ChurchCRM auf meinem lokalen Computer installieren?"
     a: >-
-      ChurchCRM bietet kein eigenes Hosting an — es gibt keinen Cloud-Dienst oder verwalteten
-      Server des Projekts, bei dem man sich anmelden könnte. Sie sind selbst dafür verantwortlich,
-      eine Umgebung für die Software bereitzustellen. ChurchCRM unterstützt ausschließlich den
-      LAMP-Stack (Linux, Apache, MySQL, PHP) und muss daher in einer Linux-Umgebung betrieben
-      werden. Wenn Sie keinen Server haben, stehen Ihnen trotzdem zwei praktische Optionen zur
-      Verfügung.
-
-
-      **Shared Hosting (für die meisten Gemeinden empfohlen):** Ein Shared-Hosting-Konto bei
-      einem gängigen Anbieter (Hostinger, Bluehost, SiteGround, DreamHost u. v. m.) läuft unter
-      Linux und liefert alles, was ChurchCRM benötigt — PHP, MySQL und Apache — für ca. 3–10 €
-      pro Monat. Die meisten Anbieter beinhalten Softaculous, das ChurchCRM mit wenigen Klicks
-      installiert. Das ist die häufigste Konfiguration und macht ChurchCRM für Ihre gesamte
-      Gemeinde von jedem Gerät aus zugänglich.
-
-
-      **Lokaler Computer mit Docker (für Tests oder Einzelnutzung):** Der einfachste Weg,
-      ChurchCRM lokal auf Windows, Mac oder Linux zu betreiben, ist Docker — es stellt automatisch
-      die richtige Linux- und LAMP-Umgebung bereit, ohne manuelle Serverkonfiguration. Docker
-      Desktop ist kostenlos und das offizielle ChurchCRM-Docker-Image richtet alles mit einem
-      einzigen Befehl ein. Die wichtige Einschränkung ist, dass eine lokale Installation nur auf
-      diesem einen Computer zugänglich ist — andere Mitarbeitende können sich nicht von ihren
-      eigenen Geräten anmelden, es sei denn, sie befinden sich im selben lokalen Netzwerk.
-
-
-      Falls die Kosten ein Thema sind: Mehrere Hosting-Anbieter haben Tarife unter 5 €/Monat, die
-      ChurchCRM problemlos für eine Gemeinde jeder Größe betreiben.
+      Sie betreiben ChurchCRM selbst oder wählen einen unabhängigen Hosting-Anbieter. Das Projekt bietet kein Managed Hosting an. Die Kosten hängen von Anbieter und Tarif ab. Ein vorhandenes kompatibles Hosting-Konto kann ohne Zusatzkosten genutzt werden. Die Kapazität hängt von Gemeindegröße, Nutzung, Konfiguration und Hosting-Ressourcen ab. [Systemanforderungen](https://docs.churchcrm.io/installation/system-requirements)
 
   - q: "Wo kann ich ChurchCRM vor der Installation testen?"
-    a: "Nutzen Sie unsere lokalisierte Demo-Seite: [/de/demo.html](/de/demo.html)."
+    a: >-
+      Softaculous erstellt für jeden Besucher eine private, temporäre Demo mit vollen Administratorrechten. Testen Sie alle Funktionen mit Beispieldaten von 60+ Familien und 230+ Personen. [Softaculous](/de/demo.html)
+
   - q: "Welche Serveranforderungen gibt es?"
-    a: "ChurchCRM benötigt PHP 8.4+, MySQL @@mysql@@+ (oder MariaDB @@mariadb@@+) und Apache mit mod_rewrite."
+    a: >-
+      [Systemanforderungen](https://docs.churchcrm.io/installation/system-requirements)
+
   - q: "Was ist der schnellste Installationsweg?"
     a: "Folgen Sie der Installationsanleitung unter [/de/install.html](/de/install.html). Wenn Ihr Hoster Softaculous anbietet, ist das meist der schnellste Weg."
   - q: "Wie melde ich mich nach einer frischen Installation an?"

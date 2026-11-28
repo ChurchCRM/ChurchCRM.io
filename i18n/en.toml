@@ -49,9 +49,6 @@ other = "Releases"
 [trust_languages]
 other = "Languages"
 
-[trust_since]
-other = "Active since"
-
 [trust_bar_headline]
 other = "Built in the open. Trusted by churches worldwide."
 
@@ -91,10 +88,10 @@ other = "Privacy First"
 other = "Your data stays yours."
 
 [feature_lamp]
-other = "Any Web Host"
+other = "Self-hosted"
 
 [feature_lamp_desc]
-other = "Works on shared hosting, VPS, or your own server"
+other = "Run on compatible hosting or your own server"
 
 # Features Section
 [features_heading]
@@ -459,7 +456,7 @@ other = "Try the live demo now: no sign-up required."
 other = "Volunteer Coordination"
 
 [demo_feat_volunteer_desc]
-other = "Manage ministry teams, assignments, and service opportunities across your church."
+other = "Organize ministry groups and track volunteer opportunity sign-ups."
 
 [demo_lang_global]
 other = "Global Language Support"
@@ -561,7 +558,7 @@ other = "Open the import guide"
 other = "Privacy Reminder"
 
 [demo_privacy_desc]
-other = "Your demo instance is private to your session and is deleted when the session ends. Do not enter real member, giving, counseling, or other sensitive church data."
+other = "Use fictional sample data only."
 
 [demo_mobile_desc]
 other = "The demo works on phones, and a tablet or computer gives you more room to explore dashboards, reports, and admin workflows."
@@ -645,30 +642,10 @@ other = "Every approach ends the same way: you open your new ChurchCRM address i
 other = "System Requirements"
 
 [install_req_intro]
-other = "Most shared hosting plans already meet these. Check with your provider if you are unsure."
-
-[install_req_php]
-other = "PHP"
-[install_req_php_value]
-other = "8.4 or newer"
-
-[install_req_mysql]
-other = "Database"
-[install_req_db_value]
-other = "MySQL {{ .mysql }}+ or MariaDB {{ .mariadb }}+"
-
-[install_req_apache]
-other = "Web server"
-[install_req_server_value]
-other = "Apache or nginx with URL rewriting enabled"
-
-[install_req_disk]
-other = "Disk space"
-[install_req_disk_value]
-other = "About 500 MB free to start"
+other = "Check the documentation for PHP, database, storage and web server requirements."
 
 [install_req_full_docs]
-other = "The documentation lists the exact PHP extensions, database permissions, and memory settings ChurchCRM needs."
+other = "Current system requirements"
 
 [install_not_sure_title]
 other = "Not sure yet?"
@@ -760,13 +737,13 @@ other = "Back to Home"
 other = "Explore ChurchCRM in the live demo"
 
 [demo_header_subtitle]
-other = "Softaculous creates a private ChurchCRM instance just for you: no signup or installation required."
+other = "Softaculous creates a private, temporary demo for each visitor."
 
 [demo_header_start]
 other = "Start Demo"
 
 [demo_header_note]
-other = "No account needed · Private URL · Session expires automatically · Hosted by Softaculous"
+other = "No account or installation required"
 
 [demo_nav_experience]
 other = "Experience"
@@ -787,7 +764,7 @@ other = "Info"
 other = "Experience ChurchCRM in Action"
 
 [demo_full_access]
-other = "Softaculous gives you a private ChurchCRM instance to explore members, giving, events, and Sunday School. Your instance expires when your session ends."
+other = "Softaculous creates a private, temporary instance for each visitor, with full administrator access to every feature and core workflow. Explore with realistic sample data from 60+ families and 230+ people."
 
 [demo_softaculous_label]
 other = "Hosted by Softaculous"
@@ -805,7 +782,7 @@ other = "Data: Fresh private instance created for you on each visit"
 other = "Access: Available 24/7"
 
 [demo_info_duration]
-other = "Your demo instance expires when the session ends."
+other = "The demo expires automatically."
 
 [demo_info_warning]
 other = "Use sample data only. Softaculous hosts your private, temporary instance."
@@ -1124,7 +1101,7 @@ other = "03: Giving"
 other = "Keep track of giving and finances."
 
 [home_giving_body]
-other = "Pledges, deposits, funds and statements: enough structure to be accountable to your congregation, without turning the office into an accounting department."
+other = "Manage giving, deposits and pledges, and produce financial reports."
 
 [home_own_eyebrow]
 other = "You own your data"
@@ -1142,7 +1119,7 @@ other = "Open source and genuinely free: no monthly bill, no per-seat pricing, n
 other = "You own your data."
 
 [home_own_data_body]
-other = "Export it, move it, back it up. You are not dependent on ChurchCRM staying its provider forever."
+other = "Administrators can export all ChurchCRM data through the Admin panel."
 
 [home_own_os_title]
 other = "Open source."
@@ -1290,7 +1267,7 @@ other = "Install ChurchCRM"
 other = "Free. No subscription."
 
 [prod_why_free_body]
-other = "Zero software costs. No recurring fees. Download it once, use it forever."
+other = "Free and open source under the MIT License, with no software license or subscription fees."
 
 [prod_why_data_title]
 other = "You own your data."
@@ -1383,19 +1360,7 @@ other = "Understanding self-hosting"
 other = "<strong>The software is free. Hosting costs depend on what you have available.</strong>"
 
 [prod_hosting_intro2]
-other = "ChurchCRM runs on a standard web server (PHP + MySQL). Your costs depend on how you host:"
-
-[prod_hosting_1]
-other = "<strong>Existing server or donated hosting:</strong> $0/month. If your church already has a server or someone has donated hosting, you may have no additional cost."
-
-[prod_hosting_2]
-other = "<strong>Shared hosting:</strong> $3–10/month. Easy setup. Works for most churches. No technical skills required beyond following installation guides."
-
-[prod_hosting_3]
-other = "<strong>Docker / VPS:</strong> For a VPS or managed container host, use the official ChurchCRM Docker image and production Compose stack. ChurchCRM supports the latest stable Apache build. Your church or hosting provider maintains the host OS, reverse proxy, and TLS. <a href=\"https://docs.churchcrm.io/installation/docker\">Docker installation guide</a>"
-
-[prod_hosting_tip]
-other = "<strong>Pro tip:</strong> Email delivery may cost extra ($10–20/month if you send many emails). This is optional and separate from ChurchCRM."
+other = "ChurchCRM is self-hosted. You can use your own server or choose an independent hosting provider. ChurchCRM does not offer managed hosting. Cost varies by provider and plan. An existing compatible account may have no additional cost. Capacity depends on congregation size, usage, configuration and hosting resources."
 
 [prod_faq_title]
 other = "Common questions"
@@ -1768,15 +1733,6 @@ other = "Walk through check-in step by step"
 
 [workflows_demo_link]
 other = "Try it on the live demo"
-
-[workflows_volunteers_title]
-other = "Volunteers, scheduled without the spreadsheet"
-
-[workflows_volunteers_body]
-other = "The coordinator opens Sunday and the dashboard says two spots are still open. Two picks later the position reads Full, and the team knows where to be. No spreadsheet, no group text, no Sunday morning surprise."
-
-[workflows_volunteers_caption]
-other = "A coordinator fills the last open spots for Sunday."
 
 [workflows_screenshots_link]
 other = "Browse all the screenshots"

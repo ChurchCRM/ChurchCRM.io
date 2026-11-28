@@ -6,34 +6,21 @@ lastmod: "2026-03-16"
 layout: faq
 faqs:
   - q: "ChurchCRM 真的是免费且开源吗？"
-    a: "是的。ChurchCRM 完全免费并且开源，没有授权费用。"
+    a: >-
+      ChurchCRM 是采用 MIT 许可证的免费开源软件，无需支付许可费或订阅费。
+
   - q: "我需要自己的服务器吗？还是可以将 ChurchCRM 安装在本地计算机上？"
     a: >-
-      ChurchCRM 不提供托管服务——该项目没有运营任何云服务器供用户订阅使用。您需要自行提供
-      运行软件的环境。ChurchCRM 仅支持 LAMP 技术栈（Linux、Apache、MySQL、PHP），必须在
-      Linux 环境中运行。不过，如果您没有服务器，有两个实用选择。
-
-
-      **共享主机（推荐大多数教会使用）：** 在任何主流服务商（Hostinger、Bluehost、SiteGround、
-      DreamHost 等）购买共享主机账户，这些服务均运行 Linux，可获得 ChurchCRM 所需的全部
-      环境——PHP、MySQL 和 Apache——每月费用约 3–10 美元。大多数共享主机都包含 Softaculous，
-      可一键安装 ChurchCRM。这是最常见的部署方式，全体会众可随时从任意设备访问。
-
-
-      **使用 Docker 的本地计算机（适合测试或单用户使用）：** 在 Windows、Mac 或 Linux 上
-      本地运行 ChurchCRM 的最佳方式是使用 Docker——它会自动提供正确的 Linux 和 LAMP 环境，
-      无需手动配置服务器。Docker Desktop 免费下载，官方 ChurchCRM Docker 镜像只需一条命令
-      即可完成全部配置。重要限制是：本地安装只能在该计算机上访问——除非其他人与您在同一
-      局域网内并经过手动配置，否则其他同工无法从自己的设备登录。
-
-
-      如果预算有限，多家主机服务商提供每月不到 5 美元的套餐，足以运行适合任何规模教会的
-      ChurchCRM。
+      您可以自行托管 ChurchCRM，或选择独立托管服务商。项目不提供托管服务。费用取决于服务商和方案，已有兼容账户可能无需额外付费。容量取决于会众规模、使用情况、配置和托管资源。 [系统要求](https://docs.churchcrm.io/installation/system-requirements)
 
   - q: "安装前可以在哪里体验 ChurchCRM？"
-    a: "请使用本地化演示页面：[/zh/demo.html](/zh/demo.html)。"
+    a: >-
+      Softaculous 为每位访客创建私有的临时实例，并提供完整的管理员权限。使用包含 60+ 个家庭和 230+ 人的示例数据探索所有功能。 [Softaculous](/zh/demo.html)
+
   - q: "服务器要求是什么？"
-    a: "ChurchCRM 需要 PHP 8.4+、MySQL @@mysql@@+（或 MariaDB @@mariadb@@+）以及启用 mod_rewrite 的 Apache。"
+    a: >-
+      [系统要求](https://docs.churchcrm.io/installation/system-requirements)
+
   - q: "最快的安装方式是什么？"
     a: "请参考安装指南：[/zh/install.html](/zh/install.html)。如果主机提供 Softaculous，通常是最快的方法。"
   - q: "全新安装后如何登录？"

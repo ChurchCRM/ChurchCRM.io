@@ -1,6 +1,6 @@
 ---
 title: "Live Demo"
-description: "Explore ChurchCRM in a private demo instance created just for you by Softaculous. No account or installation required; your session expires automatically."
+description: "Softaculous creates a private, temporary demo for each visitor."
 date: "2026-03-16"
 lastmod: "2026-03-16"
 layout: demo
