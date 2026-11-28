@@ -187,6 +187,11 @@ body.ed .ed-blue p, body.ed .ed-blue .ed-value-grid p { color: var(--paper); }
 .ed-hero--install .ed-display { font-size: clamp(40px, 4.25vw, 64px); }
 .ed-hero--install .ed-eyebrow { margin-bottom: 12px; }
 .ed-hero--install .ed-lead { margin-top: 16px; max-width: 90ch; }
+@media (min-width: 1200px) {
+    .ed-hero--install .ed-display { font-size: 72px; }
+    .ed-hero--install .ed-lead { max-width: 78ch; font-size: 17px; line-height: 1.45; }
+    .ed-hero--install #approaches > .ed-meta { max-width: 90ch; }
+}
 .ed-hero--install #approaches { margin-top: 32px; }
 .ed-hero--install #approaches .ed-h2 { font-size: clamp(26px, 2.6vw, 34px); }
 .ed-hero .ed-stats { margin-top: clamp(32px, 4vw, 56px); }
