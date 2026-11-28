@@ -118,6 +118,27 @@ test.describe('navbar', () => {
   });
 });
 
+test('both Start Demo buttons send a single launch event with their location', async ({ page }) => {
+  await page.route('https://www.googletagmanager.com/**', (route) => route.abort());
+  await page.goto('/demo.html');
+
+  for (const location of ['demo_hero', 'demo_experience']) {
+    const button = page.locator(`a[data-ga-location="${location}"]`);
+    await button.evaluate((a) => a.addEventListener('click', (event) => event.preventDefault()));
+    await button.click();
+  }
+
+  const events = await page.evaluate(() =>
+    window.dataLayer
+      .filter((event) => event[0] === 'event' && event[2]?.link_url?.startsWith('https://softaculous.com/demos/'))
+      .map((event) => [event[1], event[2].cta_location])
+  );
+  expect(events).toEqual([
+    ['demo_launch', 'demo_hero'],
+    ['demo_launch', 'demo_experience'],
+  ]);
+});
+
 test.describe('link-in-bio landing pages', () => {
   for (const network of ['instagram', 'facebook', 'linkedin', 'x']) {
     test(`/${network}.html tags network on view and CTA clicks`, async ({ page }) => {

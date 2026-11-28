@@ -7,6 +7,7 @@ All events include `link_url`, trimmed `link_text`, `cta_location`, and `page_pa
 | Event | Trigger |
 |---|---|
 | `demo_click` | Any-language `/demo.html` link |
+| `demo_launch` | Softaculous `/demos` link |
 | `install_click` | Any-language `/install.html` link |
 | `learn_click` | Product-page or `#features` link; also includes `learn_type` |
 | `docs_click` | Link to `docs.churchcrm.io` |
@@ -28,6 +29,10 @@ All events share this base parameter shape, plus any event-specific params liste
 ### `demo_click`
 
 Fired when a link to `/demo.html` (any language) is clicked. Matches `/demo\.html(?:[?#]|$)/`.
+
+### `demo_launch`
+
+Fired when an HTTP(S) link to `softaculous.com/demos` or a path beneath it is clicked. The Start Demo buttons on the demo page use `demo_hero` and `demo_experience` for `cta_location`. This event records the click through to the demo provider.
 
 ### `install_click`
 
@@ -76,6 +81,8 @@ On social link-in-bio pages (`/instagram`, `/facebook`, `/linkedin`, `/x`) a `li
 | `hero_secondary` | Explicit — the four small inline text links in the homepage hero paragraph (Demo / Install / Docs / GitHub) |
 | `link_in_bio` | Explicit — CTAs on the social link-in-bio pages |
 | `fab` | Explicit — the floating "Try Demo" button (`layouts/partials/fabs.html`) |
+| `demo_hero` | Explicit — the Start Demo button in the demo page hero |
+| `demo_experience` | Explicit — the Start Demo button in the demo page experience section |
 | `navbar` | Auto-detected — link is inside a `<nav>` element |
 | `footer` | Auto-detected — link is inside a `<footer>` element |
 | `page_content` | Default — everything else (gallery cards, in-page CTAs, install/demo page buttons, etc.) |

@@ -56,6 +56,7 @@ for (const [event, count] of Object.entries(counts).sort()) {
 
 // Sanity checks: known links that MUST classify, and known links that must NOT.
 const mustMatch = [
+  ["https://softaculous.com/demos/churchcrm", "demo_launch"],
   ["/demo.html", "demo_click"],
   ["/es/demo.html", "demo_click"],
   ["/install.html", "install_click"],
@@ -70,6 +71,9 @@ const mustMatch = [
   ["https://github.com/ChurchCRM/CRM/releases/latest", "github_release_click"],
 ];
 const mustNotMatch = [
+  "https://softaculous.com",
+  "https://softaculous.com/demos-preview",
+  "https://softaculous.com.example.org/demos/churchcrm",
   "https://discord.gg/tuWyFzj3Nj",
   "https://github.com/ChurchCRM/ChurchCRM.io",
   "/about.html",
@@ -78,6 +82,16 @@ const mustNotMatch = [
 ];
 
 let failures = 0;
+const demoPage = readFileSync(path.join(PUBLIC_DIR, "demo.html"), "utf8");
+for (const location of ["demo_hero", "demo_experience"]) {
+  const buttons = [...demoPage.matchAll(/<a\s[^>]*>/g)]
+    .filter(([tag]) => new RegExp(`\\bdata-ga-location=["']?${location}(?=["'\\s>])`).test(tag));
+  const href = buttons[0]?.[0].match(/\bhref=["']?([^"'\s>]+)/)?.[1];
+  if (buttons.length !== 1 || classify(href)?.event !== "demo_launch") {
+    console.log(`FAIL: expected one demo_launch link at ${location} on /demo.html`);
+    failures++;
+  }
+}
 for (const [href, expected] of mustMatch) {
   const result = classify(href);
   if (!result || result.event !== expected) {
