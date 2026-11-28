@@ -4,7 +4,7 @@ import { test, expect } from '@playwright/test';
  * Screenshots served from cdn.churchcrm.io, with language selection.
  * Runs against the built `public/` directory (see playwright.config.js).
  *
- * Covers: main pages and blog use CDN captures in the page language, the
+ * Covers: localized home hero builds, CDN captures on the home and blog pages, the
  * /screenshots/ page (manifest, device toggle, locale selector, saved
  * choice), the seven localized pages, and their SEO tags. Needs network
  * access to cdn.churchcrm.io, which the site itself depends on.
@@ -43,16 +43,27 @@ function trackLocalScreenshotRequests(page) {
   return hits;
 }
 
-test.describe('main pages use CDN captures in the page language', () => {
+test.describe('home and blog use localized captures', () => {
   for (const [path, lang] of [['/', 'en'], ['/es/', 'es'], ['/ar/', 'ar']]) {
     test(`home ${path} -> ${lang}`, async ({ page }) => {
       const hits = trackLocalScreenshotRequests(page);
       await page.goto(path);
       const srcs = await page.$$eval('img[src*="cdn.churchcrm.io/screenshots"]', (is) => is.map((i) => i.getAttribute('src')));
-      expect(srcs.length).toBeGreaterThanOrEqual(6);
+      expect(srcs.length).toBeGreaterThanOrEqual(5);
       for (const s of srcs) expect(s).toContain(`/screenshots/${lang}/desktop/`);
-      // the hero preload uses the same language
-      await expect(page.locator(`link[rel="preload"][as="image"][href^="${CDN}/${lang}/desktop/"]`)).toHaveCount(1);
+      const hero = page.locator('.ed-hero picture img');
+      const preload = page.locator('link[rel="preload"][as="image"]');
+      const webp = page.locator('.ed-hero picture source[type="image/webp"]');
+      await expect(hero).toHaveAttribute('src', new RegExp(`/images/home/dashboard-${lang}_.+\\.png$`));
+      await expect(webp).toHaveAttribute('srcset', /640w,.+1024w,.+1600w,.+2880w/);
+      await expect(preload).toHaveAttribute('imagesrcset', await webp.getAttribute('srcset'));
+      await expect(preload).toHaveAttribute('imagesizes', await webp.getAttribute('sizes'));
+
+      const selected = await hero.evaluate(async (img) => {
+        await img.decode();
+        return img.currentSrc;
+      });
+      expect(selected).toMatch(new RegExp(`/images/home/dashboard-${lang}_.+\\.webp$`));
       expect(hits).toEqual([]);
     });
   }
