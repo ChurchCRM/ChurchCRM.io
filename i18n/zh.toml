@@ -759,14 +759,8 @@ other = "演示会自动到期。"
 [demo_info_warning]
 other = "请仅使用虚构的示例数据。"
 
-[demo_first_step_title]
-other = "第一步:导入演示数据"
-
 [demo_first_step_desc]
 other = "演示加载后，转到管理员仪表板 → 添加您的数据 → 使用演示数据探索，然后点击“导入演示数据”并确认，以使用示例家庭、人员、小组等数据填充系统。如果不执行此步骤，演示将显示为空。"
-
-[demo_first_step_time]
-other = "导入可能需要一些时间才能完成。完整说明请参阅上方的导入演示数据部分。"
 
 [demo_features_heading]
 other = "您可以做什么"

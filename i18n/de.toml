@@ -763,14 +763,8 @@ other = "Die Demo läuft automatisch ab."
 [demo_info_warning]
 other = "Verwenden Sie ausschließlich fiktive Beispieldaten."
 
-[demo_first_step_title]
-other = "Erster Schritt: Demo-Daten importieren"
-
 [demo_first_step_desc]
 other = "Wenn die Demo geladen ist, gehen Sie zu Admin-Dashboard → Eigene Daten hinzufügen → Mit Demo-Daten erkunden. Klicken Sie dann auf \"Demo-Daten importieren\" und bestätigen Sie den Import, um das System mit Beispielfamilien, Personen, Gruppen und mehr zu füllen. Ohne diesen Schritt erscheint die Demo leer."
-
-[demo_first_step_time]
-other = "Der Import kann einen Moment dauern. Vollständige Anweisungen finden Sie oben im Abschnitt Demo-Daten importieren."
 
 [demo_features_heading]
 other = "Was Sie tun können"

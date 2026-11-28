@@ -759,14 +759,8 @@ other = "A demonstração expira automaticamente."
 [demo_info_warning]
 other = "Use apenas dados de exemplo fictícios."
 
-[demo_first_step_title]
-other = "Primeiro passo: Importar dados de demo"
-
 [demo_first_step_desc]
 other = "Depois que a demo carregar, vá para Painel de Administração → Adicionar seus dados → Explorar com dados de demonstração. Em seguida, clique em \"Importar dados de demonstração\" e confirme para preencher o sistema com famílias, pessoas, grupos e outros dados de exemplo. Sem este passo, a demo parecerá vazia."
-
-[demo_first_step_time]
-other = "A importação pode levar algum tempo para ser concluída. Consulte a seção Importar dados de demonstração acima para ver as instruções completas."
 
 [demo_features_heading]
 other = "O que você pode fazer"
