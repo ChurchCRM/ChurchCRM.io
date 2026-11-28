@@ -38,7 +38,9 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 - Run self-service kiosk check-in on tablets for any event with a linked group, including walk-in guests
 
 ### Volunteers
-- Organize ministry groups and track volunteer opportunity sign-ups
+- Define ministries, teams, and positions, and record who is qualified to serve
+- Build schedules that follow the calendar, assign volunteers, handle substitutions, and send reminder email
+- Members accept, decline, and find substitutes for their serving spots in the Member Portal
 
 ### Giving and financial tracking
 - Record donations by fund, batch them into deposits, and track pledges
