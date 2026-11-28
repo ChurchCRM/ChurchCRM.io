@@ -47,7 +47,7 @@ faqs:
 
   - q: "What languages does ChurchCRM support?"
     a: >-
-      ChurchCRM is fully translated across 49 locales. Volunteer translators can contribute through [POEditor](https://poeditor.com/join/project/RABdnDSqAt).
+      ChurchCRM is translated into 49 locales by volunteers, and the translations keep improving with every release. You can contribute translations on [GitHub](https://github.com/ChurchCRM/CRM).
 
   - q: "For getting started, setup, and administration — where do I go?"
     a: >-

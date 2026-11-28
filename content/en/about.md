@@ -78,7 +78,7 @@ ChurchCRM is a comprehensive church management system (ChMS) that helps congrega
 ChurchCRM grows because people like you contribute. You don't need to be a developer:
 
 - **Code**: Submit pull requests on [GitHub](https://github.com/ChurchCRM/CRM)
-- **Translations**: Help at [POEditor](https://poeditor.com/join/project/RABdnDSqAt)
+- **Translations**: Help translate on [GitHub](https://github.com/ChurchCRM/CRM)
 - **Documentation**: Improve guides at [docs.churchcrm.io](https://docs.churchcrm.io)
 - **Community**: Join the discussion on [Discord](https://discord.gg/tuWyFzj3Nj)
 - **Support**: Answer questions on [Discord](https://discord.gg/tuWyFzj3Nj) or [GitHub](https://github.com/ChurchCRM/CRM/discussions)

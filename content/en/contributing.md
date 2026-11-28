@@ -50,11 +50,11 @@ Improve explanations, examples, and screenshots in the [documentation repository
 
 ### Translate
 
-1. Join the [ChurchCRM POEditor project](https://poeditor.com/join/project/RABdnDSqAt)
-2. Select or request a language
-3. Translate strings directly in the browser
+1. Pick a language from the 49 locales in the [CRM repository](https://github.com/ChurchCRM/CRM)
+2. Translate or improve the strings in that locale's files
+3. Open a pull request with your changes
 
-See the [Localization guide for translators](https://github.com/ChurchCRM/CRM/wiki/Localization-for-Translators).
+New to GitHub? Ask in [Discord](https://discord.gg/tuWyFzj3Nj) and we will help you land your first translation.
 
 ### Test the Application
 
