@@ -54,6 +54,7 @@
 <meta name="twitter:image" content="{{ $social.url }}">
 <meta name="twitter:image:alt" content="{{ $social.alt }}">
 
+{{- $brandLogo := partial "brand-logo.html" . -}}
 <!-- Structured data (Organization + WebSite) -->
 {{ if eq .Kind "home" -}}
 <script type="application/ld+json">
@@ -64,7 +65,7 @@
             "@type": "Organization",
             "name": "ChurchCRM",
             "url": "https://churchcrm.io",
-            "logo": "https://churchcrm.io/media/android-chrome-512x512.png",
+            "logo": {{ $brandLogo | jsonify | safeJS }},
             "sameAs": [
                 "https://github.com/ChurchCRM/CRM",
                 "https://www.facebook.com/getChurchCRM",
@@ -136,7 +137,7 @@
             "@type": "Organization",
             "name": "ChurchCRM",
             "url": "https://churchcrm.io",
-            "logo": "https://churchcrm.io/media/android-chrome-512x512.png",
+            "logo": {{ $brandLogo | jsonify | safeJS }},
             "sameAs": [
                 "https://github.com/ChurchCRM/CRM",
                 "https://www.facebook.com/getChurchCRM",
@@ -178,10 +179,7 @@
         "@type": "Organization",
         "name": "ChurchCRM",
         "url": "https://churchcrm.io",
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://churchcrm.io/media/android-chrome-512x512.png"
-        }
+        "logo": {{ $brandLogo | jsonify | safeJS }}
     }
 }
 </script>
@@ -257,6 +255,7 @@
 <!-- Favicons -->
 <link rel="icon" type="image/png" href="{{ "media/favicon-16x16.png" | relURL }}" sizes="16x16">
 <link rel="icon" type="image/png" href="{{ "media/favicon-32x32.png" | relURL }}" sizes="32x32">
+<link rel="icon" type="image/png" href="{{ "media/favicon-48x48.png" | relURL }}" sizes="48x48">
 <link rel="apple-touch-icon" href="{{ "media/apple-touch-icon.png" | relURL }}">
 <link rel="icon" type="image/png" href="{{ "media/android-chrome-192x192.png" | relURL }}" sizes="192x192">
 <link rel="icon" type="image/png" href="{{ "media/android-chrome-512x512.png" | relURL }}" sizes="512x512">
