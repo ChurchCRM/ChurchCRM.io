@@ -75,6 +75,7 @@ Full installation guide: https://churchcrm.io/install.html
 - /security.html — Security policy and reporting
 - /faq.html — Common questions about installation, login, and troubleshooting
 - /blog/ — Community news, church stories, and tips
+- /index.xml — RSS feed of blog posts, updated with every deploy
 
 ## Languages
 

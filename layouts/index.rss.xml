@@ -8,7 +8,10 @@
     <language>{{ .Language.Lang }}</language>
     <lastBuildDate>{{ now.UTC.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
     <atom:link href="{{ "index.xml" | absLangURL }}" rel="self" type="application/rss+xml" />
-    {{- range first 50 .RegularPages.ByLastmod.Reverse }}
+    {{- /* The home page's own RegularPages leave out blog posts. */ -}}
+    {{- $pages := .RegularPages -}}
+    {{- if .IsHome }}{{ $pages = where site.RegularPages "Section" "blog" }}{{ end -}}
+    {{- range first 50 $pages.ByLastmod.Reverse }}
     {{- $itemDesc := .Description | default (.Summary | plainify) -}}
     {{- $pubDate := now -}}
     {{- if not .Date.IsZero -}}
