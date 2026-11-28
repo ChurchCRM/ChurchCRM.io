@@ -28,7 +28,7 @@
     {{- if $.preload -}}
         {{- $modernDefault := $image.Resize (printf "%dx webp" (int $defaultWidth)) -}}
         <link rel="preload" as="image" type="image/webp" href="{{ $modernDefault.RelPermalink }}"
-            imagesrcset="{{ delimit $webp ", " }}" imagesizes="{{ $.sizes }}" fetchpriority="{{ $.priority }}">
+            {{ printf "imagesrcset=%q" (delimit $webp ", ") | safeHTMLAttr }} imagesizes="{{ $.sizes }}" fetchpriority="{{ $.priority }}">
     {{- else -}}
         <picture>
             <source type="image/webp" srcset="{{ delimit $webp ", " }}" sizes="{{ $.sizes }}">
