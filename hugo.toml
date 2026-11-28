@@ -87,12 +87,7 @@ disableKinds = []
     [languages.ar.params]
       locale = "ar_SA"
 
-# Keep original artwork URLs available to social crawlers, article bodies, and
-# existing links while featured images use the Hugo asset pipeline.
+# Let Hugo resize blog artwork in place; the files stay in static/.
 [[module.mounts]]
-  source = "static"
-  target = "static"
-
-[[module.mounts]]
-  source = "assets/images/blogs"
-  target = "static/images/blogs"
+  source = "static/images/blogs"
+  target = "assets/images/blogs"

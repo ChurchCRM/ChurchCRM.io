@@ -33,7 +33,7 @@ Open with useful information rather than a rhetorical question. Keep paragraphs 
 - Start from `archetypes/blog.md` and preserve its frontmatter, including `featured_image_alt`.
 - Use no more than three useful tags and do not use `ChurchCRM` as a tag.
 - Before removing a tag, check whether it is the only source for an indexed taxonomy page.
-- Original article artwork belongs under `assets/images/blogs/` (referenced as `/images/blogs/`); product captures use the current CDN and are never copied into this repo. Featured imagery is optional under the archetype; if present it must be real and relevant. Placeholders are draft-only.
+- Original article artwork belongs under `static/images/blogs/`; product captures use the current CDN. Featured imagery is optional under the archetype; if present it must be real and relevant. Placeholders are draft-only.
 - Do not set a post-specific `url`; the intentional site-wide `uglyURLs = true` behavior controls permalinks.
 - Canonical and social tags are produced by the shared templates. For URL changes, read the `seo-url` skill.
 

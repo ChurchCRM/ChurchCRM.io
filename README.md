@@ -23,8 +23,8 @@ Product claims must be verified against `ChurchCRM/CRM`; technical instructions 
 ## Tech Stack
 
 - **[Hugo](https://gohugo.io/)** static site generator (`uglyURLs = true` to preserve `.html` URLs for SEO)
-- **Bootstrap** — responsive utilities and interactive navigation
-- **Bootstrap Icons 1.11** — inline social SVGs
+- **Webpixels CSS** — modern UI kit and CSS framework used for the site's components and utilities
+- **Bootstrap Icons 1.11** — icons
 - **GitHub Actions** — automated build and deploy to GitHub Pages
 
 ## Local Development
@@ -113,12 +113,12 @@ ChurchCRM.io/
 - Local development: install Hugo then run `hugo server -D` to preview drafts at `http://localhost:1313`.
 - Production build: `hugo --minify` produces the static site in `public/`.
 - CI/CD: a GitHub Actions workflow (`.github/workflows/deploy.yml`) builds the site and deploys to GitHub Pages whenever code is pushed to `master`.
-- Static assets: CSS lives in `static/css/`. Keep responsive blog artwork in `assets/images/blogs/` and reference it at `/images/blogs/` in post frontmatter. Other static images live in `static/images/`.
+- Static assets: CSS lives in `static/css/` (we use Webpixels CSS + custom styles in `styles.css`); images in `static/images/`.
 - If you want a similar site: fork this repo, update `hugo.toml` for your site params, add content under `content/`, and push to a branch configured to deploy.
 
 ## Screenshots
 
-Screenshots come from the CDN. The `/screenshots/` page and the main pages read the captures and `manifest.json` from `params.cdnBase` (`https://cdn.churchcrm.io`) at build time, so new captures appear on the next build. Nothing is copied into this repo. Blog artwork is the website's own and lives in `assets/images/blogs/`.
+Screenshots come from the CDN. The `/screenshots/` page and the main pages read the captures and `manifest.json` from `params.cdnBase` (`https://cdn.churchcrm.io`) at build time, so new captures appear on the next build. Nothing is copied into this repo. Blog artwork is the website's own and lives in `static/images/blogs/`.
 
 ## Deployment
 
