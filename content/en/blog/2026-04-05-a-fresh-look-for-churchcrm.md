@@ -7,8 +7,8 @@ description: "ChurchCRM version 7.1.0 brings a clean, modern interface built for
 summary: "ChurchCRM 7.1.0 ships the most significant visual redesign in the project's history — here's how the interface has evolved over the past decade."
 keywords: "ChurchCRM, church management software, church admin interface, UI redesign, open source church software, version 7"
 tags: ["Release", "Design", "UI"]
-featured_image: "/images/blogs/ui-7-1-0.png"
-featured_image_alt: "ChurchCRM 7.1.0 dashboard interface showing people, families, groups, and birthday tracking"
+featured_image: "https://cdn.churchcrm.io/screenshots/en/desktop/dashboard-hero.png"
+featured_image_alt: "ChurchCRM dashboard interface showing people, families, groups, and birthday tracking"
 ---
 
 When ChurchCRM launched in 2014, it had one job: give churches a free, reliable way to manage their congregation. The interface was simple and functional — built by volunteers, for volunteers — and it got the job done.
@@ -35,8 +35,8 @@ The feedback kept coming: *Can we simplify this? Can it feel less busy?*
 
 This Easter Sunday, ChurchCRM version 7.1.0 launches with the most significant visual update in the project's history.
 
-![ChurchCRM new Tabler UI interface](/images/blogs/ui-7-1-0.png)
-*The new interface in version 7.1.0 — clean, organized, and built for how churches actually work.*
+![ChurchCRM dashboard today](https://cdn.churchcrm.io/screenshots/en/desktop/dashboard-hero.png)
+*The ChurchCRM dashboard today.*
 
 The new design is clean, organized, and built around how church staff actually work — primarily on tablets and desktop computers. Dashboards are easier to read at a glance. Common tasks take fewer clicks. The layout breathes.
 
