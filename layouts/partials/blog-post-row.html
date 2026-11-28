@@ -10,7 +10,7 @@
         </span>
         {{ with .Params.featured_image }}
         <span class="ed-post-row__media ed-shot">
-            <img src="{{ . }}" alt="" loading="lazy">
+            {{ partial "responsive-image.html" (dict "path" . "alt" "" "loading" "lazy" "defaultWidth" 800 "widths" (slice 400 800) "sizes" "(max-width: 620px) calc(100vw - 56px), (min-width: 900px) 253px, 28vw") }}
         </span>
         {{ end }}
     </a>

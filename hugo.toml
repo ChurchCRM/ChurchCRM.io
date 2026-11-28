@@ -86,3 +86,13 @@ disableKinds = []
     weight = 8
     [languages.ar.params]
       locale = "ar_SA"
+
+# Keep original artwork URLs available to social crawlers, article bodies, and
+# existing links while featured images use the Hugo asset pipeline.
+[[module.mounts]]
+  source = "static"
+  target = "static"
+
+[[module.mounts]]
+  source = "assets/images/blogs"
+  target = "static/images/blogs"
