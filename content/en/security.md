@@ -17,7 +17,7 @@ Please do not DM maintainers directly about security issues, post vulnerability 
 
 ## Reporting a Vulnerability
 
-Use GitHub's private [Security Advisory](https://github.com/ChurchCRM/CRM/security/advisories) feature to report issues that could be exploited by attackers. **Do not open a public GitHub issue for security vulnerabilities** — public disclosure gives attackers time to exploit the issue before a fix is available.
+Use GitHub's private [Security Advisory](https://github.com/ChurchCRM/CRM/security/advisories/new) feature to report issues that could be exploited by attackers. **Do not open a public GitHub issue for security vulnerabilities** — public disclosure gives attackers time to exploit the issue before a fix is available.
 
 Report via Security Advisory for:
 
@@ -58,18 +58,7 @@ For bugs that do not pose a security risk, use [GitHub Issues](https://github.co
 
 ## Supported Versions
 
-Only the latest release branch receives security fixes.
-
-| Version | Supported | PHP Version |
-|---------|-----------|-------------|
-| 7.1+ | ✅ | ≥ 8.4 |
-| 7.0.x | ❌ | ≥ 8.3 |
-| 6.0–6.x | ❌ | ≥ 8.2 |
-| 5.3+ | ❌ | ≥ 8.1 |
-| 5.0–5.2.x | ❌ | 8.1 |
-| 4.0.x | ❌ | 7.2–7.3 |
-| 3.0.x | ❌ | 7.x |
-| 2.0.x | ❌ | 5.6, 7.0–7.1 |
+Only the latest ChurchCRM release is supported. Security fixes ship in new releases. Older releases remain available without patches or backports. See the [system requirements](https://docs.churchcrm.io/installation/system-requirements) before upgrading.
 
 ---
 
@@ -93,6 +82,6 @@ For contributors, security best practices including Content Security Policy (CSP
 
 ## Contact
 
-- **Security reports:** [GitHub Security Advisory](https://github.com/ChurchCRM/CRM/security/advisories) (preferred) or [security@churchcrm.io](mailto:security@churchcrm.io)
+- **Security reports:** [GitHub Security Advisory](https://github.com/ChurchCRM/CRM/security/advisories/new)
 - **#security on Discord:** [discord.gg/tuWyFzj3Nj](https://discord.gg/tuWyFzj3Nj) — announcements only
 - **General questions:** [info@churchcrm.io](mailto:info@churchcrm.io)

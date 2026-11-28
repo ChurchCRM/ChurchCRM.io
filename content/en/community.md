@@ -20,7 +20,7 @@ Ready to get involved yourself? The **[Contributing Guide](/contributing.html)**
 
 **[GitHub](https://github.com/ChurchCRM)** holds everything durable: issues, discussions, and pull requests. **[docs.churchcrm.io](https://docs.churchcrm.io)** is where churches learn to use the software day to day. **[The blog](https://churchcrm.io/blog)** covers releases, church stories, and tutorials. **[YouTube](https://www.youtube.com/@getChurchCRM)** has walkthroughs and product updates.
 
-For anything private — security reports or general inquiries — email [info@churchcrm.io](mailto:info@churchcrm.io) or [security@churchcrm.io](mailto:security@churchcrm.io) (see the [Security Policy](/security.html)).
+For general inquiries, email [info@churchcrm.io](mailto:info@churchcrm.io). Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new).
 
 ---
 

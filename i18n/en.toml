@@ -1650,7 +1650,7 @@ other = "Open an issue explaining the problem it solves for your congregation. T
 other = "Security issue?"
 
 [support_security_desc]
-other = "Email security@churchcrm.io directly — never post vulnerabilities publicly."
+other = "Report vulnerabilities privately through GitHub Security Advisories"
 
 [support_bug_guide]
 other = "Bug Reporting Guide"

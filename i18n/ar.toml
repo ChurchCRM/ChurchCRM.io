@@ -1554,3 +1554,6 @@ other = "الإدارة والإعدادات"
 
 [shots_cat_setup]
 other = "الإعداد"
+
+[support_security_desc]
+other = "أبلغ عن الثغرات بشكل خاص عبر GitHub Security Advisories"

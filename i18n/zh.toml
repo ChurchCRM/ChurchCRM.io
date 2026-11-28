@@ -1554,3 +1554,6 @@ other = "管理与设置"
 
 [shots_cat_setup]
 other = "安装设置"
+
+[support_security_desc]
+other = "通过 GitHub Security Advisories 私下报告漏洞"

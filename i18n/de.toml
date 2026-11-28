@@ -1557,3 +1557,6 @@ other = "Verwaltung & Einstellungen"
 
 [shots_cat_setup]
 other = "Einrichtung"
+
+[support_security_desc]
+other = "Sicherheitslücken vertraulich über GitHub Security Advisories melden"

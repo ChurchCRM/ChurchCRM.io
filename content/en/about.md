@@ -91,6 +91,6 @@ Learn more in our [Contributing guide](/contributing.html).
 ## Contact
 
 For general inquiries: [info@churchcrm.io](mailto:info@churchcrm.io)  
-For security concerns: [security@churchcrm.io](mailto:security@churchcrm.io) — see our [Security Policy](/security.html)  
+Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new). See our [Security Policy](/security.html).
 On GitHub: [github.com/ChurchCRM](https://github.com/ChurchCRM)  
 On Discord: [discord.gg/tuWyFzj3Nj](https://discord.gg/tuWyFzj3Nj)

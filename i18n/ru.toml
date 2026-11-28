@@ -1554,3 +1554,6 @@ other = "Администрирование и настройки"
 
 [shots_cat_setup]
 other = "Установка"
+
+[support_security_desc]
+other = "Сообщайте об уязвимостях конфиденциально через GitHub Security Advisories"

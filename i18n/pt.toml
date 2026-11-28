@@ -1554,3 +1554,6 @@ other = "Administração e configurações"
 
 [shots_cat_setup]
 other = "Instalação"
+
+[support_security_desc]
+other = "Comunique vulnerabilidades em privado pelo GitHub Security Advisories"
