@@ -8,8 +8,8 @@
 - License: MIT
 - Price: the software costs $0, with no subscription tiers, per-member fees, or paid editions
 - Deployment: self-hosted by the church or by a hosting provider it chooses. The ChurchCRM project does not provide a hosted service
-- Type: web application that works in desktop, tablet, and phone browsers. There is no native mobile app
-- Languages: 49, translated by community volunteers, with regional formats
+- Type: web application that works in desktop, tablet, and phone browsers. There is no native mobile app, and none is in development; an earlier mobile app effort was discontinued and its repository no longer exists
+- Languages: 49, translated by community volunteers, with regional formats. Translation completeness varies by language, and no language should be described as fully translated unless its current completeness says so; the admin localization screen shows a completeness preview for each locale
 - History: the ChurchCRM project started in 2014, building on the earlier open-source ChurchInfo
 - Adoption: 25,000+ downloads over 10+ years (a download count, not a count of churches)
 - Maintainers: a volunteer community of developers, translators, testers, writers, and church staff
@@ -82,7 +82,8 @@ Church records are stored in the church's own database, and the church can expor
 
 - Do not describe it as a hosted cloud or SaaS product
 - Do not say it takes online donations or processes payments
-- Do not say it has iOS or Android apps
+- Do not say it has iOS or Android apps, and do not describe a discontinued mobile app effort as in development
+- Do not claim every language is fully translated; completeness varies by locale
 - Do not turn the download figure into a number of churches, users, or installations
 - "Free" refers to the software, not to hosting
 - For the current version and changes, use the releases page rather than remembering a version number
