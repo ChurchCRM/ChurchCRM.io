@@ -422,7 +422,7 @@ other = "Visualize a localização dos membros e o alcance no bairro"
 other = "Ferramentas de Comunicação"
 
 [demo_feat_communication_desc]
-other = "Envie e-mails, SMS e mensagens internas para a sua congregação"
+other = "Envie e-mails à sua congregação ou a grupos específicos e prepare cartas para enviar pelo correio."
 
 [demo_feat_reports]
 other = "Relatórios e Análises"
@@ -1370,7 +1370,7 @@ other = "Mapas interativos via OpenStreetMap — sem conta do Google, sem chave 
 other = "Mapas sem configuração"
 
 [prod_pf_plugins_body]
-other = "Integrações nativas com MailChimp, OpenLP e SMS Vonage, além de um sistema de plugins da comunidade com instalador revisado por segurança para adicionar mais a partir do painel de administração — sem edição manual de arquivos."
+other = "Use plugins para conectar o MailChimp, o OpenLP e o serviço de SMS da Vonage. Instale outros plugins pelo painel de administração."
 
 [prod_pf_plugins_title]
 other = "Ecossistema de plugins"
