@@ -446,22 +446,7 @@ other = "组织事工小组并跟踪志愿服务报名。"
 other = "全球语言支持"
 
 [demo_lang_subtitle]
-other = "ChurchCRM 通过社区驱动的翻译服务全球各地的会众。"
-
-[demo_lang_europe]
-other = "欧洲"
-
-[demo_lang_americas]
-other = "美洲"
-
-[demo_lang_africa]
-other = "非洲与中东"
-
-[demo_lang_asia]
-other = "亚洲与太平洋"
-
-[demo_lang_hosted_note]
-other = "注意:由于 Softaculous 方面的限制,托管演示版可能无法提供下面列出的所有语言。安装您自己的副本以获得完整的语言支持。"
+other = "ChurchCRM 已完整翻译为 49 种语言及地区版本。"
 
 [demo_lang_missing]
 other = "没有您的语言？"
@@ -768,17 +753,11 @@ other = "Softaculous 为每位访客创建私有的临时实例，并提供完�
 [demo_info_box_title]
 other = "演示信息"
 
-[demo_info_data]
-other = "数据:定期重置为演示数据"
-
-[demo_info_access]
-other = "访问:24/7 可用"
-
 [demo_info_duration]
 other = "演示会自动到期。"
 
 [demo_info_warning]
-other = "注意:不要输入真实或敏感信息。数据定期重置。"
+other = "请仅使用虚构的示例数据。"
 
 [demo_first_step_title]
 other = "第一步:导入演示数据"
@@ -805,7 +784,7 @@ other = "使用详细的成员档案、联系信息和家庭关系来组织和�
 other = "财务追踪"
 
 [demo_feat_financial_desc]
-other = "记录捐赠、管理承诺、创建报告并维持教堂财务的透明度。"
+other = "管理奉献、存款和认捐，并生成财务报告。"
 
 [demo_feat_event_title]
 other = "事件管理"
@@ -1370,7 +1349,7 @@ other = "创建并管理活动，记录礼拜与项目的出席情况，并使�
 other = "规划活动并记录出席"
 
 [prod_wf_giving_body]
-other = "记录奉献、追踪奉献趋势、生成财务报表，并为税务凭证生成奉献报告。无需外部会计服务——ChurchCRM 满足教会所需的一切。"
+other = "管理奉献、存款和认捐，并生成财务报告。"
 
 [prod_wf_giving_title]
 other = "跟踪奉献与财务"

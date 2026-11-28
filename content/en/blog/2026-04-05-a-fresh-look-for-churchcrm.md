@@ -11,7 +11,7 @@ featured_image: "/images/blogs/fresh-look.png"
 featured_image_alt: "ChurchCRM dashboard interface showing people, families, groups, and birthday tracking"
 ---
 
-ChurchCRM launched in 2014 to give churches a free, reliable way to manage their congregation. Version 7.1.0 brought the biggest visual update in the project's history. Here is the same screen, a person's profile, then and now.
+ChurchCRM has roots in the ChurchInfo project from the 1990s. Version 7.1.0 brought a redesigned interface. Here is the same screen, a person’s profile, then and now.
 
 ![ChurchCRM original 2014 person profile](/images/blogs/ui-2014-original.png)
 

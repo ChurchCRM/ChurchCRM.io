@@ -20,7 +20,7 @@ Have you ever worried that a visitor slipped through the follow-up process, or t
 - **No more accidental redirects:** The system now checks outgoing links so visitors and staff won't be sent to unexpected external sites — this closes a route attackers sometimes use for phishing.
 - **Secrets stay secret:** Passwords and API keys in plugin settings are now hidden on screen so they aren't exposed when sharing a view or training volunteers.
 - **Stronger sign-in protection:** Two-factor authentication was improved, making it easier for your leaders to protect their accounts with a second verification step.
-- **Maps that respect privacy:** We removed vendor tracking and replaced it with open, private mapping so family addresses and congregation maps are shown without sending data to third parties.
+- **Maps:** ChurchCRM uses OpenStreetMap. Geocoding can send address information to the provider for lookup.
 
 ### Upgrades That Make Daily Life Easier
 
@@ -30,7 +30,7 @@ Have you ever worried that a visitor slipped through the follow-up process, or t
 
 ### Before You Update
 
-- **Required PHP version:** ChurchCRM 7.0.0 and later require PHP 8.4. If your hosting provider still runs an older PHP, please ask them to upgrade or test the update in a staging site first.
+- **Check compatibility:** Review the [current system requirements](https://docs.churchcrm.io/installation/system-requirements) before updating. Only the latest release is supported, and fixes ship in new releases.
 - **Backup first:** Always back up your database and site files before upgrading.
 - **Re-enter some integration settings:** After upgrading, you may need to re-enter plugin credentials — this moves settings into the new Plugin Manager for safety.
 
@@ -40,7 +40,7 @@ Keeping ChurchCRM up to date is about more than technology — it protects the p
 
 ### We're With You
 
-ChurchCRM is built and maintained by a community of volunteers and contributors who care about ministry and privacy. If you need help upgrading, testing, or understanding the changes, please check our [upgrade guide](https://docs.churchcrm.io/updating/upgrading) and [join the community](/connect.html) for help.
+ChurchCRM is built and maintained by a community of volunteers and contributors who care about ministry and privacy. If you need help upgrading, testing, or understanding the changes, please check our [upgrade guide](https://docs.churchcrm.io/installation/upgrading) and [join the community](/connect.html) for help.
 
 Thank you to the translators, testers, and security reviewers who helped make the 7.0.x series safer for churches worldwide. For full technical details, see the [changelogs in the project repository](https://github.com/ChurchCRM/CRM/releases).
 

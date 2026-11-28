@@ -34,9 +34,10 @@ faqs:
   - q: "Wie füge ich ein eigenes Logo oder Briefpapier update-sicher hinzu?"
     a: "Laden Sie die Datei in das Images-Verzeichnis hoch und hinterlegen Sie den Pfad in den Report-Einstellungen. Ersetzen Sie keine Standarddateien direkt, damit Updates Ihre Anpassungen nicht überschreiben."
   - q: "Wo bekomme ich Hilfe oder melde Bugs?"
-    a: "Für Fragen: GitHub Discussions. Für bestätigte Bugs: GitHub Issues. https://github.com/ChurchCRM/CRM/discussions und https://github.com/ChurchCRM/CRM/issues"
+    a: >-
+      Die meisten Fragen auf Discord werden innerhalb weniger Stunden beantwortet. [Discord](https://discord.gg/tuWyFzj3Nj) · [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) · [Sicherheitslücken vertraulich über GitHub Security Advisories melden](https://github.com/ChurchCRM/CRM/security/advisories/new). Nur die neueste Version wird unterstützt. Sicherheitskorrekturen erscheinen in neuen Versionen. Ältere Versionen bleiben ohne Patches und Rückportierungen verfügbar.
   - q: "Was hat sich in ChurchCRM 7.x geändert?"
-    a: "Die wichtigste Neuerung ist ein komplett überarbeitetes Interface in 7.1.0 (Tabler/Bootstrap 5), Dunkelmodus, Plugin-System, Karten mit OpenStreetMap ohne API-Schlüssel und Unterstützung für 46 Sprachen."
+    a: "Die wichtigste Neuerung ist ein komplett überarbeitetes Interface in 7.1.0 (Tabler/Bootstrap 5), Dunkelmodus, Plugin-System, Karten mit OpenStreetMap ohne API-Schlüssel und Unterstützung für 49 Sprachen."
 
   - q: "Benötige ich einen Google Maps API-Schlüssel?"
     a: "Nein. Karten werden mit OpenStreetMap und Leaflet dargestellt — kein API-Schlüssel erforderlich."
@@ -49,6 +50,10 @@ faqs:
 
   - q: "Wie führe ich ein Upgrade von 6.x auf 7.x durch?"
     a: "Datenbank sichern, Anwendungsdateien durch das neue Paket ersetzen und die Seite aufrufen. Die Datenbankmigration läuft automatisch beim Start."
+
+  - q: "Wo liegen unsere Gemeindedaten?"
+    a: >-
+      Gemeindedaten werden in Ihrer Installation gespeichert. Das Projekt sammelt sie nicht zentral. Von Administratoren eingerichtete Integrationen können Daten an ihre Anbieter übermitteln. Die Anwendung sendet Telemetrie erst nach ausdrücklicher Zustimmung eines Administrators an PostHog.
 
 
 ---

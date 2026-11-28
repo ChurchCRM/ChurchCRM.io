@@ -1,6 +1,6 @@
 ---
 title: "ChurchCRM — Logiciel gratuit de gestion d'église | Open source"
-description: "ChurchCRM est un logiciel de gestion d'église gratuit et open source. Gère les membres, les dons, les événements et plus encore. Auto-hébergé ou hébergement abordable. Sans frais d'abonnement."
+description: "Logiciel libre et open source sous licence MIT, sans frais de licence ni d’abonnement. ChurchCRM est intégralement traduit dans 49 variantes linguistiques et régionales."
 date: "2026-03-16"
 lastmod: "2026-03-16"
 layout: church-management-software

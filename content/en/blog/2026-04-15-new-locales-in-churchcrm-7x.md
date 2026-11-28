@@ -70,6 +70,6 @@ We have a lot more languages to reach. If you'd like to help, the community tran
 
 ---
 
-*Want to try ChurchCRM in your language? [Try the live demo](https://churchcrm.io/demo.html) — 47 locales, free forever, self-hosted. Or [read the installation guide](https://docs.churchcrm.io/installation) to set it up on your own server.*
+*Want to try ChurchCRM in your language? [Try the live demo](https://churchcrm.io/demo.html) or [read the installation guide](https://docs.churchcrm.io/installation) to set it up on your own hosting.*
 
 > **Editor's note:** Localized phrases above were drafted by the ChurchCRM team for tone, not final accuracy. Native speakers from each community should review before publication.

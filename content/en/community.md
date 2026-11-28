@@ -34,7 +34,7 @@ It's not a top-down hierarchy, so some discussions take longer — the tradeoff 
 
 ## History & Evolution
 
-ChurchCRM has existed in various forms since the 1990s (as ChurchInfo). It's still here because the community kept investing in it — fixing bugs, translating it, documenting it, supporting each other. That's still how it works today: **the project only improves because volunteers choose to make it better.**
+ChurchCRM has roots in the ChurchInfo project from the 1990s. Volunteers continue to fix bugs, translate and document the software, and help one another.
 
 ---
 

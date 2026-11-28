@@ -57,7 +57,7 @@ lastmod: "2026-03-19"
    - [Git](https://github.com/git-guides/install-git) или [GitHub Desktop](https://desktop.github.com/)
    - [Node.js версия 20+](https://nodejs.org/en/download/)
    - [Docker](https://docs.docker.com/desktop/)
-   - **PHP 8.4+** с расширениями: `bcmath`, `curl`, `gd`, `gettext`, `iconv`, `mbstring`, `mysqli`, `pdo_mysql`, `sodium`, `zip`, `zlib`
+   - [PHP](https://docs.churchcrm.io/installation/system-requirements)
    - [Composer](https://getcomposer.org/download/) (менеджер зависимостей PHP)
 
 2. **Клонирование и Настройка:**
@@ -188,7 +188,7 @@ ChurchCRM поддерживает строгие стандарты качес�
 - ✅ **База Данных:** ORM Propel обязателен (без сырого SQL)
 - ✅ **HTML5:** Только CSS Bootstrap 4.6.2
 - ✅ **Сервисы:** Бизнес-логика в классах Service
-- ✅ **PHP 8.4+:** Явные типы nullable
+- ✅ **PHP:** Явные типы nullable
 - ✅ **i18n:** Оборачивайте текст UI с `gettext()` или `i18next.t()`
 
 Для полных стандартов см. `.github/copilot-instructions.md`

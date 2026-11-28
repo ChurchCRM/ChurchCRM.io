@@ -34,9 +34,10 @@ faqs:
   - q: "Como adicionar logotipo ou papel timbrado com seguranca?"
     a: "Envie o arquivo para o diretorio Images e configure esse caminho nas configuracoes de relatorios. Evite substituir arquivos padrao para nao perder customizacoes em atualizacoes."
   - q: "Onde pedir ajuda ou reportar problemas?"
-    a: "Use GitHub Discussions para perguntas e GitHub Issues para bugs confirmados: https://github.com/ChurchCRM/CRM/discussions e https://github.com/ChurchCRM/CRM/issues"
+    a: >-
+      A maioria das perguntas no Discord recebe resposta em poucas horas. [Discord](https://discord.gg/tuWyFzj3Nj) · [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) · [Comunique vulnerabilidades em privado pelo GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new). Apenas a versão mais recente tem suporte. Correções de segurança chegam em novas versões. As versões anteriores continuam disponíveis sem patches ou correções retroativas.
   - q: "O que mudou no ChurchCRM 7.x?"
-    a: "A maior mudança é a reformulação completa da interface (Tabler/Bootstrap 5), modo escuro, sistema de plugins, mapas com OpenStreetMap sem chave de API e suporte para 46 idiomas."
+    a: "A maior mudança é a reformulação completa da interface (Tabler/Bootstrap 5), modo escuro, sistema de plugins, mapas com OpenStreetMap sem chave de API e suporte para 49 idiomas."
 
   - q: "Preciso de uma chave de API do Google Maps?"
     a: "Não. Os mapas usam OpenStreetMap e Leaflet — nenhuma chave de API é necessária."
@@ -49,6 +50,10 @@ faqs:
 
   - q: "Como faço upgrade de 6.x para 7.x?"
     a: "Faça backup do banco de dados, substitua os ficheiros da aplicação pelo novo pacote e acesse o site. A migração do banco de dados é executada automaticamente na inicialização."
+
+  - q: "Onde ficam os dados da nossa congregação?"
+    a: >-
+      Os registros da congregação ficam na sua instalação. O projeto não coleta esses dados de forma centralizada. Integrações configuradas pelo administrador podem enviar dados aos respectivos provedores. O aplicativo só envia telemetria ao PostHog após a aprovação explícita de um administrador.
 
 
 ---

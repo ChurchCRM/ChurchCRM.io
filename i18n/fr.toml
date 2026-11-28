@@ -446,22 +446,7 @@ other = "Organisez les groupes de ministère et suivez les inscriptions aux acti
 other = "Support Linguistique Mondial"
 
 [demo_lang_subtitle]
-other = "ChurchCRM sert des congrégations dans le monde entier avec des traductions pilotées par la communauté."
-
-[demo_lang_europe]
-other = "Europe"
-
-[demo_lang_americas]
-other = "Amériques"
-
-[demo_lang_africa]
-other = "Afrique et Moyen-Orient"
-
-[demo_lang_asia]
-other = "Asie et Pacifique"
-
-[demo_lang_hosted_note]
-other = "Remarque : la démo hébergée peut ne pas proposer toutes les langues listées ci-dessous, en raison d'une limitation du côté de Softaculous. Installez votre propre copie pour un support linguistique complet."
+other = "ChurchCRM est intégralement traduit dans 49 variantes linguistiques et régionales."
 
 [demo_lang_missing]
 other = "Votre langue manque ?"
@@ -768,17 +753,11 @@ other = "Softaculous crée pour chaque visiteur une instance privée et temporai
 [demo_info_box_title]
 other = "Informations sur la démo"
 
-[demo_info_data]
-other = "Données: Réinitialisées régulièrement avec des données d'exemple"
-
-[demo_info_access]
-other = "Accès: Disponible 24/7"
-
 [demo_info_duration]
 other = "La démo expire automatiquement."
 
 [demo_info_warning]
-other = "Remarque: N'entrez pas d'informations réelles ou sensibles. Les données sont réinitialisées régulièrement."
+other = "Utilisez uniquement des données d’exemple fictives."
 
 [demo_first_step_title]
 other = "Première étape: Importer les données de la démo"
@@ -805,7 +784,7 @@ other = "Organisez et gérez votre congrégation avec des profils de membres dé
 other = "Suivi financier"
 
 [demo_feat_financial_desc]
-other = "Enregistrez les dons, gérez les promesses, créez des rapports et maintenez la transparence dans les finances de votre église."
+other = "Gérez les dons, les dépôts et les promesses de dons, et produisez des rapports financiers."
 
 [demo_feat_event_title]
 other = "Gestion des événements"
@@ -1370,7 +1349,7 @@ other = "Créez et gérez des événements, suivez la présence aux services et 
 other = "Planifiez des événements et suivez la présence"
 
 [prod_wf_giving_body]
-other = "Enregistrez les dons, suivez les tendances de générosité, générez des rapports financiers et produisez des relevés de dons pour les reçus fiscaux. Aucune comptabilité externe requise — ChurchCRM gère ce dont les églises ont besoin."
+other = "Gérez les dons, les dépôts et les promesses de dons, et produisez des rapports financiers."
 
 [prod_wf_giving_title]
 other = "Suivez les dons et les finances"

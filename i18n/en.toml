@@ -462,22 +462,7 @@ other = "Organize ministry groups and track volunteer opportunity sign-ups."
 other = "Global Language Support"
 
 [demo_lang_subtitle]
-other = "ChurchCRM serves congregations worldwide with community-driven translations."
-
-[demo_lang_europe]
-other = "Europe"
-
-[demo_lang_americas]
-other = "Americas"
-
-[demo_lang_africa]
-other = "Africa & Middle East"
-
-[demo_lang_asia]
-other = "Asia & Pacific"
-
-[demo_lang_hosted_note]
-other = "Note: The hosted demo may not offer every language listed below, due to a limitation on Softaculous's side. Install your own copy for full language support."
+other = "ChurchCRM is fully translated across 49 locales."
 
 [demo_lang_missing]
 other = "Missing your language?"
@@ -775,17 +760,11 @@ other = "This demo is provided by Softaculous, a leading web hosting automation 
 [demo_info_box_title]
 other = "Demo Information"
 
-[demo_info_data]
-other = "Data: Fresh private instance created for you on each visit"
-
-[demo_info_access]
-other = "Access: Available 24/7"
-
 [demo_info_duration]
 other = "The demo expires automatically."
 
 [demo_info_warning]
-other = "Use sample data only. Softaculous hosts your private, temporary instance."
+other = "Use fictional sample data only."
 
 [demo_first_step_title]
 other = "First Step: Import Demo Data"
@@ -812,7 +791,7 @@ other = "Organize and manage your congregation with detailed member profiles, co
 other = "Financial Tracking"
 
 [demo_feat_financial_desc]
-other = "Track giving, manage pledges, create reports, and maintain transparency in your church's finances."
+other = "Manage giving, deposits and pledges, and produce financial reports."
 
 [demo_feat_event_title]
 other = "Event Management"
@@ -1125,7 +1104,7 @@ other = "Administrators can export all ChurchCRM data through the Admin panel."
 other = "Open source."
 
 [home_own_os_body]
-other = "The whole codebase is public and auditable. No hidden tracking, no surprises."
+other = "The source code is public and available for review."
 
 [home_own_made_title]
 other = "Made by churches."
@@ -1318,7 +1297,7 @@ other = "Create and manage events, track attendance for services and programs, a
 other = "Track giving and finances"
 
 [prod_wf_giving_body]
-other = "Record donations, track giving patterns, run financial reports, and generate giving reports for tax statements."
+other = "Manage giving, deposits and pledges, and produce financial reports."
 
 [prod_wf_volunteers_title]
 other = "Volunteers and member onboarding"

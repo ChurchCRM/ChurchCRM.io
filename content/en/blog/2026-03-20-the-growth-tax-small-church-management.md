@@ -26,8 +26,8 @@ ChurchCRM replaces that mess with a relational database that treats **Families**
 Every "Best ChMS 2026" list will tell you to go cloud-native for "seamless" access. They don't tell you that you're trading ownership for convenience. If that company pivots or gets acquired, your data is at their mercy.
 
 **The Reality:**
-* **The "Easy" Way:** Pay $600/year to a provider. They own your data. If you stop paying, you're locked out.
-* **The ChurchCRM Way:** Host the PHP/MySQL app on a $5/month VPS. You own the SQL dumps. You have total privacy.
+When comparing tools, check how each provider prices growth, handles data exports and provides access if you cancel.
+ChurchCRM is self-hosted. An existing compatible hosting account may cost you nothing extra, and administrators can export all ChurchCRM data through the Admin panel. ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. Product telemetry uses PostHog only after an administrator explicitly approves it.
 
 ### Features That Actually Matter
 
@@ -35,7 +35,7 @@ We didn't waste time building "AI engagement predictors" or complex multi-campus
 
 1. **Family Folders:** Grouping people by household to see the big picture of a family's involvement.
 2. **Simplified Giving:** Tracking tithes and pledges with enough detail for tax receipts without needing a CPA license to run the report.
-3. **Volunteer Management:** A simple way to see who is available for the Sunday rotation without a 20-minute onboarding video.
+3. **Volunteer management:** Organize ministry groups and track volunteer opportunity sign-ups.
 4. **Group Tracking:** Managing Sunday School or small groups without losing the "people" in the "process."
 
 ### Where This Breaks Down
@@ -46,7 +46,7 @@ But if you are tired of "subscription creep" and want a tool that grows as you d
 
 ### Move Your Data
 
-If you are currently stuck in a spreadsheet, the CSV import tool can move your 2025 records over in about ten minutes. 
+If you are currently using a spreadsheet, you can import member records with the CSV import tool.
 
 * Check the [Documentation](https://docs.churchcrm.io/) for server requirements.
 * Grab the [latest release on GitHub](https://github.com/ChurchCRM/CRM/releases).

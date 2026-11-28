@@ -34,9 +34,10 @@ faqs:
   - q: "¿Cómo agrego un logo o membrete personalizado sin riesgos?"
     a: "Sube tu archivo al directorio Images y configura esa ruta en ajustes de reportes. Evita reemplazar archivos predeterminados para no perder cambios en actualizaciones."
   - q: "¿Dónde pido ayuda o reporto problemas?"
-    a: "Usa GitHub Discussions para preguntas y GitHub Issues para errores confirmados: https://github.com/ChurchCRM/CRM/discussions y https://github.com/ChurchCRM/CRM/issues"
+    a: >-
+      La mayoría de las preguntas en Discord se responden en cuestión de horas. [Discord](https://discord.gg/tuWyFzj3Nj) · [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) · [Informa de vulnerabilidades en privado mediante GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new). Solo se admite la última versión. Las correcciones de seguridad llegan en nuevas versiones. Las versiones anteriores siguen disponibles sin parches ni correcciones retroactivas.
   - q: "¿Qué cambió en ChurchCRM 7.x?"
-    a: "La mayor novedad es una interfaz completamente rediseñada en 7.1.0 (Tabler/Bootstrap 5), modo oscuro, sistema de plugins, mapas con OpenStreetMap sin clave de API y soporte para 46 idiomas."
+    a: "La mayor novedad es una interfaz completamente rediseñada en 7.1.0 (Tabler/Bootstrap 5), modo oscuro, sistema de plugins, mapas con OpenStreetMap sin clave de API y soporte para 49 idiomas."
 
   - q: "¿Necesito una clave de API de Google Maps?"
     a: "No. Los mapas usan OpenStreetMap y Leaflet — no se necesita ninguna clave de API."
@@ -49,6 +50,10 @@ faqs:
 
   - q: "¿Cómo actualizo de 6.x a 7.x?"
     a: "Haz una copia de seguridad de la base de datos, reemplaza los archivos de la aplicación con el nuevo paquete y visita el sitio. La migración de la base de datos se ejecuta automáticamente al iniciar."
+
+  - q: "¿Dónde se guardan los datos de nuestra congregación?"
+    a: >-
+      Los registros se guardan en tu instalación. El proyecto no recopila datos de la congregación de forma centralizada. Las integraciones que configura un administrador pueden transmitir datos a sus proveedores. La aplicación envía telemetría a PostHog solo con la aprobación explícita de un administrador.
 
 
 ---

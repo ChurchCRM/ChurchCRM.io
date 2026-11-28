@@ -446,22 +446,7 @@ other = "Organize grupos de ministério e acompanhe as inscrições para ativida
 other = "Suporte Global a Idiomas"
 
 [demo_lang_subtitle]
-other = "O ChurchCRM serve congregações no mundo inteiro com traduções desenvolvidas pela comunidade."
-
-[demo_lang_europe]
-other = "Europa"
-
-[demo_lang_americas]
-other = "Américas"
-
-[demo_lang_africa]
-other = "África e Oriente Médio"
-
-[demo_lang_asia]
-other = "Ásia e Pacífico"
-
-[demo_lang_hosted_note]
-other = "Nota: A demo hospedada pode não oferecer todos os idiomas listados abaixo, devido a uma limitação do lado do Softaculous. Instale sua própria cópia para suporte completo a idiomas."
+other = "O ChurchCRM está totalmente traduzido para 49 variantes de idioma e região."
 
 [demo_lang_missing]
 other = "Seu idioma está faltando?"
@@ -768,17 +753,11 @@ other = "O Softaculous cria uma instância privada e temporária para cada visit
 [demo_info_box_title]
 other = "Informações da demo"
 
-[demo_info_data]
-other = "Dados: Reinicializado regularmente com dados de amostra"
-
-[demo_info_access]
-other = "Acesso: Disponível 24/7"
-
 [demo_info_duration]
 other = "A demonstração expira automaticamente."
 
 [demo_info_warning]
-other = "Nota: Não insira informações reais ou sensíveis. Os dados são reinicializados regularmente."
+other = "Use apenas dados de exemplo fictícios."
 
 [demo_first_step_title]
 other = "Primeiro passo: Importar dados de demo"
@@ -805,7 +784,7 @@ other = "Organize e gerencie sua congregação com perfis detalhados de membros,
 other = "Rastreamento financeiro"
 
 [demo_feat_financial_desc]
-other = "Registre doações, gerencie promessas, crie relatórios e mantenha a transparência nas finanças da sua igreja."
+other = "Gerencie doações, depósitos e compromissos e gere relatórios financeiros."
 
 [demo_feat_event_title]
 other = "Gerenciamento de eventos"
@@ -1370,7 +1349,7 @@ other = "Crie e gerencie eventos, acompanhe a presença em cultos e programas, e
 other = "Planeje eventos e acompanhe a presença"
 
 [prod_wf_giving_body]
-other = "Registre doações, acompanhe padrões de contribuição, gere relatórios financeiros e produza extratos de doação para comprovantes fiscais. Nenhuma contabilidade externa necessária — o ChurchCRM cuida do que as igrejas precisam."
+other = "Gerencie doações, depósitos e compromissos e gere relatórios financeiros."
 
 [prod_wf_giving_title]
 other = "Acompanhe doações e finanças"

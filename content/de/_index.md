@@ -1,6 +1,6 @@
 ---
 title: "ChurchCRM - Kostenlose CRM-Lösung für Gemeinden"
-description: "ChurchCRM ist da, um die Kirche zu unterstützen: kostenlose Open-Source-Tools für jede Gemeinde, in jedem Land und in jeder Sprache. Keine Gebühren. Kein Lock-in. Ihre Daten."
+description: "Freie Open-Source-Software unter der MIT-Lizenz, ohne Lizenz- oder Abogebühren. ChurchCRM ist für 49 Sprach- und Regionaleinstellungen vollständig übersetzt."
 date: "2026-03-16"
 lastmod: "2026-03-16"
 ---

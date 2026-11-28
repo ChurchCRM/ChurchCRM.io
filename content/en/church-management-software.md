@@ -1,6 +1,6 @@
 ---
 title: "ChurchCRM: Free Church Management Software | Open Source"
-description: "ChurchCRM is free, open-source church management software. Manage members, giving, events & more. Self-host or use affordable hosting. No subscription fees."
+description: "Free, open-source church management software for people, groups, events and giving. Self-host ChurchCRM with no software license or subscription fees."
 date: "2026-03-16"
 lastmod: "2026-03-16"
 layout: church-management-software

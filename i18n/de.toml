@@ -450,22 +450,7 @@ other = "Organisieren Sie Gemeindegruppen und verfolgen Sie Anmeldungen für fre
 other = "Globale Sprachunterstützung"
 
 [demo_lang_subtitle]
-other = "ChurchCRM dient Gemeinden weltweit mit gemeinschaftsgetriebenen Übersetzungen."
-
-[demo_lang_europe]
-other = "Europa"
-
-[demo_lang_americas]
-other = "Amerika"
-
-[demo_lang_africa]
-other = "Afrika & Naher Osten"
-
-[demo_lang_asia]
-other = "Asien & Pazifik"
-
-[demo_lang_hosted_note]
-other = "Hinweis: Die gehostete Demo bietet möglicherweise nicht jede unten aufgeführte Sprache an, aufgrund einer Einschränkung seitens Softaculous. Installieren Sie Ihre eigene Kopie für vollständige Sprachunterstützung."
+other = "ChurchCRM ist für 49 Sprach- und Regionaleinstellungen vollständig übersetzt."
 
 [demo_lang_missing]
 other = "Ihre Sprache fehlt?"
@@ -772,17 +757,11 @@ other = "Softaculous erstellt für jeden Besucher eine private, temporäre Demo 
 [demo_info_box_title]
 other = "Demo-Informationen"
 
-[demo_info_data]
-other = "Daten: Regelmäßig mit Beispieldaten zurückgesetzt"
-
-[demo_info_access]
-other = "Zugriff: 24/7 verfügbar"
-
 [demo_info_duration]
 other = "Die Demo läuft automatisch ab."
 
 [demo_info_warning]
-other = "Hinweis: Geben Sie keine echten oder sensiblen Informationen ein. Daten werden regelmäßig zurückgesetzt."
+other = "Verwenden Sie ausschließlich fiktive Beispieldaten."
 
 [demo_first_step_title]
 other = "Erster Schritt: Demo-Daten importieren"
@@ -809,7 +788,7 @@ other = "Organisieren und verwalten Sie Ihre Gemeinde mit detaillierten Mitglied
 other = "Finanzverfolgung"
 
 [demo_feat_financial_desc]
-other = "Erfassen Sie Spenden, verwalten Sie Zusagen, erstellen Sie Berichte und wahren Sie Transparenz in den Finanzen Ihrer Kirche."
+other = "Verwalten Sie Spenden, Einzahlungen und Zusagen und erstellen Sie Finanzberichte."
 
 [demo_feat_event_title]
 other = "Veranstaltungsverwaltung"
@@ -1373,7 +1352,7 @@ other = "Veranstaltungen erstellen und verwalten, Anwesenheit bei Gottesdiensten
 other = "Veranstaltungen planen und Anwesenheit erfassen"
 
 [prod_wf_giving_body]
-other = "Spenden erfassen, Spendenmuster verfolgen, Finanzberichte erstellen und Spendenübersichten für Steuerbescheinigungen generieren. Keine externe Buchhaltung erforderlich — ChurchCRM erledigt, was Gemeinden brauchen."
+other = "Verwalten Sie Spenden, Einzahlungen und Zusagen und erstellen Sie Finanzberichte."
 
 [prod_wf_giving_title]
 other = "Spenden und Finanzen im Blick behalten"

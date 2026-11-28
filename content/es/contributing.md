@@ -57,7 +57,7 @@ Si prefieres instalar manualmente o las opciones automáticas no funcionan:
    - [Git](https://github.com/git-guides/install-git) (o [GitHub Desktop](https://desktop.github.com/))
    - [Node.js versión 20+](https://nodejs.org/en/download/)
    - [Docker](https://docs.docker.com/desktop/)
-   - **PHP 8.4+** con extensiones: `bcmath`, `curl`, `gd`, `gettext`, `iconv`, `mbstring`, `mysqli`, `pdo_mysql`, `sodium`, `zip`, `zlib`
+   - [PHP](https://docs.churchcrm.io/installation/system-requirements)
    - [Composer](https://getcomposer.org/download/) (gestor de dependencias PHP)
 
 2. **Clonar y Configurar:**
@@ -188,7 +188,7 @@ ChurchCRM mantiene estándares de calidad de código estrictos:
 - ✅ **Base de Datos:** ORM Propel obligatorio (sin SQL crudo)
 - ✅ **HTML5:** Solo CSS Bootstrap 4.6.2
 - ✅ **Servicios:** Lógica empresarial en clases Service
-- ✅ **PHP 8.4+:** Tipos anulables explícitos
+- ✅ **PHP:** Tipos anulables explícitos
 - ✅ **i18n:** Envuelve el texto de UI con `gettext()` o `i18next.t()`
 
 Para estándares completos, ver `.github/copilot-instructions.md`

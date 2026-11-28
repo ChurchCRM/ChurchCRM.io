@@ -34,9 +34,10 @@ faqs:
   - q: "如何安全地添加自定义 Logo 或信头？"
     a: "将文件上传到 Images 目录，并在报表设置中填写该路径。不要直接覆盖系统默认文件，以免升级时丢失。"
   - q: "在哪里寻求帮助或报告问题？"
-    a: "提问请使用 GitHub Discussions，确认缺陷请提交 GitHub Issues：https://github.com/ChurchCRM/CRM/discussions 和 https://github.com/ChurchCRM/CRM/issues"
+    a: >-
+      Discord 上的大多数问题会在几小时内得到回复。 [Discord](https://discord.gg/tuWyFzj3Nj) · [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) · [通过 GitHub Security Advisories 私下报告漏洞](https://github.com/ChurchCRM/CRM/security/advisories/new). 仅支持最新版本。安全修复随新版本发布。旧版本仍可获取，但不会收到补丁或回移修复。
   - q: "ChurchCRM 7.x 有哪些变化？"
-    a: "最大的变化是全面重新设计的界面（Tabler/Bootstrap 5），包括深色模式、插件系统、无需 API 密钥的 OpenStreetMap 地图，以及支持 46 种语言。"
+    a: "最大的变化是全面重新设计的界面（Tabler/Bootstrap 5），包括深色模式、插件系统、无需 API 密钥的 OpenStreetMap 地图，以及支持 49 种语言。"
 
   - q: "我需要 Google Maps API 密钥吗？"
     a: "不需要。地图使用 OpenStreetMap 和 Leaflet，无需任何 API 密钥。"
@@ -49,6 +50,10 @@ faqs:
 
   - q: "如何从 6.x 升级到 7.x？"
     a: "备份数据库，用新版本替换应用文件，然后访问网站。数据库迁移在应用启动时自动执行。"
+
+  - q: "我们的会众数据存放在哪里？"
+    a: >-
+      会众记录存放在您自己的安装实例中。ChurchCRM 项目不会集中收集会众数据。管理员配置的集成可能将数据发送给相应的服务商。只有在管理员明确批准后，应用才会向 PostHog 发送遥测数据。
 
 
 ---
