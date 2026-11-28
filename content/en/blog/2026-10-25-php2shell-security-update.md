@@ -7,7 +7,7 @@ summary: "A critical PHP security flaw needs action today: update PHP or your Do
 author: "ChurchCRM Team"
 keywords: "PHP security, PHP2Shell, updates, Docker, upgrade"
 tags: ["Security", "Updates"]
-featured_image: "https://cdn.churchcrm.io/screenshots/en/desktop/dashboard-admin.png"
+featured_image: "/images/blogs/php2shell.png"
 featured_image_alt: "ChurchCRM admin dashboard"
 social_image: ""
 social_image_alt: ""
