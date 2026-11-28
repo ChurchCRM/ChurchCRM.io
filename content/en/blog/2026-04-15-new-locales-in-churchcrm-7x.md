@@ -59,7 +59,7 @@ We do it anyway, because we believe three things:
 
 To every translator who has ever touched ChurchCRM — whether you added one string or thirty-four hundred — we are grateful. You are the reason a church admin in San Salvador or Kochi can open this software this morning and understand what it's telling them. That is ministry.
 
-We have a lot more languages to reach. If you'd like to help, the community translation project lives on POEditor and the [contributing guide](https://docs.churchcrm.io/contributing) explains how to join. No coding required. No obligation. Just your language and your time.
+We have a lot more languages to reach. If you'd like to help, translations live in the open on GitHub and the [contributing guide](https://churchcrm.io/contributing.html) explains how to join. No coding required. No obligation. Just your language and your time.
 
 > From the whole ChurchCRM volunteer team:
 >
