@@ -7,7 +7,7 @@ description: "ChurchCRM version 7.1.0 brings a clean, modern interface built for
 summary: "ChurchCRM 7.1.0 ships the most significant visual redesign in the project's history — here's how the interface has evolved over the past decade."
 keywords: "ChurchCRM, church management software, church admin interface, UI redesign, open source church software, version 7"
 tags: ["Release", "Design", "UI"]
-featured_image: "https://cdn.churchcrm.io/screenshots/en/desktop/dashboard-hero.png"
+featured_image: "/images/blogs/fresh-look.png"
 featured_image_alt: "ChurchCRM dashboard interface showing people, families, groups, and birthday tracking"
 ---
 
