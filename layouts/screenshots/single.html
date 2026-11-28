@@ -130,7 +130,7 @@
                         data-tablet-dark="{{ replace $tablet (printf "/%s.png" .name) (printf "/%s.png" .dark) }}"
                         data-mobile-dark="{{ replace $mobile (printf "/%s.png" .name) (printf "/%s.png" .dark) }}"
                         {{- end }}
-                        alt="ChurchCRM — {{ .title }}"
+                        alt="ChurchCRM: {{ .title }}"
                         width="1440" height="900"
                         loading="lazy">
                     <span class="ed-shot-expand" aria-hidden="true">{{ i18n "shots_view_full" }}</span>
@@ -141,7 +141,7 @@
             </div>
             <figcaption class="ed-meta" style="margin-top:12px">
                 <span class="ed-list-label" style="display:block">{{ .title }}</span>
-                <span class="ed-shot-purpose" style="display:block;margin-top:4px">{{ .purpose }}</span>
+                <span class="ed-shot-purpose" style="display:block;margin-top:4px">{{ if eq site.Language.Lang "en" }}{{ replace .purpose " — " ": " }}{{ else }}{{ .purpose }}{{ end }}</span>
             </figcaption>
         </figure>
         {{- end }}
@@ -161,7 +161,7 @@
             </div>
             <figcaption class="ed-meta" style="margin-top:12px">
                 <span class="ed-list-label" style="display:block">{{ .title }}</span>
-                <span class="ed-shot-purpose" style="display:block;margin-top:4px">{{ .purpose }}</span>
+                <span class="ed-shot-purpose" style="display:block;margin-top:4px">{{ if eq site.Language.Lang "en" }}{{ replace .purpose " — " ": " }}{{ else }}{{ .purpose }}{{ end }}</span>
             </figcaption>
         </figure>
             {{- end }}
