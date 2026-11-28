@@ -1,31 +1,16 @@
-import {readdirSync, readFileSync, statSync} from 'node:fs';
-import {join} from 'node:path';
+import {readFileSync} from 'node:fs';
 
-const requirements = JSON.parse(readFileSync('data/requirements.json', 'utf8'));
-const problems = [];
+const requirementsUrl = 'https://docs.churchcrm.io/installation/system-requirements';
+const locales = ['', 'ar/', 'de/', 'es/', 'fr/', 'pt/', 'ru/', 'zh/'];
+const pages = locales.flatMap(locale => [
+  `public/${locale}faq.html`,
+  `public/${locale}install.html`,
+]);
+pages.push('public/llms.txt');
 
-function scan(dir) {
-  for (const name of readdirSync(dir)) {
-    const path = join(dir, name);
-    if (statSync(path).isDirectory()) {
-      scan(path);
-    } else if (/\.(html|txt|xml|json)$/.test(name) && /@@\w+@@/.test(readFileSync(path, 'utf8'))) {
-      problems.push(`${path}: unfilled requirement token`);
-    }
-  }
-}
-
-scan('public');
-
-const llms = readFileSync('public/llms.txt', 'utf8');
-for (const [name, label] of [['mysql', 'MySQL'], ['mariadb', 'MariaDB']]) {
-  if (!llms.includes(`${label} ${requirements[name]}+`)) {
-    problems.push(`public/llms.txt: missing "${label} ${requirements[name]}+" (static/llms.txt must match data/requirements.json)`);
-  }
-}
-
-if (problems.length) {
-  console.error(problems.join('\n'));
+const missingLinks = pages.filter(path => !readFileSync(path, 'utf8').includes(requirementsUrl));
+if (missingLinks.length) {
+  console.error(`Missing system requirements link in ${missingLinks.join(', ')}`);
   process.exit(1);
 }
-console.log('Requirement versions match data/requirements.json.');
+console.log('System requirements link is present on all installation and FAQ pages and in llms.txt.');

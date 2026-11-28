@@ -4,6 +4,8 @@ Official marketing website for [ChurchCRM](https://churchcrm.io/?utm_source=gith
 
 ## Content strategy
 
+Use the [editorial claim-review checklist](EDITORIAL-CHECKLIST.md) before publishing or updating site copy.
+
 This repository implements the approved ChurchCRM marketing strategy. Keep public copy outcome-first: show how ChurchCRM helps churches organize people, groups, events, attendance, giving, volunteers, and related workflows before introducing implementation details. Product claims must be verified against the current CRM application, documentation, and releases.
 
 ## Repository responsibility

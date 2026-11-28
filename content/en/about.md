@@ -2,7 +2,7 @@
 title: "About ChurchCRM"
 description: "ChurchCRM is a free, open-source church management system built by a global community to serve the mission of the Church. No fees. No vendor lock-in. Your data, always."
 date: "2026-04-23"
-lastmod: "2026-09-14"
+lastmod: "2026-11-28"
 ---
 
 ## Our Mission
@@ -15,13 +15,13 @@ We believe every congregation — from a small community plant to a large multi-
 
 ## The Open-Source Philosophy
 
-### Free to Use, Forever
+### Free and Open Source
 
-ChurchCRM is free software in both senses: it costs nothing, and you have the freedom to use it, modify it, and share it without restriction. There is no hidden monetization roadmap. There are no upgrade fees, no per-member pricing that punishes church growth, no subscription tiers.
+ChurchCRM is free and open source under the MIT License, with no software license or subscription fees.
 
 ### Your Data Stays Yours
 
-Every congregation that uses ChurchCRM retains complete ownership of its data. You can export everything at any time. ChurchCRM is self-hosted: your church chooses and manages where it runs, whether on infrastructure you operate or with a hosting provider you select. **The ChurchCRM project does not provide a hosted ChurchCRM service.** No vendor is holding your records ransom. No one can suddenly change the terms or pull access away.
+Administrators can export all ChurchCRM data through the Admin panel. Your church chooses where to run ChurchCRM, on its own infrastructure or with an independent hosting provider. The ChurchCRM project does not offer managed hosting.
 
 ### Built on Community
 
@@ -31,7 +31,7 @@ ChurchCRM isn't a product made by a company. It's a project maintained by a glob
 
 ## A Global Community
 
-Today, ChurchCRM has been downloaded more than 25,000 times over the past decade — used by thousands of congregations worldwide, from house churches meeting in living rooms to multi-campus parishes serving tens of thousands. The platform runs in 49 languages, maintained by volunteer translators who know their communities.
+ChurchCRM has 25,000+ lifetime downloads and is used by congregations around the world. It is fully translated across 49 locales.
 
 The community includes:
 
@@ -51,9 +51,9 @@ This diversity of contribution is ChurchCRM's greatest strength. The project imp
 
 Your congregation's data is sacred. We treat it that way:
 
-- **You own your data** — Not ChurchCRM, not a vendor, you.
-- **No analytics or tracking** — We don't sell data, don't build advertising profiles, and don't track usage.
-- **Export everything** — You can export your complete database at any time in standard formats.
+- Congregation records are stored on your installation.
+- ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. The application sends error reports, install and upgrade events, and system information to PostHog by default. Page views are sent only if an administrator chooses the Full level. Church data is never sent.
+- Administrators can export all ChurchCRM data through the Admin panel.
 - **Self-hosted** — Your church controls where ChurchCRM runs. The ChurchCRM project does not provide hosting.
 - **Transparent security practices** — Our [Security Policy](/security.html) explains exactly how we protect data.
 
@@ -66,10 +66,10 @@ ChurchCRM is a comprehensive church management system (ChMS) that helps congrega
 - **Track people** — Member and family records with custom fields, photos, and life events
 - **Record attendance** — Services, events, Sunday School classes, and group meetings
 - **Manage giving** — Donations, pledges, deposit tracking, and financial reports
-- **Coordinate ministry** — Volunteers, events, class rosters, and group coordination
+- **Coordinate ministry** — Organize ministry groups and track volunteer opportunity sign-ups
 - **Member access** — A self-service portal where members update their own information
 - **Generate reports** — Attendance trends, giving patterns, birthday reminders, and exports
-- **Speak every language** — 49 languages maintained by the community
+- **Use ChurchCRM in your language** — Fully translated across 49 locales
 
 ---
 
@@ -91,6 +91,7 @@ Learn more in our [Contributing guide](/contributing.html).
 ## Contact
 
 For general inquiries: [info@churchcrm.io](mailto:info@churchcrm.io)  
-For security concerns: [security@churchcrm.io](mailto:security@churchcrm.io) — see our [Security Policy](/security.html)  
+Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new). See our [Security Policy](/security.html).
+
 On GitHub: [github.com/ChurchCRM](https://github.com/ChurchCRM)  
 On Discord: [discord.gg/tuWyFzj3Nj](https://discord.gg/tuWyFzj3Nj)

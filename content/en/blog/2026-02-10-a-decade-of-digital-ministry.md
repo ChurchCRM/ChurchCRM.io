@@ -1,17 +1,17 @@
 ---
 title: "A Decade of Digital Ministry: The Past, Present, and Future of ChurchCRM"
-description: "Celebrating ten years of ChurchCRM — a volunteer-led, open-source platform focused on data privacy and the new V7.0 plugin system."
+description: "Looking back on ChurchCRM — a volunteer-led, open-source platform focused on data privacy and the new V7.0 plugin system."
 date: "2026-02-10"
-lastmod: "2026-02-10"
+lastmod: "2026-11-28"
 author: "George Dawoud"
 keywords: "open source church software, digital ministry, data privacy, plugin system"
-summary: "Ten years of volunteer-led, privacy-first church management and the launch of the V7.0 plugin architecture."
+summary: "Volunteer-led church management and the launch of the V7.0 plugin architecture."
 tags: ["History", "Volunteer", "Community"]
 featured_image: "/images/blogs/10-years.png"
 featured_image_alt: "ChurchCRM ten year anniversary"
 ---
 
-Ten years ago, a small group of developers made a pivotal decision. They started with a simple "fork" in code and a radical vision: **every church—regardless of its size, location, or budget—deserves to own its data.**
+ChurchCRM has roots in the ChurchInfo project from the 1990s. The project grew from a vision: **every church—regardless of its size, location, or budget—deserves to own its data.**
 
 In an era where data is often harvested and sold, ChurchCRM was built on the foundation of **data sovereignty.** We believed then, as we do now, that ministry tools should empower the church, not exploit it.
 
@@ -25,7 +25,7 @@ Fast forward to today, and that vision has blossomed into a global reality. Chur
 
 ### Building the Next Decade — We Need You!
 
-As we step into our second decade, the landscape of digital ministry is evolving. To keep pace with the needs of modern churches and the rollout of our **new V7.0 plugin system**, we are looking for passionate people to join the movement.
+As churches try the **V7.0 plugin system**, we are looking for passionate people to join the movement.
 
 Whether you have **two hours a month or two hours a day**, your skills can help a pastor manage their congregation more effectively or help a mission protect their members' privacy.
 

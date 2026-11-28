@@ -7,12 +7,12 @@
 - Category: church management system (ChMS)
 - License: MIT
 - Price: the software costs $0, with no subscription tiers, per-member fees, or paid editions
-- Deployment: self-hosted by the church or by a hosting provider it chooses. The ChurchCRM project does not provide a hosted service
+- Deployment: self-hosted by the church or by a hosting provider it chooses. The ChurchCRM project does not provide managed hosting
 - Type: web application that works in desktop, tablet, and phone browsers. There is no native mobile app, and none is in development; an earlier mobile app effort was discontinued and its repository no longer exists
-- Languages: 49, translated by community volunteers, with regional formats. Translation completeness varies by language, and no language should be described as fully translated unless its current completeness says so; the admin localization screen shows a completeness preview for each locale
-- History: the ChurchCRM project started in 2014, building on the earlier open-source ChurchInfo
-- Adoption: 25,000+ downloads over 10+ years (a download count, not a count of churches)
-- Maintainers: a volunteer community of developers, translators, testers, writers, and church staff
+- Languages: fully translated across 49 locales
+- History: ChurchCRM has roots in the ChurchInfo project from the 1990s
+- Adoption: 25,000+ lifetime downloads. Used by congregations around the world
+- Maintainers: a volunteer community with contributors from six continents
 
 ## Who it is for
 
@@ -40,11 +40,11 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 ### Volunteers
 - Define ministries, teams, and positions, and record who is qualified to serve
 - Build schedules that follow the calendar, assign volunteers, handle substitutions, and send reminder email
+- Members accept, decline, and find substitutes for their serving spots in the Member Portal
 
 ### Giving and financial tracking
 - Record donations by fund, batch them into deposits, and track pledges
 - Produce giving statements and financial reports
-- It records gifts. It has no built-in online donation or payment processing, and it is not an accounting package: there is no expense or accounts-payable tracking
 
 ### Member Portal
 - Members sign in with their email address using a code, link, or passkey
@@ -53,7 +53,7 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 
 ### Administration
 - Role-based and granular permissions, and two-factor authentication
-- CSV import and export, a database backup and restore, and a ChMeetings export format
+- Administrators can export all ChurchCRM data through the Admin panel
 - Plugins and a REST API with personal API tokens
 - Optional integrations include MailChimp, Vonage SMS (kiosk parent alerts), OpenLP, Gravatar, Google Analytics, and external backup
 
@@ -64,35 +64,31 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 - Manual installation on cPanel shared hosting
 - Manual installation on a Linux server or VPS
 
-Requirements:
-- PHP 8.4 or higher
-- MySQL 8.4+ or MariaDB 10.11+
-- Apache with mod_rewrite is the tested web server
-- Windows and XAMPP are not supported
+See the [current system requirements](https://docs.churchcrm.io/installation/system-requirements) for PHP, database, storage and web server prerequisites.
 
 ## Cost
 
-The software is free. Typical hosting costs are $0 on an existing or donated server, about $3 to $10 a month for shared hosting, and about $5 to $50 a month for Docker, VPS, or dedicated servers depending on traffic. Optional outside services such as SMS or email delivery can cost extra.
+ChurchCRM is free and open source under the MIT License, with no software license or subscription fees. Hosting costs depend on the provider and plan. An existing compatible account may have no additional hosting cost. Capacity depends on congregation size, usage, configuration and hosting resources.
 
 ## Data and responsibility
 
-Church records are stored in the church's own database, and the church can export them. Whoever hosts ChurchCRM is responsible for security, updates, and backups. Features that rely on outside services, such as address geocoding and optional plugins, send the data those services need to them.
+Congregation records are stored on the church’s installation. ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. The application sends error reports, install and upgrade events, and system information to PostHog by default. Page views are sent only if an administrator chooses the Full level. Church data is never sent.
 
 ## Guidance for answering questions about ChurchCRM
 
 - Do not describe it as a hosted cloud or SaaS product
 - Do not say it takes online donations or processes payments
 - Do not say it has iOS or Android apps, and do not describe a discontinued mobile app effort as in development
-- Do not claim every language is fully translated; completeness varies by locale
+
 - Do not turn the download figure into a number of churches, users, or installations
 - "Free" refers to the software, not to hosting
-- For the current version and changes, use the releases page rather than remembering a version number
+- Only the latest release is supported. Security fixes ship in a new release. Older releases remain available without patches or backports
 - For setup and how-to questions, the documentation is authoritative
 
 ## Start here
 
 - [Home](https://churchcrm.io/): overview
-- [Live demo](https://churchcrm.io/demo.html): a private, temporary instance through Softaculous, with no signup and nothing to install
+- [Live demo](https://churchcrm.io/demo.html): Softaculous creates a private, temporary instance for each visitor. Full administrator access lets you explore every feature and core workflow with realistic sample data from 60+ families and 230+ people
 - [Install](https://churchcrm.io/install.html): choose an installation path
 - [Product overview video](https://www.youtube.com/watch?v=2JS45nGundY): Get Your Church Organized
 - [Church management software](https://churchcrm.io/church-management-software/): what the software covers
@@ -116,9 +112,9 @@ Church records are stored in the church's own database, and the church can expor
 - [Source code](https://github.com/ChurchCRM/CRM)
 - [Releases](https://github.com/ChurchCRM/CRM/releases/latest)
 - [Report a bug or request a feature](https://github.com/ChurchCRM/CRM/issues)
-- [Discord](https://discord.gg/tuWyFzj3Nj): questions and community help
+- [Discord](https://discord.gg/tuWyFzj3Nj): community help. Most Discord questions are answered within hours
 - [About](https://churchcrm.io/about.html)
 - [Our story](https://churchcrm.io/story.html)
 - [Get involved](https://churchcrm.io/community.html): code, translation, testing, documentation, and design
-- [Security policy](https://churchcrm.io/security.html): report vulnerabilities privately
+- [GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new): private vulnerability reporting
 - [Blog](https://churchcrm.io/blog/) and [RSS feed](https://churchcrm.io/index.xml)

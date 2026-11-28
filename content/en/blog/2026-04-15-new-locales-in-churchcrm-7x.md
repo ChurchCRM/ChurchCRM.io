@@ -2,7 +2,7 @@
 author: "George Dawoud"
 title: "Six New Locales in ChurchCRM 7.x — Now Speaking Malayalam, Filipino, and Four Flavors of Spanish"
 date: "2026-04-18"
-lastmod: "2026-04-23"
+lastmod: "2026-11-28"
 description: "ChurchCRM 7.x brought Malayalam, Filipino (Tagalog), and four regional Spanish variants to the family. Here is why that matters and who made it happen."
 summary: "Since 7.x shipped, two new locales have joined ChurchCRM — Malayalam and Filipino. Every one was contributed by volunteers."
 keywords: "churchcrm languages, free church software multilingual, churchcrm malayalam, churchcrm filipino tagalog, open source church management"
@@ -70,6 +70,6 @@ We have a lot more languages to reach. If you'd like to help, the community tran
 
 ---
 
-*Want to try ChurchCRM in your language? [Try the live demo](https://churchcrm.io/demo.html) — 47 locales, free forever, self-hosted. Or [read the installation guide](https://docs.churchcrm.io/installation) to set it up on your own server.*
+*Want to try ChurchCRM in your language? [Try the live demo](https://churchcrm.io/demo.html) or [read the installation guide](https://docs.churchcrm.io/installation) to set it up on your own hosting.*
 
 > **Editor's note:** Localized phrases above were drafted by the ChurchCRM team for tone, not final accuracy. Native speakers from each community should review before publication.

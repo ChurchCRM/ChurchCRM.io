@@ -2,13 +2,13 @@
 title: "Church Stories — How ChurchCRM Helps Real Congregations"
 description: "Read stories from churches using ChurchCRM to manage members, giving, events, and attendance. See how we're helping congregations focus on ministry, not admin."
 date: "2026-04-24"
-lastmod: "2026-04-24"
+lastmod: "2026-11-28"
 keywords: "church testimonials, customer stories, church management software reviews, ChurchCRM users"
 ---
 
 ## Real Churches. Real Results.
 
-ChurchCRM has been downloaded more than 25,000 times over the past decade. See how churches use ChurchCRM to organize their day-to-day work.
+ChurchCRM has 25,000+ lifetime downloads and is used by congregations around the world. See how churches use it day to day.
 
 ---
 

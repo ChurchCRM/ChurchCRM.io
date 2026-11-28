@@ -2,7 +2,7 @@
 title: "كيفية المساهمة"
 description: "تعرف على كيفية المساهمة في ChurchCRM. قدم تقارير الأخطاء وإصلاحات الأكواد وتحسينات التوثيق والمزيد."
 date: "2026-03-19"
-lastmod: "2026-03-19"
+lastmod: "2026-11-28"
 ---
 
 نحن نحب سماع الأفكار من مستخدمينا! هذا ما يجعل هذه المنصة رائعة وموثوقة. إذا كان لديك فكرة للمساهمة، يرجى تخصيص لحظة لمشاركتها معنا!
@@ -57,7 +57,7 @@ lastmod: "2026-03-19"
    - [Git](https://github.com/git-guides/install-git) أو [GitHub Desktop](https://desktop.github.com/)
    - [Node.js الإصدار 20+](https://nodejs.org/en/download/)
    - [Docker](https://docs.docker.com/desktop/)
-   - **PHP 8.4+** مع الامتدادات: `bcmath`, `curl`, `gd`, `gettext`, `iconv`, `mbstring`, `mysqli`, `pdo_mysql`, `sodium`, `zip`, `zlib`
+   - [PHP](https://docs.churchcrm.io/installation/system-requirements)
    - [Composer](https://getcomposer.org/download/) (مدير اعتماديات PHP)
 
 2. **استنسخ والإعداد:**
@@ -188,7 +188,7 @@ npm run test:ui           # الاختبار التفاعلي
 - ✅ **قاعدة البيانات:** ORM Propel إلزامي (بدون SQL خام)
 - ✅ **HTML5:** CSS Bootstrap 4.6.2 فقط
 - ✅ **الخدمات:** منطق الأعمال في فئات Service
-- ✅ **PHP 8.4+:** أنواع nullable صريحة
+- ✅ **PHP:** أنواع nullable صريحة
 - ✅ **i18n:** غلّف نص UI باستخدام `gettext()` أو `i18next.t()`
 
 للمعايير الكاملة، انظر `.github/copilot-instructions.md`

@@ -1,20 +1,20 @@
 ---
-title: "ChurchCRM Runs on PHP 8.4. ChurchInfo Doesn't."
+title: "Moving from ChurchInfo to ChurchCRM"
 date: "2026-07-11"
-lastmod: "2026-07-11"
+lastmod: "2026-11-28"
 author: "George Dawoud"
-description: "If your ChurchInfo installation broke after a PHP upgrade, here's why — and how to migrate to ChurchCRM, the actively maintained successor with PHP 8.4 support."
-summary: "ChurchInfo can't run on PHP 8.4. ChurchCRM can — and it imports your data natively. Here's how to make the move."
-keywords: "ChurchInfo to ChurchCRM migration, ChurchInfo PHP 8.4 broken, ChurchCRM PHP 8.4, migrate from ChurchInfo, church management software upgrade"
+description: "If your ChurchInfo installation broke after a PHP upgrade, here's why — and how to migrate to ChurchCRM, the actively maintained project with roots in ChurchInfo."
+summary: "How to prepare your ChurchInfo backup and migrate to ChurchCRM."
+keywords: "ChurchInfo to ChurchCRM migration, ChurchInfo PHP 8.4 broken, migrate from ChurchInfo, church management software upgrade"
 tags: ["Church Management", "Migration", "Self-Hosted"]
 featured_image: "/images/blogs/churchinfo-upgrade-hero.jpg"
-featured_image_alt: "Church entrance portal — a fresh start with ChurchCRM on PHP 8.4"
+featured_image_alt: "Church entrance portal — a fresh start with ChurchCRM"
 image_credit: "Entrance Portal, Fourth Presbyterian Church, Chicago — Wikimedia Commons (public domain)"
 ---
 
 If your ChurchInfo installation just stopped working after a PHP upgrade, you're not alone. And the fix isn't to roll PHP back.
 
-ChurchInfo can't run on PHP 8.4. ChurchCRM can.
+ChurchCRM has roots in the ChurchInfo project from the 1990s.
 
 ## Why ChurchInfo Breaks
 
@@ -22,9 +22,9 @@ ChurchInfo was built for PHP 5.x and early 7.x — versions that reached end-of-
 
 Running PHP 7.x to keep ChurchInfo alive means running software with known, unpatched security vulnerabilities. Your congregation's member data, giving history, and contact records deserve better than that.
 
-## ChurchCRM Runs on PHP 8.4
+## Check current requirements
 
-ChurchCRM is the actively maintained successor to ChurchInfo. We test every release against PHP 8.4 (and 8.5). Security patches ship regularly. The codebase is current.
+ChurchCRM is the actively maintained successor to ChurchInfo. See the [current system requirements](https://docs.churchcrm.io/installation/system-requirements). Only the latest release is supported, and security fixes ship in new releases.
 
 You're not switching to a different philosophy or a different mission — you're stepping forward on the same road, with software that's actually being looked after.
 
@@ -36,7 +36,7 @@ The move is designed to be direct. ChurchCRM's restore tool was built with Churc
 Export it as a `.sql` file using phpMyAdmin or your host's tools. Do this before anything else.
 
 **Step 2 — Install ChurchCRM.**
-Download the latest release from [churchcrm.io](https://churchcrm.io) and run the setup wizard. About 10 minutes on shared hosting.
+Download the latest release from [churchcrm.io](https://churchcrm.io) and run the setup wizard.
 
 **Step 3 — Restore from your ChurchInfo backup.**
 During setup, you'll be prompted to restore from a previous backup. Upload your ChurchInfo `.sql` file. ChurchCRM recognizes the format and upgrades the schema automatically.

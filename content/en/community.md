@@ -2,7 +2,7 @@
 title: "Community"
 description: "The global community behind ChurchCRM: where it happens, how decisions get made, and how you can get involved."
 date: "2026-09-05"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 keywords: "ChurchCRM community, Discord, GitHub, contributors, open-source church, code of conduct"
 ---
 
@@ -20,7 +20,7 @@ Ready to get involved yourself? The **[Contributing Guide](/contributing.html)**
 
 **[GitHub](https://github.com/ChurchCRM)** holds everything durable: issues, discussions, and pull requests. **[docs.churchcrm.io](https://docs.churchcrm.io)** is where churches learn to use the software day to day. **[The blog](https://churchcrm.io/blog)** covers releases, church stories, and tutorials. **[YouTube](https://www.youtube.com/@getChurchCRM)** has walkthroughs and product updates.
 
-For anything private — security reports or general inquiries — email [info@churchcrm.io](mailto:info@churchcrm.io) or [security@churchcrm.io](mailto:security@churchcrm.io) (see the [Security Policy](/security.html)).
+For general inquiries, email [info@churchcrm.io](mailto:info@churchcrm.io). Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new).
 
 ---
 
@@ -34,7 +34,7 @@ It's not a top-down hierarchy, so some discussions take longer — the tradeoff 
 
 ## History & Evolution
 
-ChurchCRM has existed in various forms since the 1990s (as ChurchInfo). It's still here because the community kept investing in it — fixing bugs, translating it, documenting it, supporting each other. That's still how it works today: **the project only improves because volunteers choose to make it better.**
+ChurchCRM has roots in the ChurchInfo project from the 1990s. Volunteers continue to fix bugs, translate and document the software, and help one another.
 
 ---
 

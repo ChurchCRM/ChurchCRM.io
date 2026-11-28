@@ -15,7 +15,7 @@ social_image_alt: ""
 
 ChurchCRM is free, open-source, self-hosted software that helps churches manage their congregation (people, families, groups, giving and the everyday work of the office) so staff can spend less time on paperwork and more time on ministry. There is no subscription, and the data stays with each church.
 
-We've been open source since 2014, and we still do this as a small, mostly volunteer effort. I maintain the project part-time, around a full-time job. What has changed is the help around us.
+ChurchCRM has roots in the ChurchInfo project from the 1990s, and we still do this as a small, mostly volunteer effort. I maintain the project part-time, around a full-time job. What has changed is the help around us.
 
 ## From records to real church workflows
 
@@ -35,7 +35,7 @@ The reach isn't just engineering. AI helped us create a new website at [churchcr
 
 We also treat AI as an experimentation platform, not a single coding assistant. We started with GitHub Copilot, then added Claude, ChatGPT, Grok and Gemini, plus the bot that helps in our Discord. We deliberately run code, writing and reviews through several different AI styles so no single model's idea or bias makes it through unchanged. That variety is how we keep quality up.
 
-Community support works the same way. In Discord, NanoClaw offers 24/7 help in the requester's language, even while I sleep. When someone files a ticket, a bot opens it and points them to a place to follow progress. Those real questions have made debugging easier and the install process friendlier, because the documentation gets updated from what people actually ask.
+Community support works the same way. In Discord, NanoClaw helps answer questions in the requester’s language. Most Discord questions are answered within hours. When someone files a ticket, a bot opens it and points them to a place to follow progress. Those real questions have made debugging easier and the install process friendlier, because the documentation gets updated from what people actually ask.
 
 Localization has always been a big part of serving churches well. ChurchCRM ships with 49 locales, and many of those translations now come from AI.
 

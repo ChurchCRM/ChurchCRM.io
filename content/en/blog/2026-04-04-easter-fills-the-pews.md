@@ -1,7 +1,7 @@
 ---
 title: "Easter Fills the Pews. But Who Was There?"
 date: "2026-04-04"
-lastmod: "2026-04-04"
+lastmod: "2026-11-28"
 author: "George Dawoud"
 description: "Easter Sunday is the most attended day of the year. But do you know who walked through your doors—and whether anyone followed up? Here's how ChurchCRM helps churches turn first-time visitors into lifelong members."
 summary: "How ChurchCRM helps churches turn Easter visitors into lifelong members—with attendance tracking, visitor follow-up tools, and 49 language support."
@@ -84,7 +84,7 @@ Easter Sunday draws people from every background in your community. ChurchCRM sp
 This matters especially in Kenya, Ghana, South Africa, and across the African diaspora—communities where Easter Sunday draws hundreds of visitors and where the follow-up must happen in the language of the heart, not just the language of the office software.
 
 * **49 languages** supported out of the box
-* **$0 monthly cost** — free forever, for every church
+* **Free and open source under the MIT License** — no software license or subscription fees
 * **10+ years** of open-source development
 
 ## Your Easter Follow-Up Workflow in 5 Steps
@@ -103,6 +103,6 @@ Whether you're setting up ChurchCRM for the first time this week or you've used 
 
 Easter is a miracle every year. People who haven't thought about church in twelve months feel something pull them toward the sanctuary. They come dressed in their best. They sit in unfamiliar pews. They sing songs they half-remember. They leave with something stirred inside them—something that could become faith, or could simply fade back into the ordinary week if no one reaches out.
 
-You don't need a commercial software platform charging you $200 a month to follow up on that moment. You need a tool that works, that your volunteers can use in any language, and that helps your pastoral team be the shepherds they were called to be.
+Choose a tool that helps volunteers and pastoral staff follow up with visitors after the service.
 
 ChurchCRM has been that tool for over 2,000 churches across more than 45 languages for more than a decade. It's free. It's open-source. And it starts with one Easter Sunday, one guest record, and one follow-up call that might change someone's life.
