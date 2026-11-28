@@ -127,6 +127,28 @@ test.describe('navbar', () => {
     }
   });
 
+  test('opens the Product dropdown on desktop and inside the mobile menu', async ({ page }) => {
+    for (const width of [390, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('/');
+
+      const menu = page.locator('#navbarNav');
+      if (width === 390) {
+        const toggle = page.locator('.navbar-toggler');
+        await expect(menu).toBeHidden();
+        await toggle.click();
+        await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+      }
+      await expect(menu).toBeVisible();
+
+      const product = menu.locator('[data-bs-toggle="dropdown"]').first();
+      const screenshots = menu.locator('.dropdown-item[href="/screenshots/"]');
+      await expect(screenshots).toBeHidden();
+      await product.click();
+      await expect(screenshots).toBeVisible();
+    }
+  });
+
   test('blog is top-level in English', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('.navbar-nav > .nav-item > a.nav-link[href="/blog/"]')).toBeAttached();

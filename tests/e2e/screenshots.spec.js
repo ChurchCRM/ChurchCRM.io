@@ -49,7 +49,7 @@ test.describe('home and blog use localized captures', () => {
       const hits = trackLocalScreenshotRequests(page);
       await page.goto(path);
       const srcs = await page.$$eval('img[src*="cdn.churchcrm.io/screenshots"]', (is) => is.map((i) => i.getAttribute('src')));
-      expect(srcs.length).toBeGreaterThanOrEqual(5);
+      expect(srcs.length).toBeGreaterThanOrEqual(6);
       for (const s of srcs) expect(s).toContain(`/screenshots/${lang}/desktop/`);
       const hero = page.locator('.ed-hero picture img');
       const preload = page.locator('link[rel="preload"][as="image"]');
