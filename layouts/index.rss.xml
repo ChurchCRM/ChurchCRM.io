@@ -10,7 +10,7 @@
     <atom:link href="{{ "index.xml" | absLangURL }}" rel="self" type="application/rss+xml" />
     {{- /* The home page's own RegularPages leave out blog posts. */ -}}
     {{- $pages := .RegularPages -}}
-    {{- if .IsHome }}{{ $pages = where site.RegularPages "Section" "blog" }}{{ end -}}
+    {{- if .IsHome }}{{ with where site.RegularPages "Section" "blog" }}{{ $pages = . }}{{ end }}{{ end -}}
     {{- range first 50 $pages.ByLastmod.Reverse }}
     {{- $itemDesc := .Description | default (.Summary | plainify) -}}
     {{- $pubDate := now -}}
