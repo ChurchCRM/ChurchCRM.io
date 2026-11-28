@@ -27,13 +27,13 @@ ChurchCRM is designed for:
 - Self-service member portal for congregation members
 - Role-based permissions and privacy controls
 - CSV import/export and data backup utilities
-- 45+ language support (community-contributed translations)
+- 49 languages (community-contributed translations)
 
 ## Pricing
 
 ChurchCRM is 100% free. There are no subscription tiers, no per-member fees, no paid add-ons,
-and no vendor lock-in. Hosting costs (shared hosting, VPS, or a home server) are the only
-ongoing cost, typically $0-$10/month depending on the provider.
+and no vendor lock-in. Hosting can cost $0/month on an existing or donated server.
+Shared hosting typically costs $3-$10/month. VPS and dedicated hosting can cost more.
 
 ## Technical Requirements
 
@@ -44,10 +44,11 @@ ongoing cost, typically $0-$10/month depending on the provider.
 
 ## Installation
 
-ChurchCRM installs via three methods:
-1. Softaculous one-click installer (available on most cPanel hosts)
-2. Manual cPanel installation using File Manager and MySQL Databases
-3. Direct download from GitHub and FTP upload
+ChurchCRM can be installed using:
+1. Softaculous one-click installation on hosts that offer Softaculous
+2. Manual cPanel installation on shared hosting
+3. Manual installation on your own Linux server or VPS
+4. Docker Compose using the official ChurchCRM image
 
 Full installation guide: https://churchcrm.io/install.html
 
@@ -70,7 +71,7 @@ Full installation guide: https://churchcrm.io/install.html
 
 ## Languages
 
-ChurchCRM is available in 45+ languages including English, Spanish, Portuguese, French,
+ChurchCRM is available in 49 languages, including English, Spanish, Portuguese, French,
 German, Russian, Chinese, Arabic, and many more. Language packs are community-maintained
 via the POEditor translation project.
 
