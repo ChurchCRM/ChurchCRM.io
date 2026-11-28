@@ -7,7 +7,7 @@ summary: "AI has changed how fast we can serve churches: 51 releases in 12 month
 author: "George Dawoud"
 keywords: "AI church software, open source church management, ChurchCRM AI, free church software, church technology"
 tags: ["Community", "Open Source", "AI"]
-featured_image: "https://cdn.churchcrm.io/screenshots/en/desktop/dashboard-people.png"
+featured_image: "/images/blogs/how-ai-evolved-churchcrm.png"
 featured_image_alt: "ChurchCRM people dashboard"
 social_image: ""
 social_image_alt: ""
