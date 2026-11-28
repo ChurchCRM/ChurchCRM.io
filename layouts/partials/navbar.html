@@ -121,7 +121,7 @@
                         {{ end }}
                         <li><hr class="dropdown-divider"></li>
                         <li>
-                            <a class="dropdown-item" href="/contributing.html">
+                            <a class="dropdown-item" href="{{ with .Site.GetPage "/contributing.md" }}{{ .RelPermalink }}{{ else }}/contributing.html{{ end }}">
                                 {{ i18n "nav_contributing" }}
                             </a>
                         </li>
