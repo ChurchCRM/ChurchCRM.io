@@ -2,7 +2,7 @@
 author: "George Dawoud"
 title: "From a Simple Question: The Story of How ChurchCRM Started"
 date: "2026-01-15"
-lastmod: "2026-04-23"
+lastmod: "2026-11-28"
 description: "ChurchCRM didn't start with a product vision or a startup pitch. It started with a question no one in our church could answer: how many people do we actually have?"
 summary: "How a question at a church volunteer meeting led to an open-source project used by congregations around the world."
 keywords: "churchcrm history, open source church management software story, free church software origin, churchcrm founder"

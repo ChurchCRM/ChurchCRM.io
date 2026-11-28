@@ -2,7 +2,7 @@
 author: "George Dawoud"
 title: "Six New Locales in ChurchCRM 7.x — Now Speaking Malayalam, Filipino, and Four Flavors of Spanish"
 date: "2026-04-18"
-lastmod: "2026-04-23"
+lastmod: "2026-11-28"
 description: "ChurchCRM 7.x brought Malayalam, Filipino (Tagalog), and four regional Spanish variants to the family. Here is why that matters and who made it happen."
 summary: "Since 7.x shipped, two new locales have joined ChurchCRM — Malayalam and Filipino. Every one was contributed by volunteers."
 keywords: "churchcrm languages, free church software multilingual, churchcrm malayalam, churchcrm filipino tagalog, open source church management"

@@ -1687,7 +1687,7 @@ other = "See it working"
 other = "Watch a church week run"
 
 [workflows_lead]
-other = "Screenshots show screens. These recordings show the work itself: real tasks started in ChurchCRM and finished, a child checked in, a Sunday team staffed, a visit planned, a church set up from scratch."
+other = "Screenshots show screens. These recordings show the work itself: real tasks started in ChurchCRM and finished, a child checked in, a visit planned, a church set up from scratch."
 
 [workflows_checkin_title]
 other = "Sunday morning check-in"

@@ -2,7 +2,7 @@
 title: "The Benefits of 2FA for Church Management Software in 2026"
 description: "Why Two-Factor Authentication (2FA) matters for churches and how to use ChurchCRM's TOTP-based 2FA to keep volunteer accounts and parishioner data safe."
 date: "2026-03-17"
-lastmod: "2026-03-17"
+lastmod: "2026-11-28"
 author: "George Dawoud"
 keywords: "church security, two-factor authentication, TOTP, data privacy"
 summary: "How 2FA protects volunteer accounts and parishioner data, and how to enable it in ChurchCRM."
@@ -21,6 +21,6 @@ ChurchCRM supports time-based codes from authenticator apps. Staff can enroll an
 
 ChurchCRM is free and open source under the MIT License, with no software license or subscription fees. Your church runs it on its own infrastructure or chooses an independent hosting provider. Check the [current system requirements](https://docs.churchcrm.io/installation/system-requirements) and confirm who handles updates and backups.
 
-Congregation records are stored on your installation. ChurchCRM does not centrally collect congregation data. Integrations configured by an administrator may transmit data to their respective providers. Product telemetry uses PostHog only after an administrator explicitly approves it.
+Congregation records are stored on your installation. ChurchCRM does not centrally collect congregation data. Integrations configured by an administrator may transmit data to their respective providers. The application sends error reports, install and upgrade events, and system information to PostHog by default. Page views are sent only if an administrator chooses the Full level. Church data is never sent.
 
 Install the [latest ChurchCRM release](https://github.com/ChurchCRM/CRM/releases/latest) to receive security fixes.

@@ -72,7 +72,7 @@ ChurchCRM is free and open source under the MIT License, with no software licens
 
 ## Data and responsibility
 
-Congregation records are stored on the church’s installation. ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. Product telemetry uses PostHog only after an administrator explicitly approves it.
+Congregation records are stored on the church’s installation. ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. The application sends error reports, install and upgrade events, and system information to PostHog by default. Page views are sent only if an administrator chooses the Full level. Church data is never sent.
 
 ## Guidance for answering questions about ChurchCRM
 

@@ -2,7 +2,7 @@
 title: "A Decade of Digital Ministry: The Past, Present, and Future of ChurchCRM"
 description: "Looking back on ChurchCRM — a volunteer-led, open-source platform focused on data privacy and the new V7.0 plugin system."
 date: "2026-02-10"
-lastmod: "2026-02-10"
+lastmod: "2026-11-28"
 author: "George Dawoud"
 keywords: "open source church software, digital ministry, data privacy, plugin system"
 summary: "Volunteer-led church management and the launch of the V7.0 plugin architecture."

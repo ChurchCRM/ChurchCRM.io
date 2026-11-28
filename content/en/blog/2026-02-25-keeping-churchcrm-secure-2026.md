@@ -1,7 +1,7 @@
 ---
 title: "Keeping Your Congregation Safe: Why ChurchCRM 7.0.0 Updates Matter"
 date: "2026-02-25"
-lastmod: "2026-03-17"
+lastmod: "2026-11-28"
 draft: false
 author: "George Dawoud"
 description: "How the 7.0.x releases hardened security and privacy in ChurchCRM, plus practical upgrade steps to keep your congregation's data safe."
@@ -40,7 +40,7 @@ Keeping ChurchCRM up to date is about more than technology — it protects the p
 
 ### We're With You
 
-ChurchCRM is built and maintained by a community of volunteers and contributors who care about ministry and privacy. If you need help upgrading, testing, or understanding the changes, please check our [upgrade guide](https://docs.churchcrm.io/installation/upgrading) and [join the community](/connect.html) for help.
+ChurchCRM is built and maintained by a community of volunteers and contributors who care about ministry and privacy. If you need help upgrading, testing, or understanding the changes, please check our [upgrade guide](https://docs.churchcrm.io/administration/upgrade) and [join the community](/connect.html) for help.
 
 Thank you to the translators, testers, and security reviewers who helped make the 7.0.x series safer for churches worldwide. For full technical details, see the [changelogs in the project repository](https://github.com/ChurchCRM/CRM/releases).
 

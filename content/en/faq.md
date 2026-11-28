@@ -2,7 +2,7 @@
 title: "Frequently Asked Questions"
 description: "Answers to the questions churches need answered before adopting ChurchCRM — cost, data ownership, scalability, support, and getting started."
 date: "2026-03-16"
-lastmod: "2026-09-05"
+lastmod: "2026-11-28"
 layout: faq
 faqs:
   - q: "Is ChurchCRM right for our church?"
@@ -15,7 +15,7 @@ faqs:
 
   - q: "What does self-hosting mean, and why does it matter?"
     a: >-
-      Your church runs ChurchCRM on its own server or with an independent hosting provider. The ChurchCRM project does not provide managed hosting. Check the [system requirements](https://docs.churchcrm.io/installation/system-requirements) and ask your host which maintenance and backups are included.
+      Your church runs ChurchCRM on its own server or with an independent hosting provider. The ChurchCRM project does not provide managed hosting. Check the system requirements: <https://docs.churchcrm.io/installation/system-requirements> and ask your host which maintenance and backups are included.
 
   - q: "Can we move or export our data if we need to?"
     a: >-
@@ -23,7 +23,7 @@ faqs:
 
   - q: "Does ChurchCRM work for larger churches?"
     a: >-
-      Capacity depends on congregation size, usage, ChurchCRM configuration and hosting resources. Review the [system requirements](https://docs.churchcrm.io/installation/system-requirements) when choosing a plan.
+      Capacity depends on congregation size, usage, ChurchCRM configuration and hosting resources. Review the system requirements: <https://docs.churchcrm.io/installation/system-requirements> when choosing a plan.
 
   - q: "Can we try ChurchCRM before installing?"
     a: >-
@@ -39,7 +39,7 @@ faqs:
 
   - q: "Where does our data live?"
     a: >-
-      Congregation records live on your installation. ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. Product telemetry goes to PostHog only after an administrator explicitly approves it.
+      Congregation records live on your installation. ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. The application sends error reports, install and upgrade events, and system information to PostHog by default. Page views are sent only if an administrator chooses the Full level. Church data is never sent.
 
   - q: "How do we get help or report issues?"
     a: >-
@@ -61,7 +61,7 @@ faqs:
       ChurchCRM 7.x brought a complete interface redesign (cleaner, dark mode, better mobile support),
       a plugin ecosystem for extending functionality, OpenStreetMap integration (no API key needed),
       expanded check-in capabilities, and a central Export Hub for data exports. See the
-      [upgrade guide](https://docs.churchcrm.io/installation/upgrading) if you are moving from 6.x.
+      [upgrade guide](https://docs.churchcrm.io/administration/upgrade) if you are moving from 6.x.
 
 
 ---

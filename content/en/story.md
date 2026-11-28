@@ -2,7 +2,7 @@
 title: "The Story of ChurchCRM"
 description: "How a simple question asked by church volunteers led to a free, open-source church management system downloaded more than 25,000 times worldwide."
 date: "2026-04-23"
-lastmod: "2026-09-05"
+lastmod: "2026-11-28"
 keywords: "ChurchCRM history, origin story, church management software, open-source church tools"
 ---
 

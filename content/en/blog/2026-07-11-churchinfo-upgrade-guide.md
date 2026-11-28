@@ -1,7 +1,7 @@
 ---
 title: "Moving from ChurchInfo to ChurchCRM"
 date: "2026-07-11"
-lastmod: "2026-07-11"
+lastmod: "2026-11-28"
 author: "George Dawoud"
 description: "If your ChurchInfo installation broke after a PHP upgrade, here's why — and how to migrate to ChurchCRM, the actively maintained project with roots in ChurchInfo."
 summary: "How to prepare your ChurchInfo backup and migrate to ChurchCRM."

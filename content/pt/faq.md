@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes"
 description: "Perguntas comuns sobre instalacao, acesso, solucao de problemas e boas praticas do ChurchCRM."
 date: "2026-03-16"
-lastmod: "2026-03-16"
+lastmod: "2026-11-28"
 layout: faq
 faqs:
   - q: "O ChurchCRM e realmente gratuito e open source?"
@@ -11,7 +11,7 @@ faqs:
 
   - q: "Preciso de meu próprio servidor, ou posso instalar o ChurchCRM no meu computador local?"
     a: >-
-      Você hospeda o ChurchCRM ou escolhe um provedor independente. O projeto não oferece hospedagem gerenciada. O custo depende do provedor e do plano. Uma conta compatível existente pode evitar custos adicionais. A capacidade depende do tamanho da congregação, do uso, da configuração e dos recursos de hospedagem. [requisitos do sistema](https://docs.churchcrm.io/installation/system-requirements)
+      Você hospeda o ChurchCRM ou escolhe um provedor independente. O projeto não oferece hospedagem gerenciada. O custo depende do provedor e do plano. Uma conta compatível existente pode evitar custos adicionais. A capacidade depende do tamanho da congregação, do uso, da configuração e dos recursos de hospedagem. requisitos do sistema: <https://docs.churchcrm.io/installation/system-requirements>. Para instalar em um computador local, use o Docker: <https://docs.churchcrm.io/installation/docker>
 
   - q: "Onde posso testar o ChurchCRM antes de instalar?"
     a: >-
@@ -19,7 +19,7 @@ faqs:
 
   - q: "Quais sao os requisitos do servidor?"
     a: >-
-      [requisitos do sistema](https://docs.churchcrm.io/installation/system-requirements)
+      requisitos do sistema: <https://docs.churchcrm.io/installation/system-requirements>
 
   - q: "Qual e a forma mais rapida de instalar o ChurchCRM?"
     a: "Siga o guia de instalacao em [/pt/install.html](/pt/install.html). Se o seu provedor tiver Softaculous, normalmente e o caminho mais rapido."
@@ -53,7 +53,7 @@ faqs:
 
   - q: "Onde ficam os dados da nossa congregação?"
     a: >-
-      Os registros da congregação ficam na sua instalação. O projeto não coleta esses dados de forma centralizada. Integrações configuradas pelo administrador podem enviar dados aos respectivos provedores. O aplicativo só envia telemetria ao PostHog após a aprovação explícita de um administrador.
+      Os registros da congregação ficam na sua instalação. O projeto não coleta esses dados de forma centralizada. Integrações configuradas pelo administrador podem enviar dados aos respectivos provedores. Por padrão, o aplicativo envia ao PostHog relatórios de erros, eventos de instalação e atualização e informações do sistema. As visualizações de página só são enviadas se um administrador escolher o nível Full. Os dados da igreja nunca são enviados.
 
 
 ---

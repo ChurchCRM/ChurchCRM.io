@@ -2,7 +2,7 @@
 title: "Foire Aux Questions"
 description: "Questions fréquentes sur l'installation, la connexion, le dépannage et les bonnes pratiques de ChurchCRM."
 date: "2026-03-16"
-lastmod: "2026-03-16"
+lastmod: "2026-11-28"
 layout: faq
 faqs:
   - q: "ChurchCRM est-il vraiment gratuit et open source ?"
@@ -11,7 +11,7 @@ faqs:
 
   - q: "Ai-je besoin de mon propre serveur, ou puis-je installer ChurchCRM sur mon ordinateur local ?"
     a: >-
-      Vous hébergez ChurchCRM vous-même ou choisissez un hébergeur indépendant. Le projet ne propose pas d’hébergement géré. Le coût dépend du prestataire et de l’offre. Un compte compatible existant peut éviter des frais supplémentaires. La capacité dépend de la taille de la communauté, de l’utilisation, de la configuration et des ressources d’hébergement. [configuration requise](https://docs.churchcrm.io/installation/system-requirements)
+      Vous hébergez ChurchCRM vous-même ou choisissez un hébergeur indépendant. Le projet ne propose pas d’hébergement géré. Le coût dépend du prestataire et de l’offre. Un compte compatible existant peut éviter des frais supplémentaires. La capacité dépend de la taille de la communauté, de l’utilisation, de la configuration et des ressources d’hébergement. configuration requise: <https://docs.churchcrm.io/installation/system-requirements>. Pour une installation sur un ordinateur local, utilisez Docker: <https://docs.churchcrm.io/installation/docker>
 
   - q: "Où puis-je essayer ChurchCRM avant l'installation ?"
     a: >-
@@ -19,7 +19,7 @@ faqs:
 
   - q: "Quelles sont les exigences serveur ?"
     a: >-
-      [configuration requise](https://docs.churchcrm.io/installation/system-requirements)
+      configuration requise: <https://docs.churchcrm.io/installation/system-requirements>
 
   - q: "Quelle est la méthode la plus rapide pour installer ChurchCRM ?"
     a: "Suivez le guide d'installation : [/fr/install.html](/fr/install.html). Si Softaculous est disponible chez votre hébergeur, c'est souvent la méthode la plus rapide."
@@ -53,7 +53,7 @@ faqs:
 
   - q: "Où sont stockées les données de notre communauté ?"
     a: >-
-      Les données de la communauté sont stockées dans votre installation. Le projet ne les collecte pas de façon centralisée. Les intégrations configurées par un administrateur peuvent transmettre des données à leurs prestataires. L’application n’envoie de télémétrie à PostHog qu’après l’accord explicite d’un administrateur.
+      Les données de la communauté sont stockées dans votre installation. Le projet ne les collecte pas de façon centralisée. Les intégrations configurées par un administrateur peuvent transmettre des données à leurs prestataires. Par défaut, l’application envoie à PostHog les rapports d’erreurs, les événements d’installation et de mise à niveau et des informations système. Les pages vues ne sont envoyées que si un administrateur choisit le niveau Full. Les données de l’église ne sont jamais envoyées.
 
 
 ---

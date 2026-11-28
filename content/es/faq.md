@@ -2,7 +2,7 @@
 title: "Preguntas Frecuentes"
 description: "Preguntas comunes sobre instalación, acceso, solución de problemas y buenas prácticas de ChurchCRM."
 date: "2026-03-16"
-lastmod: "2026-03-16"
+lastmod: "2026-11-28"
 layout: faq
 faqs:
   - q: "¿ChurchCRM realmente es gratis y de código abierto?"
@@ -11,7 +11,7 @@ faqs:
 
   - q: "¿Necesito mi propio servidor, o puedo instalar ChurchCRM en mi computadora local?"
     a: >-
-      Puedes alojar ChurchCRM por tu cuenta o elegir un proveedor independiente. El proyecto no ofrece alojamiento administrado. El costo depende del proveedor y el plan, y una cuenta compatible existente puede evitar gastos adicionales. La capacidad depende del tamaño de la congregación, el uso, la configuración y los recursos del alojamiento. [requisitos del sistema](https://docs.churchcrm.io/installation/system-requirements)
+      Puedes alojar ChurchCRM por tu cuenta o elegir un proveedor independiente. El proyecto no ofrece alojamiento administrado. El costo depende del proveedor y el plan, y una cuenta compatible existente puede evitar gastos adicionales. La capacidad depende del tamaño de la congregación, el uso, la configuración y los recursos del alojamiento. requisitos del sistema: <https://docs.churchcrm.io/installation/system-requirements>. Para instalarlo en una computadora local, usa Docker: <https://docs.churchcrm.io/installation/docker>
 
   - q: "¿Dónde puedo probar ChurchCRM antes de instalarlo?"
     a: >-
@@ -19,7 +19,7 @@ faqs:
 
   - q: "¿Cuáles son los requisitos del servidor?"
     a: >-
-      [requisitos del sistema](https://docs.churchcrm.io/installation/system-requirements)
+      requisitos del sistema: <https://docs.churchcrm.io/installation/system-requirements>
 
   - q: "¿Cuál es la forma más rápida de instalar ChurchCRM?"
     a: "Sigue la guía en [/es/install.html](/es/install.html). Si tu hosting ofrece Softaculous, normalmente es la opción más rápida."
@@ -53,7 +53,7 @@ faqs:
 
   - q: "¿Dónde se guardan los datos de nuestra congregación?"
     a: >-
-      Los registros se guardan en tu instalación. El proyecto no recopila datos de la congregación de forma centralizada. Las integraciones que configura un administrador pueden transmitir datos a sus proveedores. La aplicación envía telemetría a PostHog solo con la aprobación explícita de un administrador.
+      Los registros se guardan en tu instalación. El proyecto no recopila datos de la congregación de forma centralizada. Las integraciones que configura un administrador pueden transmitir datos a sus proveedores. La aplicación envía a PostHog de forma predeterminada informes de errores, eventos de instalación y actualización e información del sistema. Las vistas de página solo se envían si un administrador elige el nivel Full. Los datos de la iglesia nunca se envían.
 
 
 ---

@@ -2,7 +2,7 @@
 title: "常见问题"
 description: "关于 ChurchCRM 安装、登录、排错和最佳实践的常见问题。"
 date: "2026-03-16"
-lastmod: "2026-03-16"
+lastmod: "2026-11-28"
 layout: faq
 faqs:
   - q: "ChurchCRM 真的是免费且开源吗？"
@@ -11,7 +11,7 @@ faqs:
 
   - q: "我需要自己的服务器吗？还是可以将 ChurchCRM 安装在本地计算机上？"
     a: >-
-      您可以自行托管 ChurchCRM，或选择独立托管服务商。项目不提供托管服务。费用取决于服务商和方案，已有兼容账户可能无需额外付费。容量取决于会众规模、使用情况、配置和托管资源。 [系统要求](https://docs.churchcrm.io/installation/system-requirements)
+      您可以自行托管 ChurchCRM，或选择独立托管服务商。项目不提供托管服务。费用取决于服务商和方案，已有兼容账户可能无需额外付费。容量取决于会众规模、使用情况、配置和托管资源。 系统要求：<https://docs.churchcrm.io/installation/system-requirements>。 如需安装在本地计算机上，请使用 Docker：<https://docs.churchcrm.io/installation/docker>
 
   - q: "安装前可以在哪里体验 ChurchCRM？"
     a: >-
@@ -19,7 +19,7 @@ faqs:
 
   - q: "服务器要求是什么？"
     a: >-
-      [系统要求](https://docs.churchcrm.io/installation/system-requirements)
+      系统要求：<https://docs.churchcrm.io/installation/system-requirements>
 
   - q: "最快的安装方式是什么？"
     a: "请参考安装指南：[/zh/install.html](/zh/install.html)。如果主机提供 Softaculous，通常是最快的方法。"
@@ -53,7 +53,7 @@ faqs:
 
   - q: "我们的会众数据存放在哪里？"
     a: >-
-      会众记录存放在您自己的安装实例中。ChurchCRM 项目不会集中收集会众数据。管理员配置的集成可能将数据发送给相应的服务商。只有在管理员明确批准后，应用才会向 PostHog 发送遥测数据。
+      会众记录存放在您自己的安装实例中。ChurchCRM 项目不会集中收集会众数据。管理员配置的集成可能将数据发送给相应的服务商。应用默认向 PostHog 发送错误报告、安装和升级事件以及系统信息。只有当管理员选择 Full 级别时才会发送页面浏览数据。教会数据永远不会发送。
 
 
 ---

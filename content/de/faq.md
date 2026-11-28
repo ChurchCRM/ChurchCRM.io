@@ -2,7 +2,7 @@
 title: "Häufige Fragen"
 description: "Häufige Fragen zu Installation, Anmeldung, Fehlerbehebung und Best Practices für ChurchCRM."
 date: "2026-03-16"
-lastmod: "2026-03-16"
+lastmod: "2026-11-28"
 layout: faq
 faqs:
   - q: "Ist ChurchCRM wirklich kostenlos und Open Source?"
@@ -11,7 +11,7 @@ faqs:
 
   - q: "Brauche ich einen eigenen Server, oder kann ich ChurchCRM auf meinem lokalen Computer installieren?"
     a: >-
-      Sie betreiben ChurchCRM selbst oder wählen einen unabhängigen Hosting-Anbieter. Das Projekt bietet kein Managed Hosting an. Die Kosten hängen von Anbieter und Tarif ab. Ein vorhandenes kompatibles Hosting-Konto kann ohne Zusatzkosten genutzt werden. Die Kapazität hängt von Gemeindegröße, Nutzung, Konfiguration und Hosting-Ressourcen ab. [Systemanforderungen](https://docs.churchcrm.io/installation/system-requirements)
+      Sie betreiben ChurchCRM selbst oder wählen einen unabhängigen Hosting-Anbieter. Das Projekt bietet kein Managed Hosting an. Die Kosten hängen von Anbieter und Tarif ab. Ein vorhandenes kompatibles Hosting-Konto kann ohne Zusatzkosten genutzt werden. Die Kapazität hängt von Gemeindegröße, Nutzung, Konfiguration und Hosting-Ressourcen ab. Systemanforderungen: <https://docs.churchcrm.io/installation/system-requirements>. Für die Installation auf einem lokalen Computer nutzen Sie Docker: <https://docs.churchcrm.io/installation/docker>
 
   - q: "Wo kann ich ChurchCRM vor der Installation testen?"
     a: >-
@@ -19,7 +19,7 @@ faqs:
 
   - q: "Welche Serveranforderungen gibt es?"
     a: >-
-      [Systemanforderungen](https://docs.churchcrm.io/installation/system-requirements)
+      Systemanforderungen: <https://docs.churchcrm.io/installation/system-requirements>
 
   - q: "Was ist der schnellste Installationsweg?"
     a: "Folgen Sie der Installationsanleitung unter [/de/install.html](/de/install.html). Wenn Ihr Hoster Softaculous anbietet, ist das meist der schnellste Weg."
@@ -53,7 +53,7 @@ faqs:
 
   - q: "Wo liegen unsere Gemeindedaten?"
     a: >-
-      Gemeindedaten werden in Ihrer Installation gespeichert. Das Projekt sammelt sie nicht zentral. Von Administratoren eingerichtete Integrationen können Daten an ihre Anbieter übermitteln. Die Anwendung sendet Telemetrie erst nach ausdrücklicher Zustimmung eines Administrators an PostHog.
+      Gemeindedaten werden in Ihrer Installation gespeichert. Das Projekt sammelt sie nicht zentral. Von Administratoren eingerichtete Integrationen können Daten an ihre Anbieter übermitteln. Die Anwendung sendet standardmäßig Fehlerberichte, Installations- und Upgrade-Ereignisse sowie Systeminformationen an PostHog. Seitenaufrufe werden nur gesendet, wenn ein Administrator die Stufe „Full“ wählt. Gemeindedaten werden nie gesendet.
 
 
 ---

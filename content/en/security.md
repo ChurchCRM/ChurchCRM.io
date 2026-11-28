@@ -2,7 +2,7 @@
 title: "Security Policy"
 description: "How to report security vulnerabilities in ChurchCRM and stay informed about security patches and CVE disclosures."
 date: "2026-04-23"
-lastmod: "2026-04-23"
+lastmod: "2026-11-28"
 ---
 
 ## Stay Informed

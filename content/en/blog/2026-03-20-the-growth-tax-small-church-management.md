@@ -2,7 +2,7 @@
 author: "George Dawoud"
 title: "Why Small Churches are Moving to Open Source in 2026"
 date: "2026-03-20"
-lastmod: "2026-03-20"
+lastmod: "2026-11-28"
 description: "Most ChMS platforms charge you more as your congregation grows. Here is why self-hosting ChurchCRM is the professional-grade alternative to subscription creep."
 summary: "Why self-hosting ChurchCRM is the professional-grade alternative to subscription creep for small and growing churches."
 keywords: "small church software, open source church management, self-hosted ChMS, free church CRM"
@@ -27,7 +27,7 @@ Every "Best ChMS 2026" list will tell you to go cloud-native for "seamless" acce
 
 **The Reality:**
 When comparing tools, check how each provider prices growth, handles data exports and provides access if you cancel.
-ChurchCRM is self-hosted. An existing compatible hosting account may cost you nothing extra, and administrators can export all ChurchCRM data through the Admin panel. ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. Product telemetry uses PostHog only after an administrator explicitly approves it.
+ChurchCRM is self-hosted. An existing compatible hosting account may cost you nothing extra, and administrators can export all ChurchCRM data through the Admin panel. ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. The application sends error reports, install and upgrade events, and system information to PostHog by default. Page views are sent only if an administrator chooses the Full level. Church data is never sent.
 
 ### Features That Actually Matter
 

@@ -2,7 +2,7 @@
 title: "Community"
 description: "The global community behind ChurchCRM: where it happens, how decisions get made, and how you can get involved."
 date: "2026-09-05"
-lastmod: "2026-10-15"
+lastmod: "2026-11-28"
 keywords: "ChurchCRM community, Discord, GitHub, contributors, open-source church, code of conduct"
 ---
 

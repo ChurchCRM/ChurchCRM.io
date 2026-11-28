@@ -2,7 +2,7 @@
 title: "About ChurchCRM"
 description: "ChurchCRM is a free, open-source church management system built by a global community to serve the mission of the Church. No fees. No vendor lock-in. Your data, always."
 date: "2026-04-23"
-lastmod: "2026-09-14"
+lastmod: "2026-11-28"
 ---
 
 ## Our Mission
@@ -52,7 +52,7 @@ This diversity of contribution is ChurchCRM's greatest strength. The project imp
 Your congregation's data is sacred. We treat it that way:
 
 - Congregation records are stored on your installation.
-- ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. Product telemetry uses PostHog only after an administrator explicitly approves it.
+- ChurchCRM does not centrally collect congregation data. Administrator-configured integrations may transmit data to their providers. The application sends error reports, install and upgrade events, and system information to PostHog by default. Page views are sent only if an administrator chooses the Full level. Church data is never sent.
 - Administrators can export all ChurchCRM data through the Admin panel.
 - **Self-hosted** — Your church controls where ChurchCRM runs. The ChurchCRM project does not provide hosting.
 - **Transparent security practices** — Our [Security Policy](/security.html) explains exactly how we protect data.

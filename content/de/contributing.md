@@ -2,7 +2,7 @@
 title: "Wie man Beiträgt"
 description: "Erfahren Sie, wie Sie zu ChurchCRM beitragen können. Reichen Sie Fehlerberichte, Code-Patches, Dokumentationsverbesserungen und vieles mehr ein."
 date: "2026-03-19"
-lastmod: "2026-03-19"
+lastmod: "2026-11-28"
 ---
 
 Wir lieben es, Ideen von unseren Benutzern zu hören! Das macht diese Plattform so großartig und vielseitig. Wenn Sie eine Idee zum Beitragen haben, nehmen Sie sich bitte einen Moment Zeit, um sie mit uns zu teilen!

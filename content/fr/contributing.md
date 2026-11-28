@@ -2,7 +2,7 @@
 title: "Comment Contribuer"
 description: "Apprenez comment contribuer à ChurchCRM. Soumettez des rapports de bugs, des correctifs de code, des améliorations de documentation, et plus."
 date: "2026-03-19"
-lastmod: "2026-03-19"
+lastmod: "2026-11-28"
 ---
 
 Nous adorons entendre les idées de nos utilisateurs ! C'est ce qui rend cette plateforme si excellente et polyvalente. Si vous avez une idée pour contribuer, veuillez prendre un moment pour la partager avec nous !
