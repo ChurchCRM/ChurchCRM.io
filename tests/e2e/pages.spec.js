@@ -202,3 +202,21 @@ test.describe('link-in-bio landing pages', () => {
     });
   }
 });
+
+test('church story pages keep their URLs and fit the viewport', async ({ page }) => {
+  const paths = [
+    '/testimonials.html',
+    '/blog/2026-04-12-missouri-church-testimonial.html',
+  ];
+
+  for (const path of paths) {
+    const response = await page.goto(path, { waitUntil: 'domcontentloaded' });
+    expect(response?.status(), path).toBe(200);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1);
+
+    const overflow = await page.evaluate(() =>
+      document.documentElement.scrollWidth - document.documentElement.clientWidth
+    );
+    expect(overflow, path).toBeLessThanOrEqual(0);
+  }
+});
