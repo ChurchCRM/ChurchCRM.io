@@ -6,7 +6,11 @@
         {{- $supportPage := .Site.GetPage "/support.md" -}}
         {{- $testimonialsPage := .Site.GetPage "/testimonials.md" -}}
         <a class="navbar-brand d-flex align-items-center gap-2" href="{{ "/" | relLangURL }}" title="ChurchCRM">
-            <img src="{{ "media/brand/churchcrm-logo-ink-blue.svg" | relURL }}" alt="ChurchCRM" width="120" height="40" class="d-block">
+            <img src="{{ "media/brand/churchcrm-logo-ink-blue.svg" | relURL }}" alt="ChurchCRM" width="180" height="60" class="d-block">
+        </a>
+        {{/* Below lg the menu is collapsed, so the demo button sits in the bar itself. */}}
+        <a href="{{ "demo.html" | relLangURL }}" class="btn-ed ed-nav-demo d-lg-none ms-auto me-2">
+            <span class="d-sm-none">{{ i18n "fab_demo_label" }}</span><span class="d-none d-sm-inline">{{ i18n "nav_cta_demo" }}</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -157,7 +161,7 @@
                 <a href="{{ "install.html" | relLangURL }}" class="btn-ed-outline justify-content-center">
                     {{ i18n "nav_install" }}
                 </a>
-                <a href="{{ "demo.html" | relLangURL }}" class="btn-ed justify-content-center">
+                <a href="{{ "demo.html" | relLangURL }}" class="btn-ed justify-content-center d-none d-lg-inline-flex">
                     {{ i18n "nav_cta_demo" }}
                 </a>
             </div>

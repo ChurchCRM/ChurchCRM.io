@@ -584,6 +584,15 @@ other = "عرض الدليل الكامل"
 [install_wizard_video_alt]
 other = "شرح معالج إعداد ChurchCRM"
 
+[install_method_docker]
+other = "Docker"
+
+[install_approach_docker_who]
+other = "الأنسب إذا كنت تستخدم خادم VPS أو استضافة حاويات مُدارة."
+
+[install_method_docker_desc]
+other = "شغّل صورة ChurchCRM الرسمية باستخدام إعداد Compose المخصص للإنتاج."
+
 [install_wizard_note]
 other = "تنتهي كل طريقة بنفس الخطوة: تفتح عنوان ChurchCRM الجديد في المتصفح، ويرشدك معالج الإعداد لربط قاعدة البيانات وإنشاء حساب المسؤول."
 
@@ -610,9 +619,6 @@ other = "لست متأكدًا بعد؟"
 
 [install_not_sure_desc]
 other = "جرّب العرض التوضيحي المباشر أولًا لترى ما إذا كان ChurchCRM يناسب طريقة عمل كنيستك، ثم عد للتثبيت."
-
-[install_choose_method]
-other = "يعمل ChurchCRM على استضافة PHP وMySQL القياسية. الطريقة المناسبة تعتمد على ما يوفره مضيفك وما إذا كان لديك دعم تقني."
 
 [install_method_softaculous]
 other = "التثبيت التلقائي بنقرة واحدة عبر Softaculous"
@@ -911,14 +917,11 @@ other = "تابعنا:"
 [fab_help]
 other = "مساعدة"
 
-[fab_demo]
-other = "عرض توضيحي"
-
 [fab_help_label]
 other = "مساعدة"
 
 [fab_demo_label]
-other = "عرض توضيحي"
+other = "العرض"
 
 # SEO Internal Link Copy
 [install_support_docs_link]

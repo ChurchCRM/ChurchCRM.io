@@ -75,7 +75,6 @@ On social link-in-bio pages (`/instagram`, `/facebook`, `/linkedin`, `/x`) a `li
 | `hero_primary` | Explicit — the two large hero buttons ("Try the Live Demo" / "Install Free") on the homepage |
 | `hero_secondary` | Explicit — the four small inline text links in the homepage hero paragraph (Demo / Install / Docs / GitHub) |
 | `link_in_bio` | Explicit — CTAs on the social link-in-bio pages |
-| `fab` | Explicit — the floating "Try Demo" button (`layouts/partials/fabs.html`) |
 | `navbar` | Auto-detected — link is inside a `<nav>` element |
 | `footer` | Auto-detected — link is inside a `<footer>` element |
 | `page_content` | Default — everything else (gallery cards, in-page CTAs, install/demo page buttons, etc.) |
