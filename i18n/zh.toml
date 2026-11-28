@@ -422,7 +422,7 @@ other = "可视化会友位置分布及邻里外展情况"
 other = "沟通工具"
 
 [demo_feat_communication_desc]
-other = "向会众发送电子邮件、短信及应用内消息"
+other = "向全体会众或指定小组发送电子邮件，并准备邮寄信函。"
 
 [demo_feat_reports]
 other = "报表与数据分析"
@@ -1370,7 +1370,7 @@ other = "通过 OpenStreetMap 提供的交互式地图——无需 Google 账号
 other = "零配置地图"
 
 [prod_pf_plugins_body]
-other = "内置 MailChimp、OpenLP 和 Vonage 短信集成，还有一套经过安全审查的社区插件系统，可从管理面板直接安装更多插件——无需手动编辑文件。"
+other = "通过插件连接 MailChimp、OpenLP 和 Vonage 短信服务。你可以在管理面板中安装其他插件。"
 
 [prod_pf_plugins_title]
 other = "插件生态系统"

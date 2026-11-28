@@ -422,7 +422,7 @@ other = "Visualiser la répartition géographique des paroissiens et les zones d
 other = "Outils de communication"
 
 [demo_feat_communication_desc]
-other = "Envoyer des courriels, SMS et messages internes à votre congrégation"
+other = "Envoyez des e-mails à votre assemblée ou à des groupes précis et préparez des lettres à envoyer par la poste."
 
 [demo_feat_reports]
 other = "Rapports et statistiques"
@@ -1370,7 +1370,7 @@ other = "Cartes interactives via OpenStreetMap — pas de compte Google, pas de 
 other = "Cartes sans configuration"
 
 [prod_pf_plugins_body]
-other = "Intégrations natives pour MailChimp, OpenLP et Vonage SMS, plus un système de plugins communautaires avec un installateur vérifié pour la sécurité, permettant d'en ajouter d'autres depuis le panneau d'administration — sans modifier de fichiers manuellement."
+other = "Utilisez des extensions pour connecter MailChimp, OpenLP et le service SMS de Vonage. Installez d’autres extensions depuis le panneau d’administration."
 
 [prod_pf_plugins_title]
 other = "Écosystème de plugins"

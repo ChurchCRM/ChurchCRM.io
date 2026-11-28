@@ -426,7 +426,7 @@ other = "Mitgliederstandorte und Gemeindearbeit im Umfeld visualisieren"
 other = "Kommunikationswerkzeuge"
 
 [demo_feat_communication_desc]
-other = "E-Mails, SMS und In-App-Nachrichten an Ihre Gemeinde senden"
+other = "Senden Sie E-Mails an Ihre Gemeinde oder einzelne Gruppen und bereiten Sie Briefe für den Postversand vor."
 
 [demo_feat_reports]
 other = "Berichte & Auswertungen"
@@ -1373,7 +1373,7 @@ other = "Interaktive Karten über OpenStreetMap — kein Google-Konto, kein API-
 other = "Karten ohne Konfiguration"
 
 [prod_pf_plugins_body]
-other = "Integrierte Anbindungen für MailChimp, OpenLP und Vonage SMS, plus ein Community-Plugin-System mit sicherheitsgeprüftem Installer, um weitere über das Admin-Panel hinzuzufügen — ohne manuelle Dateibearbeitung."
+other = "Verbinden Sie MailChimp, OpenLP und den SMS-Dienst von Vonage über Plugins. Weitere Plugins lassen sich im Admin-Bereich installieren."
 
 [prod_pf_plugins_title]
 other = "Plugin-Ökosystem"

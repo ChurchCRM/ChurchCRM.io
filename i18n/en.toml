@@ -441,7 +441,7 @@ other = "Visualize member locations and neighborhood outreach"
 other = "Communication Tools"
 
 [demo_feat_communication_desc]
-other = "Send emails, SMS, and in-app messages to your congregation"
+other = "Email your congregation or individual groups, and prepare letters to send by mail."
 
 [demo_feat_reports]
 other = "Reports & Analytics"
@@ -1458,7 +1458,7 @@ other = "Built with Tabler and Bootstrap 5. Clean layouts, dark mode, per-user a
 other = "Plugin ecosystem"
 
 [prod_pf_plugins_body]
-other = "Built-in integrations for MailChimp, OpenLP, and Vonage SMS, plus a community plugin system with a security-reviewed installer for adding more from the Admin panel — no manual file editing."
+other = "Connect services like MailChimp, OpenLP, or Vonage SMS through plugins you can manage from the Admin panel."
 
 [prod_pf_maps_title]
 other = "Zero-config maps"
