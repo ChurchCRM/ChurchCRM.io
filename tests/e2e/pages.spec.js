@@ -117,6 +117,16 @@ test.describe('navbar', () => {
     await expect(page.locator('.navbar-nav a.nav-link[href$="demo.html"], .navbar-nav a.nav-link[href$="install.html"]')).toHaveCount(0);
   });
 
+  test('keeps Demo in the bar when the menu is collapsed', async ({ page }) => {
+    for (const width of [320, 820]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto('/');
+      await expect(page.locator('.ed-nav-demo')).toBeVisible();
+      const bar = await page.locator('.ed-nav').boundingBox();
+      expect(bar.height, `one-row header at ${width}px`).toBeLessThan(80);
+    }
+  });
+
   test('blog is top-level in English', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('.navbar-nav > .nav-item > a.nav-link[href="/blog/"]')).toBeAttached();

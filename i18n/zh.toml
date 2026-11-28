@@ -584,6 +584,15 @@ other = "查看完整指南"
 [install_wizard_video_alt]
 other = "ChurchCRM 设置向导演示"
 
+[install_method_docker]
+other = "Docker"
+
+[install_approach_docker_who]
+other = "适合使用 VPS 或托管容器服务的情况。"
+
+[install_method_docker_desc]
+other = "使用生产环境 Compose 配置运行官方 ChurchCRM 镜像。"
+
 [install_wizard_note]
 other = "无论哪种方式，最后都是一样的：在浏览器中打开您的新 ChurchCRM 地址，安装向导会引导您连接数据库并创建管理员账户。"
 
@@ -610,9 +619,6 @@ other = "还不确定吗？"
 
 [install_not_sure_desc]
 other = "先试用在线演示，看看 ChurchCRM 是否适合您教会的工作方式，然后再回来安装。"
-
-[install_choose_method]
-other = "ChurchCRM 可在标准的 PHP 和 MySQL 主机环境中运行。选择哪种方式取决于您的主机提供的条件以及是否有技术支持。"
 
 [install_method_softaculous]
 other = "通过 Softaculous 一键安装"
@@ -910,9 +916,6 @@ other = "关注我们："
 # Floating Action Button Keys
 [fab_help]
 other = "帮助"
-
-[fab_demo]
-other = "演示"
 
 [fab_help_label]
 other = "帮助"

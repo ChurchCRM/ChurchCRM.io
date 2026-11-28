@@ -584,6 +584,15 @@ other = "Voir le guide complet"
 [install_wizard_video_alt]
 other = "Présentation de l'assistant de configuration de ChurchCRM"
 
+[install_method_docker]
+other = "Docker"
+
+[install_approach_docker_who]
+other = "Idéal si vous utilisez un VPS ou un hébergement de conteneurs géré."
+
+[install_method_docker_desc]
+other = "Exécutez l’image officielle de ChurchCRM avec la pile Compose de production."
+
 [install_wizard_note]
 other = "Chaque approche se termine de la même façon : vous ouvrez votre nouvelle adresse ChurchCRM dans un navigateur, et un assistant de configuration vous guide pour connecter la base de données et créer votre compte administrateur."
 
@@ -610,9 +619,6 @@ other = "Pas encore sûr ?"
 
 [install_not_sure_desc]
 other = "Essayez d'abord la démo en direct pour voir si ChurchCRM correspond au fonctionnement de votre église, puis revenez pour l'installer."
-
-[install_choose_method]
-other = "ChurchCRM fonctionne sur un hébergement PHP et MySQL standard. La bonne approche dépend de ce que propose votre hébergeur et de votre niveau d'aide technique."
 
 [install_method_softaculous]
 other = "Installation en un clic via Softaculous"
@@ -910,9 +916,6 @@ other = "Suivez-nous :"
 # Floating Action Button Keys
 [fab_help]
 other = "Aide"
-
-[fab_demo]
-other = "Démo"
 
 [fab_help_label]
 other = "Aide"

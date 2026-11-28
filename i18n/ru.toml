@@ -584,6 +584,15 @@ other = "Смотреть полное руководство"
 [install_wizard_video_alt]
 other = "Обзор мастера настройки ChurchCRM"
 
+[install_method_docker]
+other = "Docker"
+
+[install_approach_docker_who]
+other = "Лучше всего, если вы используете VPS или управляемый хостинг контейнеров."
+
+[install_method_docker_desc]
+other = "Запустите официальный образ ChurchCRM с рабочей конфигурацией Compose."
+
 [install_wizard_note]
 other = "Любой способ завершается одинаково: вы открываете новый адрес ChurchCRM в браузере, и мастер настройки проведёт вас через подключение базы данных и создание учётной записи администратора."
 
@@ -610,9 +619,6 @@ other = "Ещё не уверены?"
 
 [install_not_sure_desc]
 other = "Сначала попробуйте живую демоверсию, чтобы понять, подходит ли ChurchCRM для работы вашей церкви, а затем возвращайтесь для установки."
-
-[install_choose_method]
-other = "ChurchCRM работает на стандартном хостинге с PHP и MySQL. Подходящий вариант зависит от того, что предоставляет ваш хостинг, и есть ли у вас техническая поддержка."
 
 [install_method_softaculous]
 other = "Установка в один клик через Softaculous"
@@ -911,14 +917,11 @@ other = "Следите за нами:"
 [fab_help]
 other = "Помощь"
 
-[fab_demo]
-other = "Демонстрация"
-
 [fab_help_label]
 other = "Помощь"
 
 [fab_demo_label]
-other = "Демонстрация"
+other = "Демо"
 
 # SEO Internal Link Copy
 [install_support_docs_link]

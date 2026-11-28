@@ -602,9 +602,6 @@ other = "ChurchCRM has no license fee and no subscription. You still need somewh
 [install_approaches_title]
 other = "Choose an installation approach"
 
-[install_choose_method]
-other = "ChurchCRM runs on standard PHP and MySQL hosting. The right approach depends on what your host provides and whether you have technical help."
-
 [install_method_softaculous]
 other = "Softaculous one-click"
 [install_method_softaculous_desc]
@@ -631,6 +628,15 @@ other = "See the full guide"
 
 [install_wizard_video_alt]
 other = "ChurchCRM setup wizard walkthrough"
+
+[install_method_docker]
+other = "Docker"
+
+[install_approach_docker_who]
+other = "Best if you use a VPS or managed container host."
+
+[install_method_docker_desc]
+other = "Run the official ChurchCRM image with the production Compose stack."
 
 [install_wizard_note]
 other = "Every approach ends the same way: you open your new ChurchCRM address in a browser and a setup wizard walks you through connecting the database and creating your admin account."
@@ -949,9 +955,6 @@ other = "Follow us:"
 # Floating Action Button Keys
 [fab_help]
 other = "Help"
-
-[fab_demo]
-other = "Demo"
 
 [fab_help_label]
 other = "Help"
