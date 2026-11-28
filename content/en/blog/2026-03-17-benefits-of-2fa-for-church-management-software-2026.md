@@ -50,7 +50,7 @@ ChurchCRM isn't designed for a multi-site mega-church with a $1M IT budget. It i
 
 ## Deep Dive: 2FA Features in ChurchCRM v7.0+
 
-The latest 2026 releases of ChurchCRM have completely overhauled the 2FA experience, making it more secure and easier to manage than ever.
+The 2026 releases of ChurchCRM have completely overhauled the 2FA experience, making it more secure and easier to manage than ever.
 
 ### Modern TOTP Standard
 
@@ -58,7 +58,7 @@ ChurchCRM utilizes the **TOTP (Time-based One-Time Password)** protocol. This me
 
 ### Granular Role Enforcement
 
-Not every volunteer needs the same level of security. In the latest version, you can:
+Not every volunteer needs the same level of security. In ChurchCRM 7.0 and later, you can:
 
 * **Mandate 2FA** for anyone with admin access.
 * **Allow optional 2FA** for general volunteers like greeters or small group leaders.
