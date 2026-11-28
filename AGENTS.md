@@ -6,6 +6,12 @@ Load only the task card you need:
 - [SEO URLs](.agents/skills/seo-url/SKILL.md): canonical URLs, hreflang and intentional .html policy.
 - [Analytics](.agents/skills/analytics/SKILL.md): existing event/conversion contracts.
 
+**Images:** product screenshots and videos are always linked from
+`https://cdn.churchcrm.io` (`layouts/partials/cdn-shot.html`). Never copy,
+download or build-time process them into this repo, even when an issue asks for
+local or responsive versions; do not change tests to accept a local copy.
+Size variants belong in the CDN capture pipeline.
+
 [README.md](README.md), the archetype and executable templates/checks own current
 site behavior; verify volatile claims rather than treating MEMORY.md as live data.
 Read [the AI operating model](https://github.com/ChurchCRM/CRM/blob/master/docs/contributing/ai-operating-model.md) for ownership: ChatGPT

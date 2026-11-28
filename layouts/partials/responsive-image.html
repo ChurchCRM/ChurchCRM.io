@@ -25,18 +25,12 @@
         {{- $original = $original | append (printf "%s %dw" $candidate.RelPermalink .) -}}
         {{- $webp = $webp | append (printf "%s %dw" $modern.RelPermalink .) -}}
     {{- end -}}
-    {{- if $.preload -}}
-        {{- $modernDefault := $image.Resize (printf "%dx webp" (int $defaultWidth)) -}}
-        <link rel="preload" as="image" type="image/webp" href="{{ $modernDefault.RelPermalink }}"
-            {{ printf "imagesrcset=%q" (delimit $webp ", ") | safeHTMLAttr }} imagesizes="{{ $.sizes }}" fetchpriority="{{ $.priority }}">
-    {{- else -}}
-        <picture>
-            <source type="image/webp" srcset="{{ delimit $webp ", " }}" sizes="{{ $.sizes }}">
-            <img src="{{ $defaultImage.RelPermalink }}" srcset="{{ delimit $original ", " }}" sizes="{{ $.sizes }}"
-                width="{{ $defaultImage.Width }}" height="{{ $defaultImage.Height }}" alt="{{ $.alt }}"
-                decoding="async" loading="{{ $loading }}"{{ with $.priority }} fetchpriority="{{ . }}"{{ end }}>
-        </picture>
-    {{- end -}}
+    <picture>
+        <source type="image/webp" srcset="{{ delimit $webp ", " }}" sizes="{{ $.sizes }}">
+        <img src="{{ $defaultImage.RelPermalink }}" srcset="{{ delimit $original ", " }}" sizes="{{ $.sizes }}"
+            width="{{ $defaultImage.Width }}" height="{{ $defaultImage.Height }}" alt="{{ $.alt }}"
+            decoding="async" loading="{{ $loading }}">
+    </picture>
 {{- else -}}
     <img src="{{ .path }}" alt="{{ .alt }}" loading="{{ $loading }}" decoding="async">
 {{- end -}}
