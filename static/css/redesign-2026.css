@@ -43,6 +43,23 @@ body.ed {
 
 :where(body.ed) p { margin-bottom: 0; }
 
+/* Heading defaults stay below component styles and Bootstrap utilities. */
+:where(body.ed) :is(h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6) {
+    margin-bottom: 0;
+    line-height: 1.3;
+}
+:where(body.ed) h1, :where(body.ed) .h1 { font-size: calc(1.35rem + 1.2vw); }
+:where(body.ed) h2, :where(body.ed) .h2 { font-size: calc(1.3rem + 0.6vw); }
+:where(body.ed) h3, :where(body.ed) .h3 { font-size: calc(1.2625rem + 0.15vw); }
+:where(body.ed) h4, :where(body.ed) .h4 { font-size: 1.125rem; }
+:where(body.ed) h5, :where(body.ed) .h5 { font-size: 1rem; }
+:where(body.ed) h6, :where(body.ed) .h6 { font-size: 0.875rem; }
+@media (min-width: 1200px) {
+    :where(body.ed) h1, :where(body.ed) .h1 { font-size: 2.25rem; }
+    :where(body.ed) h2, :where(body.ed) .h2 { font-size: 1.75rem; }
+    :where(body.ed) h3, :where(body.ed) .h3 { font-size: 1.375rem; }
+}
+
 body.ed h1, body.ed h2, body.ed h3, body.ed h4, body.ed h5, body.ed h6 {
     font-family: var(--font-display);
     font-weight: 400;
@@ -347,6 +364,8 @@ body.ed .ed-blue p, body.ed .ed-blue .ed-value-grid p { color: var(--paper); }
     display: block;
 }
 .ed-decision:hover { background: var(--paper); }
+body.ed a.ed-decision { color: #171717; }
+body.ed a.ed-decision:hover { color: #141414; }
 .ed-decision .ed-eyebrow { font-size: 15px; margin-bottom: 18px; }
 .ed-decision h3 { font-family: var(--font-display); font-size: 23px; margin: 0 0 10px; color: var(--ink); }
 .ed-decision p { font-size: 17px; line-height: 1.7; color: var(--muted-2026); margin: 0; }
@@ -612,6 +631,12 @@ body.ed .btn-outline-primary:hover, body.ed .btn-outline-secondary:hover, body.e
 body.ed .rounded-pill:not(.ed-fab) { border-radius: 7px !important; }
 
 /* accordion (faq) */
+body.ed .accordion {
+    --bs-accordion-btn-padding-y: 1.25rem;
+    --bs-accordion-body-padding-y: 1.25rem;
+    --bs-accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23171717'%3e%3cpath d='M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z'/%3e%3c/svg%3e");
+    --bs-accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23171717'%3e%3cpath d='M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8z'/%3e%3c/svg%3e");
+}
 body.ed .accordion-item { border: 1px solid var(--rule) !important; border-radius: 0 !important; background: var(--paper) !important; margin-bottom: 0 !important; }
 body.ed .accordion-item + .accordion-item { border-top: 0 !important; }
 body.ed .accordion-button { font-family: var(--font-display); font-weight: 400; font-size: 19px; color: var(--ink) !important; background: transparent !important; box-shadow: none !important; }
