@@ -22,7 +22,8 @@ ChurchCRM is designed for:
 - Member and family profile management with custom fields
 - Giving, pledge, and donation tracking with deposit reports
 - Sunday School class and roster management
-- Event scheduling, RSVP tracking, and volunteer coordination
+- Event scheduling, RSVP tracking, and volunteer scheduling
+- Kiosk check-in for children and groups, with guest self-registration and attendance records
 - Financial reporting and analytics
 - Self-service member portal for congregation members
 - Role-based permissions and privacy controls
@@ -66,8 +67,15 @@ Full installation guide: https://churchcrm.io/install.html
 - /church-management-software/ — Full feature overview and comparison with paid alternatives
 - /install.html — Step-by-step installation guide
 - /demo.html — Live demo environment (no signup required)
+- /church-check-in/ — Kiosk check-in for Sunday mornings
+- /screenshots/ — Product screenshots on desktop, tablet, and mobile
+- /workflows/ — Recordings of common church tasks from start to finish
+- /story.html — How ChurchCRM started
+- /community.html — How to take part
+- /security.html — Security policy and reporting
 - /faq.html — Common questions about installation, login, and troubleshooting
 - /blog/ — Community news, church stories, and tips
+- /index.xml — RSS feed of blog posts, updated with every deploy
 
 ## Languages
 
