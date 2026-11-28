@@ -636,3 +636,23 @@ body.ed .blog-content table { width: 100%; border-collapse: collapse; margin: 1.
 body.ed .blog-content th, body.ed .blog-content td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rule); font-size: 15px; }
 body.ed .blog-content th { font-family: var(--font-ui); font-size: 15px; line-height: 1.4; text-transform: none; letter-spacing: normal; color: var(--primary-2026-dark); font-weight: 600; }
 .ed-post-tags a { font-size: 15px; font-weight: 500; margin-inline-end: 14px; }
+
+.testimonial {
+    margin: 1.5rem 0;
+    overflow-wrap: anywhere;
+}
+
+.testimonial blockquote {
+    margin: 0;
+    padding: 1rem clamp(1rem, 4vw, 1.5rem);
+    border-inline-start: 4px solid var(--primary-2026);
+}
+
+.testimonial blockquote p + p {
+    margin-top: 0.75rem;
+}
+
+.testimonial figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}

@@ -129,3 +129,5 @@ Push to `master` triggers the GitHub Actions workflow which:
 2. Deploys to GitHub Pages
 
 The live site is at [churchcrm.io](https://churchcrm.io/?utm_source=github&utm_medium=referral&utm_campaign=github_content&utm_content=website_readme_live_site).
+## Testimonials
+Follow the [testimonial permission and publishing guide](docs/testimonials.md) before adding or reusing a quote.

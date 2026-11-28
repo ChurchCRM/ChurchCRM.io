@@ -1,0 +1,36 @@
+{{- $rendered := false -}}
+{{- range site.Data.testimonials -}}
+    {{- $permission := .permission | default dict -}}
+    {{- $source := strings.TrimSpace (.source_ref | default "") -}}
+    {{- $record := strings.TrimSpace ($permission.record_ref | default "") -}}
+    {{- $pages := $permission.pages | default slice -}}
+    {{- if and (eq $permission.status "approved") $source $record (reflect.IsSlice $pages) (in $pages $.page.RelPermalink) -}}
+        {{- $paragraphs := slice -}}
+        {{- range .quote -}}
+            {{- with strings.TrimSpace . -}}
+                {{- $paragraphs = $paragraphs | append . -}}
+            {{- end -}}
+        {{- end -}}
+        {{- with $paragraphs }}
+<figure class="testimonial">
+    <blockquote>
+        {{- range . }}
+        <p>{{ . }}</p>
+        {{- end }}
+    </blockquote>
+    {{- $attribution := $permission.attribution | default dict -}}
+    {{- if eq $attribution.status "approved" -}}
+        {{- with strings.TrimSpace ($attribution.text | default "") }}
+    <figcaption>{{ . }}</figcaption>
+        {{- end -}}
+    {{- end }}
+</figure>
+            {{- $rendered = true -}}
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
+{{- if not $rendered -}}
+    {{- with .emptyMessage }}
+<p>{{ . }}</p>
+    {{- end -}}
+{{- end -}}

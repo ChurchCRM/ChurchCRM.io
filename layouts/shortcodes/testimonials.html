@@ -1,0 +1,5 @@
+{{- $emptyMessage := "" -}}
+{{- if .IsNamedParams -}}
+    {{- $emptyMessage = .Get "empty" -}}
+{{- end -}}
+{{- partial "testimonials.html" (dict "page" .Page "emptyMessage" $emptyMessage) -}}
