@@ -22,7 +22,7 @@
             </p>
         </div>
         <div class="ed-shot">
-            <img src="{{ partial "cdn-shot.html" "dashboard-hero" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }} — ChurchCRM" decoding="async" fetchpriority="high">
+            {{ partial "home-hero-image.html" (dict "preload" false) }}
         </div>
     </div>
     <div class="ed-stats">

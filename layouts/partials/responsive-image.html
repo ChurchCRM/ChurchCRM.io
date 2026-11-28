@@ -1,0 +1,42 @@
+{{- $path := strings.TrimPrefix "/" .path -}}
+{{- $image := resources.Get $path -}}
+{{- $loading := .loading | default "eager" -}}
+{{- with $image -}}
+    {{- $defaultWidth := math.Min $.defaultWidth .Width | int -}}
+    {{- $defaultImage := . -}}
+    {{- if lt $defaultWidth .Width -}}
+        {{- $defaultImage = .Resize (printf "%dx" (int $defaultWidth)) -}}
+    {{- end -}}
+    {{- $widths := slice -}}
+    {{- range $.widths | default (slice 640 1024 1600) -}}
+        {{- if lt . $image.Width -}}
+            {{- $widths = $widths | append . -}}
+        {{- end -}}
+    {{- end -}}
+    {{- $widths = $widths | append .Width -}}
+    {{- $original := slice -}}
+    {{- $webp := slice -}}
+    {{- range $widths -}}
+        {{- $candidate := $image -}}
+        {{- if lt . $image.Width -}}
+            {{- $candidate = $image.Resize (printf "%dx" .) -}}
+        {{- end -}}
+        {{- $modern := $image.Resize (printf "%dx webp" .) -}}
+        {{- $original = $original | append (printf "%s %dw" $candidate.RelPermalink .) -}}
+        {{- $webp = $webp | append (printf "%s %dw" $modern.RelPermalink .) -}}
+    {{- end -}}
+    {{- if $.preload -}}
+        {{- $modernDefault := $image.Resize (printf "%dx webp" (int $defaultWidth)) -}}
+        <link rel="preload" as="image" type="image/webp" href="{{ $modernDefault.RelPermalink }}"
+            imagesrcset="{{ delimit $webp ", " }}" imagesizes="{{ $.sizes }}" fetchpriority="{{ $.priority }}">
+    {{- else -}}
+        <picture>
+            <source type="image/webp" srcset="{{ delimit $webp ", " }}" sizes="{{ $.sizes }}">
+            <img src="{{ $defaultImage.RelPermalink }}" srcset="{{ delimit $original ", " }}" sizes="{{ $.sizes }}"
+                width="{{ $defaultImage.Width }}" height="{{ $defaultImage.Height }}" alt="{{ $.alt }}"
+                decoding="async" loading="{{ $loading }}"{{ with $.priority }} fetchpriority="{{ . }}"{{ end }}>
+        </picture>
+    {{- end -}}
+{{- else -}}
+    <img src="{{ .path }}" alt="{{ .alt }}" loading="{{ $loading }}" decoding="async">
+{{- end -}}
