@@ -101,6 +101,10 @@ ChurchCRM.io/
 - Never future-date a post. Hugo skips it, and nothing rebuilds the site when that date arrives. `node scripts/check-blog-listing.mjs` (run in CI after `hugo --minify`) fails if a published post is missing from `/blog/`.
 - After merge, check that the deploy run passed and the post appears on `https://churchcrm.io/blog/`. Pages caches HTML for up to 10 minutes, so hard-refresh first.
 
+## Testimonials
+
+Follow the [testimonial permission and publishing guide](docs/testimonials.md) before adding or reusing a quote.
+
 ## Localization
 
 - Site UI strings are in `i18n/*.toml`; translate keys there for each language (use the `i18n/{lang}.toml` files).

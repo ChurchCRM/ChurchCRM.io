@@ -6,4 +6,4 @@ lastmod: "2026-04-24"
 keywords: "church testimonials, customer stories, church management software reviews, ChurchCRM users"
 ---
 
-There are no church testimonials available at the moment.
+{{< testimonials empty="There are no church testimonials available at the moment." >}}
