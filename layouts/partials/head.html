@@ -242,7 +242,9 @@
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://cdn.churchcrm.io">
 {{ if eq .Kind "home" -}}
-<link rel="preload" as="image" href="{{ partial "cdn-shot.html" "dashboard-hero" }}" fetchpriority="high">
+{{ range partial "home-hero-captures.html" . -}}
+<link rel="preload" as="image" href="{{ partial "cdn-shot.html" (dict "name" "dashboard-hero" "device" .device) }}" media="{{ .media }}" fetchpriority="high">
+{{ end -}}
 {{- end }}
 
 <!-- Bootstrap 5.3.3 CSS -->

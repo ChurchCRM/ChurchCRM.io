@@ -51,8 +51,14 @@ test.describe('main pages use CDN captures in the page language', () => {
       const srcs = await page.$$eval('img[src*="cdn.churchcrm.io/screenshots"]', (is) => is.map((i) => i.getAttribute('src')));
       expect(srcs.length).toBeGreaterThanOrEqual(6);
       for (const s of srcs) expect(s).toContain(`/screenshots/${lang}/desktop/`);
-      // the hero preload uses the same language
-      await expect(page.locator(`link[rel="preload"][as="image"][href^="${CDN}/${lang}/desktop/"]`)).toHaveCount(1);
+      const device = page.viewportSize().width < 576 ? 'mobile' : 'desktop';
+      const heroUrl = `${CDN}/${lang}/${device}/dashboard-hero.png`;
+      const hero = page.locator('.ed-hero--home picture img');
+      await expect.poll(() => hero.evaluate((img) => img.currentSrc)).toBe(heroUrl);
+      const matchingPreloads = await page.locator('link[rel="preload"][as="image"]').evaluateAll(
+        (links) => links.filter((link) => matchMedia(link.media).matches).map((link) => link.href),
+      );
+      expect(matchingPreloads).toEqual([heroUrl]);
       expect(hits).toEqual([]);
     });
   }

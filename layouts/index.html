@@ -22,7 +22,14 @@
             </p>
         </div>
         <div class="ed-shot">
-            <img src="{{ partial "cdn-shot.html" "dashboard-hero" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }}: ChurchCRM" decoding="async" fetchpriority="high">
+            <picture>
+                {{- range partial "home-hero-captures.html" . }}
+                {{- if .width }}
+                <source media="{{ .media }}" srcset="{{ partial "cdn-shot.html" (dict "name" "dashboard-hero" "device" .device) }} {{ .width }}w" sizes="calc(100vw - 58px)" width="{{ .width }}" height="{{ .height }}">
+                {{- end }}
+                {{- end }}
+                <img src="{{ partial "cdn-shot.html" "dashboard-hero" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }}: ChurchCRM" decoding="async" fetchpriority="high">
+            </picture>
         </div>
     </div>
     <div class="ed-stats">
