@@ -14,6 +14,13 @@
       "record_ref": "Maintainer permission record, verified 2026-11-28",
       "pages": [
         "/testimonials.html",
+        "/es/testimonials.html",
+        "/pt/testimonials.html",
+        "/zh/testimonials.html",
+        "/fr/testimonials.html",
+        "/ru/testimonials.html",
+        "/de/testimonials.html",
+        "/ar/testimonials.html",
         "/blog/2026-04-12-missouri-church-testimonial.html"
       ],
       "attribution": {
