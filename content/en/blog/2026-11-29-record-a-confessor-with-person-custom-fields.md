@@ -17,7 +17,9 @@ If your church records who heard a confession and when it took place, you can ke
 
 ## Create the two fields
 
-Make sure each confessor has a person record and belongs to a ChurchCRM group you can use for the picker, such as a **Clergy** group.
+Make sure each confessor has a person record and belongs to a ChurchCRM group you can use for the picker, such as a **Clergy** group. Keep past confessors in that group: removing someone from it clears them from the **Confessor** field on every record that names them.
+
+Before recording real values, update to ChurchCRM 7.8.3 or later. Older releases can show restricted custom fields in search, the printed directory, and the verification email PDF, and can erase hidden values when someone else saves the record.
 
 1. Sign in as an administrator and open **People → Admin → Person Custom Fields**.
 2. Choose **Person from Group** as the type and enter **Confessor** as the name. Set **Security Option** to **bNotes** and select **Add New Field**.
