@@ -22,7 +22,7 @@
 
     {{ with .Params.featured_image }}
     <div class="ed-shot" style="margin:clamp(32px,4vw,48px) 0 0">
-        <img src="{{ . }}" alt="{{ $.Params.featured_image_alt | default $.Title }}" loading="lazy">
+        {{ partial "responsive-image.html" (dict "path" . "alt" ($.Params.featured_image_alt | default $.Title) "loading" "lazy" "defaultWidth" 800 "widths" (slice 400 800 1600) "sizes" "(min-width: 820px) 764px, calc(100vw - 56px)") }}
     </div>
     {{ end }}
 
@@ -48,7 +48,7 @@
     "publisher" (dict
         "@type" "Organization"
         "name" "ChurchCRM"
-        "logo" (dict "@type" "ImageObject" "url" (printf "%smedia/android-chrome-512x512.png" .Site.BaseURL))
+        "logo" (partial "brand-logo.html" .)
     )
     "url" .Permalink
     "inLanguage" .Language.Lang

@@ -45,6 +45,8 @@
             <li style="display:block;padding:22px 0"><a href="{{ $ug }}/{{ .u }}" target="_blank" rel="noopener noreferrer" style="display:block"><span class="ed-list-label" style="display:block">{{ i18n .t }}</span><span class="ed-meta" style="display:block;margin-top:6px;max-width:70ch">{{ i18n .b }}</span></a></li>
             {{- end }}
         </ul>
+        {{/* The check-in workflow page is English-only for now, like the blog, so this link is not language-prefixed. */}}
+        <p style="margin-top:28px"><a href="/church-check-in/" class="ed-textlink">{{ i18n "prod_wf_checkin_link" }} →</a></p>
     </div>
 </section>
 
@@ -66,12 +68,7 @@
             <h2 class="ed-h2">{{ i18n "prod_hosting_title" }}</h2>
             <p class="ed-body" style="margin-top:20px">{{ i18n "prod_hosting_intro" | safeHTML }}</p>
             <p class="ed-body">{{ i18n "prod_hosting_intro2" }}</p>
-            <ul class="ed-list">
-                <li><span class="ed-list-label">{{ i18n "prod_hosting_1" | safeHTML }}</span></li>
-                <li><span class="ed-list-label">{{ i18n "prod_hosting_2" | safeHTML }}</span></li>
-                <li><span class="ed-list-label">{{ i18n "prod_hosting_3" | safeHTML }}</span></li>
-            </ul>
-            <p class="ed-meta" style="margin-top:20px">{{ i18n "prod_hosting_tip" | safeHTML }}</p>
+            <a href="https://docs.churchcrm.io/installation/system-requirements" class="ed-textlink">{{ i18n "install_req_full_docs" }}</a>
         </div>
     </div>
 </section>
@@ -126,15 +123,15 @@
             <p class="ed-body" style="margin-top:24px">{{ i18n "prod_shots_lead" }}</p>
         </div>
         <div class="ed-two-up ed-two-up--60-40" style="margin-top:clamp(40px,5vw,64px)">
-            <div class="ed-media ed-shot"><img src="{{ partial "cdn-shot.html" "dashboard-people" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }} — ChurchCRM" loading="lazy"></div>
+            <div class="ed-media ed-shot"><img src="{{ partial "cdn-shot.html" "dashboard-people" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }}: ChurchCRM" loading="lazy"></div>
             <div>
                 <p class="ed-body">{{ i18n "prod_shots_caption" }}</p>
                 <a href="{{ $demo }}" class="ed-textlink">{{ i18n "prod_shots_link" }}</a>
             </div>
         </div>
         <div class="ed-two-up" style="margin-top:clamp(36px,4vw,56px)">
-            <div class="ed-shot"><img src="{{ partial "cdn-shot.html" "people-directory-list" }}" width="1440" height="900" alt="{{ i18n "gallery_people_list" }} — ChurchCRM" loading="lazy"></div>
-            <div class="ed-shot"><img src="{{ partial "cdn-shot.html" "dashboard-finance" }}" width="1440" height="900" alt="{{ i18n "gallery_finance" }} — ChurchCRM" loading="lazy"></div>
+            <div class="ed-shot"><img src="{{ partial "cdn-shot.html" "people-directory-list" }}" width="1440" height="900" alt="{{ i18n "gallery_people_list" }}: ChurchCRM" loading="lazy"></div>
+            <div class="ed-shot"><img src="{{ partial "cdn-shot.html" "dashboard-finance" }}" width="1440" height="900" alt="{{ i18n "gallery_finance" }}: ChurchCRM" loading="lazy"></div>
         </div>
     </div>
 </section>

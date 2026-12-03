@@ -52,6 +52,18 @@ for (const { name, path } of PAGES) {
   });
 }
 
+test('German headings fit on narrow Home and Install pages', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 720 });
+  for (const path of ['/de/', '/de/install.html']) {
+    await page.goto(path, { waitUntil: 'domcontentloaded' });
+    await page.evaluate(() => document.fonts.ready);
+    const overflow = await page.evaluate(() =>
+      document.documentElement.scrollWidth - document.documentElement.clientWidth
+    );
+    expect(overflow, path).toBeLessThanOrEqual(0);
+  }
+});
+
 test.describe('primary CTA structure', () => {
   test('homepage links to both Demo and Install', async ({ page }) => {
     await page.goto('/');
@@ -105,6 +117,38 @@ test.describe('navbar', () => {
     await expect(page.locator('.navbar-nav a.nav-link[href$="demo.html"], .navbar-nav a.nav-link[href$="install.html"]')).toHaveCount(0);
   });
 
+  test('keeps Demo in the bar when the menu is collapsed', async ({ page }) => {
+    for (const width of [320, 820]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto('/');
+      await expect(page.locator('.ed-nav-demo')).toBeVisible();
+      const bar = await page.locator('.ed-nav').boundingBox();
+      expect(bar.height, `one-row header at ${width}px`).toBeLessThan(80);
+    }
+  });
+
+  test('opens the Product dropdown on desktop and inside the mobile menu', async ({ page }) => {
+    for (const width of [390, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('/');
+
+      const menu = page.locator('#navbarNav');
+      if (width === 390) {
+        const toggle = page.locator('.navbar-toggler');
+        await expect(menu).toBeHidden();
+        await toggle.click();
+        await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+      }
+      await expect(menu).toBeVisible();
+
+      const product = menu.locator('[data-bs-toggle="dropdown"]').first();
+      const screenshots = menu.locator('.dropdown-item[href="/screenshots/"]');
+      await expect(screenshots).toBeHidden();
+      await product.click();
+      await expect(screenshots).toBeVisible();
+    }
+  });
+
   test('blog is top-level in English', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('.navbar-nav > .nav-item > a.nav-link[href="/blog/"]')).toBeAttached();
@@ -116,6 +160,27 @@ test.describe('navbar', () => {
     await expect(page.locator('.navbar-nav > .nav-item > a.nav-link[href="/blog/"]')).toHaveCount(0);
     await expect(page.locator('.dropdown-menu a[href="/blog/"]')).toBeAttached();
   });
+});
+
+test('both Start Demo buttons send a single launch event with their location', async ({ page }) => {
+  await page.route('https://www.googletagmanager.com/**', (route) => route.abort());
+  await page.goto('/demo.html');
+
+  for (const location of ['demo_hero', 'demo_experience']) {
+    const button = page.locator(`a[data-ga-location="${location}"]`);
+    await button.evaluate((a) => a.addEventListener('click', (event) => event.preventDefault()));
+    await button.click();
+  }
+
+  const events = await page.evaluate(() =>
+    window.dataLayer
+      .filter((event) => event[0] === 'event' && event[2]?.link_url?.startsWith('https://softaculous.com/demos/'))
+      .map((event) => [event[1], event[2].cta_location])
+  );
+  expect(events).toEqual([
+    ['demo_launch', 'demo_hero'],
+    ['demo_launch', 'demo_experience'],
+  ]);
 });
 
 test.describe('link-in-bio landing pages', () => {
@@ -135,5 +200,23 @@ test.describe('link-in-bio landing pages', () => {
       expect(demo?.social_network).toBe(network);
       expect(demo?.cta_location).toBe('link_in_bio');
     });
+  }
+});
+
+test('church story pages keep their URLs and fit the viewport', async ({ page }) => {
+  const paths = [
+    '/testimonials.html',
+    '/blog/2026-04-12-missouri-church-testimonial.html',
+  ];
+
+  for (const path of paths) {
+    const response = await page.goto(path, { waitUntil: 'domcontentloaded' });
+    expect(response?.status(), path).toBe(200);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1);
+
+    const overflow = await page.evaluate(() =>
+      document.documentElement.scrollWidth - document.documentElement.clientWidth
+    );
+    expect(overflow, path).toBeLessThanOrEqual(0);
   }
 });

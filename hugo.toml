@@ -86,3 +86,8 @@ disableKinds = []
     weight = 8
     [languages.ar.params]
       locale = "ar_SA"
+
+# Let Hugo resize blog artwork in place; the files stay in static/.
+[[module.mounts]]
+  source = "static/images/blogs"
+  target = "assets/images/blogs"

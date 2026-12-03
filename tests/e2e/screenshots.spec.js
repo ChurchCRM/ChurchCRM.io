@@ -12,6 +12,11 @@ import { test, expect } from '@playwright/test';
 
 const CDN = 'https://cdn.churchcrm.io/screenshots';
 const LANGS = ['es', 'pt', 'zh', 'fr', 'ru', 'de', 'ar'];
+// Locales policy: English ships all captures; other locales ship only the
+// key captures. The gallery hides docs-only captures (usedIn set without
+// 'website'), so the visible non-English count is the website/both and
+// unclassified subset of the key captures (17 cards today). Non-English
+// card-count floors must stay below that number.
 const ALL_LANGS = ['en', ...LANGS];
 
 // Screenshot cards currently shown (the page hides other locales with inline style)
@@ -46,8 +51,14 @@ test.describe('main pages use CDN captures in the page language', () => {
       const srcs = await page.$$eval('img[src*="cdn.churchcrm.io/screenshots"]', (is) => is.map((i) => i.getAttribute('src')));
       expect(srcs.length).toBeGreaterThanOrEqual(6);
       for (const s of srcs) expect(s).toContain(`/screenshots/${lang}/desktop/`);
-      // the hero preload uses the same language
-      await expect(page.locator(`link[rel="preload"][as="image"][href^="${CDN}/${lang}/desktop/"]`)).toHaveCount(1);
+      const device = page.viewportSize().width < 576 ? 'mobile' : 'desktop';
+      const heroUrl = `${CDN}/${lang}/${device}/dashboard-hero.png`;
+      const hero = page.locator('.ed-hero--home picture img');
+      await expect.poll(() => hero.evaluate((img) => img.currentSrc)).toBe(heroUrl);
+      const matchingPreloads = await page.locator('link[rel="preload"][as="image"]').evaluateAll(
+        (links) => links.filter((link) => matchMedia(link.media).matches).map((link) => link.href),
+      );
+      expect(matchingPreloads).toEqual([heroUrl]);
       expect(hits).toEqual([]);
     });
   }
@@ -108,9 +119,9 @@ test.describe('/screenshots/ (English)', () => {
     expect([mobile.w, mobile.h]).toEqual(['430', '932']);
   });
 
-  test('recordings play from the CDN', async ({ page }) => {
+  test('videos play from the CDN', async ({ page }) => {
     await page.goto('/screenshots/');
-    await page.click('[data-device="recordings"]');
+    await page.click('[data-device="videos"]');
     const sources = await page.$$eval('.ed-shot-card[data-item-type="video"] source', (s) => s.map((x) => x.getAttribute('src')));
     expect(sources.length).toBeGreaterThan(0);
     for (const s of sources) expect(s).toMatch(/^https:\/\/cdn\.churchcrm\.io\/videos\/.+\.webm$/);
@@ -127,7 +138,7 @@ test.describe('/screenshots/ (English)', () => {
     await page.goto('/screenshots/');
     await page.selectOption('#locale-selector', 'pt');
     let cards = await visibleCards(page);
-    expect(cards.length).toBeGreaterThan(40);
+    expect(cards.length).toBeGreaterThan(10);
     for (const c of cards) {
       expect(c.locale).toBe('pt');
       expect(c.src).toContain(`${CDN}/pt/desktop/`);
@@ -162,7 +173,7 @@ test.describe('localized /<lang>/screenshots/ pages', () => {
       // opens on the page language
       await expect(page.locator('#locale-selector')).toHaveValue(lang);
       const cards = await visibleCards(page);
-      expect(cards.length).toBeGreaterThan(40);
+      expect(cards.length).toBeGreaterThan(10);
       for (const c of cards) expect(c.src).toContain(`${CDN}/${lang}/desktop/`);
 
       // page copy is translated, not the English strings

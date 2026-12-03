@@ -20,6 +20,17 @@
     {{- errorf "Screenshot manifest not found at %s" $manifestURL -}}
   {{- end -}}
 {{- end -}}
+{{- /* Gallery visibility: a capture whose usedIn is set but does not include
+       "website" is docs-only and stays out of this gallery. Entries with an
+       empty usedIn are unclassified and still show. */ -}}
+{{- $visible := slice -}}
+{{- range $manifest -}}
+  {{- if or (not .usedIn) (in .usedIn "website") -}}
+    {{- $visible = $visible | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $manifest = $visible -}}
+
 
 {{- $catKeys := dict "Dashboards" "shots_cat_dashboards" "People & Families" "shots_cat_people" "Groups & Events" "shots_cat_groups" "Events & Attendance" "shots_cat_events" "Finance & Giving" "shots_cat_finance" "Communication" "shots_cat_communication" "Admin & Settings" "shots_cat_admin" "Setup" "shots_cat_setup" -}}
 {{- $categoryOrder := slice "Dashboards" "People & Families" "Groups & Events" "Events & Attendance" "Finance & Giving" "Communication" "Admin & Settings" "Setup" -}}
@@ -60,7 +71,7 @@
         <button type="button" class="ed-device-toggle-btn active" data-device="desktop">{{ i18n "shots_device_desktop" }}</button>
         <button type="button" class="ed-device-toggle-btn" data-device="tablet">{{ i18n "shots_device_tablet" }}</button>
         <button type="button" class="ed-device-toggle-btn" data-device="mobile">{{ i18n "shots_device_mobile" }}</button>
-        <button type="button" class="ed-device-toggle-btn" data-device="recordings">{{ i18n "shots_device_recordings" }}</button>
+        <button type="button" class="ed-device-toggle-btn" data-device="videos">{{ i18n "shots_device_recordings" }}</button>
         {{- if gt (len $ordered) 1 }}
         <select id="locale-selector" class="ed-device-toggle-btn" style="padding:6px 12px;background:transparent;border:1px solid rgba(21,25,30,0.2);border-radius:6px;cursor:pointer;font-size:14px" aria-label="{{ i18n "shots_language_aria" }}">
             {{- range $ordered }}
@@ -78,14 +89,29 @@
 </section>
 
 <!-- ============ GALLERY ============ -->
-{{- range $categoryOrder }}
+{{- /* Videos whose category is not in the ordered list (for example a legacy
+       category in the published manifest) still get their own section, so no
+       video is ever dropped from the page. */ -}}
+{{- $extraVideoCats := slice -}}
+{{- range $manifest -}}
+  {{- if and (eq .type "video") .category (not (in $categoryOrder .category)) (not (in $extraVideoCats .category)) -}}
+    {{- $extraVideoCats = $extraVideoCats | append .category -}}
+  {{- end -}}
+{{- end -}}
+{{- range ($categoryOrder | append $extraVideoCats) }}
 {{- $category := . }}
-<section class="ed-container ed-section ed-section--flush-top ed-shot-group" data-category="{{ $category }}">
+{{- $shots := slice -}}
+{{- $vids := slice -}}
+{{- range $manifest -}}
+  {{- if eq .category $category -}}
+    {{- if eq .type "screenshot" }}{{ $shots = $shots | append . }}{{ end -}}
+    {{- if eq .type "video" }}{{ $vids = $vids | append . }}{{ end -}}
+  {{- end -}}
+{{- end }}
+<section class="ed-container ed-section ed-section--flush-top ed-shot-group" id="shots-{{ $category | urlize }}" data-category="{{ $category }}">
     <h2 class="ed-h3" style="margin-bottom:24px">{{ with index $catKeys $category }}{{ i18n . }}{{ else }}{{ $category }}{{ end }}</h2>
     <div class="ed-shot-grid">
-        {{- range $manifest }}
-        {{- if eq .category $category }}
-        {{- if eq .type "screenshot" }}
+        {{- range sort $shots "title" }}
         {{- if eq .device "desktop" }}
         {{- $desktop := printf "%s/%s" $cdn .relativePath -}}
         {{- $tablet := replace $desktop "/desktop/" "/tablet/" -}}
@@ -104,7 +130,7 @@
                         data-tablet-dark="{{ replace $tablet (printf "/%s.png" .name) (printf "/%s.png" .dark) }}"
                         data-mobile-dark="{{ replace $mobile (printf "/%s.png" .name) (printf "/%s.png" .dark) }}"
                         {{- end }}
-                        alt="ChurchCRM — {{ .title }}"
+                        alt="ChurchCRM: {{ .title }}"
                         width="1440" height="900"
                         loading="lazy">
                     <span class="ed-shot-expand" aria-hidden="true">{{ i18n "shots_view_full" }}</span>
@@ -115,23 +141,17 @@
             </div>
             <figcaption class="ed-meta" style="margin-top:12px">
                 <span class="ed-list-label" style="display:block">{{ .title }}</span>
-                <span style="display:block;margin-top:4px">{{ .purpose }}</span>
+                <span class="ed-shot-purpose" style="display:block;margin-top:4px">{{ if eq site.Language.Lang "en" }}{{ replace .purpose " — " ": " }}{{ else }}{{ .purpose }}{{ end }}</span>
             </figcaption>
         </figure>
         {{- end }}
         {{- end }}
-        {{- end }}
-        {{- end }}
     </div>
-</section>
-{{- end }}
-
-<!-- ============ RECORDINGS ============ -->
-<section class="ed-container ed-section ed-section--flush-top ed-shot-group" data-category="Recordings" style="display:none">
-    <h2 class="ed-h3" style="margin-bottom:24px">{{ i18n "shots_recordings_heading" }}</h2>
-    <div class="ed-shot-grid">
-        {{- range $manifest }}
-        {{- if eq .type "video" }}
+    {{- if $vids }}
+    <div class="ed-videos-block">
+        <h3 style="margin:36px 0 20px">{{ i18n "shots_recordings_heading" }}</h3>
+        <div class="ed-shot-grid">
+            {{- range sort $vids "title" }}
         <figure class="ed-shot-card" data-item-type="video">
             <div class="ed-shot">
                 <video class="ed-shot-video" width="100%" height="auto" controls>
@@ -141,13 +161,15 @@
             </div>
             <figcaption class="ed-meta" style="margin-top:12px">
                 <span class="ed-list-label" style="display:block">{{ .title }}</span>
-                <span style="display:block;margin-top:4px">{{ .purpose }}</span>
+                <span class="ed-shot-purpose" style="display:block;margin-top:4px">{{ if eq site.Language.Lang "en" }}{{ replace .purpose " — " ": " }}{{ else }}{{ .purpose }}{{ end }}</span>
             </figcaption>
         </figure>
-        {{- end }}
-        {{- end }}
+            {{- end }}
+        </div>
     </div>
+    {{- end }}
 </section>
+{{- end }}
 
 <!-- ============ CTA ============ -->
 <section class="ed-container ed-section">
@@ -157,18 +179,28 @@
         <div class="ed-actions">
             <a href="{{ $demo }}" class="btn-ed">{{ i18n "prod_cta_try_demo" }}</a>
         </div>
+        {{/* The check-in workflow page is English-only for now, like the blog, so this link is not language-prefixed. */}}
+        <p class="ed-body" style="margin-top:24px">{{ i18n "shots_checkin_text" }} <a href="/church-check-in/">{{ i18n "shots_checkin_link" }}</a></p>
+        {{/* The workflows hub is English-only for now, so this link is not language-prefixed. */}}
+        <p class="ed-body" style="margin-top:24px">{{ i18n "shots_workflows_text" }} <a href="/workflows/">{{ i18n "shots_workflows_link" }}</a></p>
     </div>
 </section>
 
 <script>
 (function () {
-    var deviceButtons = document.querySelectorAll('.ed-device-toggle:not(.ed-category-filter) .ed-device-toggle-btn:not(#locale-selector)');
+    // Device buttons are selected by their data-device attribute, never by
+    // class alone: any other toggle-styled control without one (a category
+    // anchor, the locale select) must not be mistaken for a device button,
+    // or currentDevice becomes null and every device-based image swap,
+    // including the per-card light/dark toggle, silently stops working.
+    var deviceButtons = document.querySelectorAll('.ed-device-toggle-btn[data-device]');
     var categoryButtons = document.querySelectorAll('.ed-category-filter .ed-device-toggle-btn');
     var localeSelector = document.getElementById('locale-selector');
     var images = document.querySelectorAll('.ed-shot-card img');
     var cards = document.querySelectorAll('.ed-shot-card');
     var groups = document.querySelectorAll('.ed-shot-group');
     var currentDevice = 'desktop';
+    var currentCategory = 'all';
     // Capture sizes per device (CDN manifest), so a swapped image keeps its aspect ratio
     var sizes = { desktop: [1440, 900], tablet: [1024, 768], mobile: [430, 932] };
     var pageLocale = '{{ $currentLang }}';
@@ -182,29 +214,30 @@
     } catch (e) {}
 
     function applyDevice() {
-        var isRecordings = currentDevice === 'recordings';
+        var isVideos = currentDevice === 'videos';
 
         // Show/hide cards and groups based on device type and locale
         cards.forEach(function (card) {
             var itemType = card.getAttribute('data-item-type');
             var cardLocale = card.getAttribute('data-locale');
-            var isRightType = (isRecordings && itemType === 'video') || (!isRecordings && itemType === 'screenshot');
+            var isRightType = (isVideos && itemType === 'video') || (!isVideos && itemType === 'screenshot');
             var isRightLocale = !cardLocale || cardLocale === currentLocale; // Show if no locale attr (videos) or matches current locale
             card.style.display = isRightType && isRightLocale ? '' : 'none';
         });
 
+        document.querySelectorAll('.ed-videos-block').forEach(function (block) {
+            block.style.display = isVideos ? '' : 'none';
+        });
+
         groups.forEach(function (group) {
-            var hasVisibleCards = group.querySelector('[data-item-type="screenshot"]:not([style*="display: none"])');
-            // Show recordings section when recordings device is selected, hide screenshot sections
-            if (group.getAttribute('data-category') === 'Recordings') {
-                group.style.display = isRecordings ? '' : 'none';
-            } else {
-                group.style.display = isRecordings ? 'none' : '';
-            }
+            var inCategory = currentCategory === 'all' || group.getAttribute('data-category') === currentCategory;
+            var hasVisible = false;
+            group.querySelectorAll('.ed-shot-card').forEach(function (c) { if (c.style.display !== 'none') { hasVisible = true; } });
+            group.style.display = inCategory && hasVisible ? '' : 'none';
         });
 
         // Apply image device switching for screenshots only
-        if (!isRecordings) {
+        if (!isVideos) {
             images.forEach(function (img) {
                 var themeBtn = img.closest('.ed-shot').querySelector('.ed-shot-theme-btn');
                 var dark = themeBtn && themeBtn.getAttribute('data-theme') === 'dark';
@@ -228,15 +261,49 @@
         });
     });
 
+    // Hugo urlize for the category names used here: lowercase, drop "&",
+    // collapse every other run of non-alphanumerics to a single dash.
+    function slugify(name) {
+        return name.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    }
+
+    function selectCategory(name, scroll) {
+        currentCategory = name;
+        categoryButtons.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-category') === name); });
+        applyDevice();
+        // Keep the URL hash in step with the one chip row, so a copied link
+        // and the selected chip never disagree.
+        var target = name === 'all' ? '' : '#shots-' + slugify(name);
+        if (window.location.hash !== target) {
+            try { history.replaceState(null, '', target || window.location.pathname + window.location.search); } catch (e) {}
+        }
+        if (scroll && name !== 'all') {
+            var section = document.getElementById('shots-' + slugify(name));
+            if (section) { section.scrollIntoView(); }
+        }
+    }
+
     categoryButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
-            var category = btn.getAttribute('data-category');
-            categoryButtons.forEach(function (b) { b.classList.toggle('active', b === btn); });
-            groups.forEach(function (group) {
-                group.hidden = category !== 'all' && group.getAttribute('data-category') !== category;
-            });
+            selectCategory(btn.getAttribute('data-category'), true);
         });
     });
+
+    // Deep links: /screenshots/#shots-<category> selects that category in the
+    // chip row and scrolls to its section. A section with no chip (a legacy
+    // manifest category) is still scrolled to, with the filter left alone.
+    function applyHash() {
+        var match = /^#shots-(.+)$/.exec(window.location.hash || '');
+        if (!match) { return; }
+        var section = document.getElementById('shots-' + match[1]);
+        if (!section) { return; }
+        var cat = section.getAttribute('data-category');
+        var known = false;
+        categoryButtons.forEach(function (b) { if (b.getAttribute('data-category') === cat) { known = true; } });
+        if (known && cat !== currentCategory) { selectCategory(cat, false); }
+        section.scrollIntoView();
+    }
+    window.addEventListener('hashchange', applyHash);
 
     // Locale selector handler
     if (localeSelector) {
@@ -248,6 +315,7 @@
         });
     }
     applyDevice();
+    applyHash();
 
     document.querySelectorAll('.ed-shot-theme-btn').forEach(function (btn) {
         btn.addEventListener('click', function () {

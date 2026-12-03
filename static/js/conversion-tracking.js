@@ -19,6 +19,9 @@
   function classify(href) {
     if (!href) return null;
 
+    if (/^https?:\/\/(?:www\.)?softaculous\.com\/demos(?:[/?#]|$)/i.test(href)) {
+      return { event: "demo_launch" };
+    }
     if (/\/demo\.html(?:[?#]|$)/.test(href)) {
       return { event: "demo_click" };
     }

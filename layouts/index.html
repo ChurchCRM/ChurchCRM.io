@@ -5,38 +5,37 @@
 {{- $gh := "https://github.com/ChurchCRM/CRM" -}}
 
 <!-- ============ 1. WELCOME ============ -->
-<section id="top" class="ed-container" style="padding-block: clamp(64px,9vw,140px) clamp(40px,5vw,64px)">
-    <div class="ed-narrow">
-        <p class="ed-eyebrow">{{ i18n "hero_subtitle" }}</p>
-        <h1 class="ed-display">{{ i18n "hero_title" }}</h1>
-        <p class="ed-lead" style="max-width:620px">{{ i18n "hero_description" }}</p>
-        <div class="ed-actions">
-            <a href="{{ $demo }}" class="btn-ed" data-ga-location="hero_primary">{{ i18n "cta_try_demo" }}</a>
-            <a href="{{ $install }}" class="btn-ed-outline" data-ga-location="hero_primary">{{ i18n "cta_install_free" }}</a>
+<section id="top" class="ed-container ed-hero ed-hero--home">
+    <div class="ed-two-up ed-two-up--60-40">
+        <div>
+            <p class="ed-eyebrow">{{ i18n "hero_subtitle" }}</p>
+            <h1 class="ed-display">{{ i18n "hero_title" }}</h1>
+            <p class="ed-lead" style="max-width:620px">{{ i18n "hero_description" }}</p>
+            <div class="ed-actions">
+                <a href="{{ $demo }}" class="btn-ed" data-ga-location="hero_primary">{{ i18n "cta_try_demo" }}</a>
+                <a href="{{ $install }}" class="btn-ed-outline" data-ga-location="hero_primary">{{ i18n "cta_install_free" }}</a>
+            </div>
+            <p class="ed-meta" style="margin-top:24px">
+                <a href="{{ $docs }}" target="_blank" rel="noopener noreferrer" data-ga-location="hero_secondary">{{ i18n "seo_link_setup_admin_docs" }}</a>
+                <span aria-hidden="true"> · </span>
+                <a href="{{ $gh }}" target="_blank" rel="noopener noreferrer" data-ga-location="hero_secondary">{{ i18n "cta_view_github" }}</a>
+            </p>
         </div>
-        <p class="ed-meta" style="margin-top:24px">
-            <a href="{{ $docs }}" target="_blank" rel="noopener noreferrer" data-ga-location="hero_secondary">{{ i18n "seo_link_setup_admin_docs" }}</a>
-            <span aria-hidden="true"> · </span>
-            <a href="{{ $gh }}" target="_blank" rel="noopener noreferrer" data-ga-location="hero_secondary">{{ i18n "cta_view_github" }}</a>
-        </p>
+        <div class="ed-shot">
+            <picture>
+                {{- range partial "home-hero-captures.html" . }}
+                {{- if .width }}
+                <source media="{{ .media }}" srcset="{{ partial "cdn-shot.html" (dict "name" "dashboard-hero" "device" .device) }} {{ .width }}w" sizes="calc(100vw - 58px)" width="{{ .width }}" height="{{ .height }}">
+                {{- end }}
+                {{- end }}
+                <img src="{{ partial "cdn-shot.html" "dashboard-hero" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }}: ChurchCRM" decoding="async" fetchpriority="high">
+            </picture>
+        </div>
     </div>
-</section>
-
-<!-- full-bleed hero screenshot -->
-<div class="ed-shot-bleed" style="padding-bottom: clamp(48px,7vw,88px)">
-    <a href="#product" class="ed-shot ed-shot--wide ed-shot--clickable" aria-label="{{ i18n "home_people_title" }}" data-ga-location="hero_image">
-        <img src="{{ "images/churchcrm-hero-community.png" | relURL }}" alt="ChurchCRM community of churches using the platform" width="2560" height="1200" loading="eager" decoding="async" fetchpriority="high">
-    </a>
-</div>
-
-<!-- stats: single hairline row -->
-<section class="ed-container" style="padding-bottom: clamp(64px,8vw,112px)">
     <div class="ed-stats">
         <div class="ed-stat"><div class="ed-stat-num">25,000+</div><div class="ed-stat-label">{{ i18n "trust_downloads" }}</div></div>
-        <div class="ed-stat"><div class="ed-stat-num">950+</div><div class="ed-stat-label">{{ i18n "trust_stars" }}</div></div>
-        <div class="ed-stat"><div class="ed-stat-num">79+</div><div class="ed-stat-label">{{ i18n "trust_releases" }}</div></div>
+        <div class="ed-stat"><div class="ed-stat-num">1,000+</div><div class="ed-stat-label">{{ i18n "trust_stars" }}</div></div>
         <div class="ed-stat"><div class="ed-stat-num">49</div><div class="ed-stat-label">{{ i18n "trust_languages" }}</div></div>
-        <div class="ed-stat"><div class="ed-stat-num">2013</div><div class="ed-stat-label">{{ i18n "trust_since" }}</div></div>
     </div>
 </section>
 
@@ -62,7 +61,7 @@
             <a href="{{ $docs }}" target="_blank" rel="noopener noreferrer" class="ed-textlink">{{ i18n "home_people_link" }}</a>
         </div>
         <div class="ed-media ed-shot">
-            <img src="{{ partial "cdn-shot.html" "people-family-overview" }}" width="1440" height="900" alt="{{ i18n "gallery_family_view" }} — ChurchCRM" loading="lazy">
+            <img src="{{ partial "cdn-shot.html" "people-family-overview" }}" width="1440" height="900" alt="{{ i18n "gallery_family_view" }}: ChurchCRM" loading="lazy">
         </div>
     </div>
 </section>
@@ -80,9 +79,11 @@
                 <li><span class="ed-list-label">{{ i18n "home_work_attendance" }}</span><span class="ed-list-detail">{{ i18n "home_work_attendance_detail" }}</span></li>
                 <li><span class="ed-list-label">{{ i18n "home_work_communication" }}</span><span class="ed-list-detail">{{ i18n "home_work_communication_detail" }}</span></li>
             </ul>
+            {{/* The check-in workflow page is English-only for now, like the blog, so this link is not language-prefixed. */}}
+            <a href="/church-check-in/" class="ed-textlink" style="display:inline-block;margin-top:24px">{{ i18n "home_work_checkin_link" }} →</a>
         </div>
         <div class="ed-media ed-shot">
-            <img src="{{ partial "cdn-shot.html" "dashboard-sundayschool" }}" width="1440" height="900" alt="{{ i18n "gallery_sunday_school" }} — ChurchCRM" loading="lazy">
+            <img src="{{ partial "cdn-shot.html" "dashboard-sundayschool" }}" width="1440" height="900" alt="{{ i18n "gallery_sunday_school" }}: ChurchCRM" loading="lazy">
         </div>
     </div>
 </section>
@@ -95,7 +96,7 @@
         <p class="ed-body" style="margin-top:24px">{{ i18n "home_giving_body" }}</p>
     </div>
     <div class="ed-shot" style="margin-top:clamp(40px,5vw,64px)">
-        <img src="{{ partial "cdn-shot.html" "finance-pledge-report" }}" width="1440" height="900" alt="{{ i18n "gallery_finance" }} — ChurchCRM" loading="lazy">
+        <img src="{{ partial "cdn-shot.html" "finance-pledge-report" }}" width="1440" height="900" alt="{{ i18n "gallery_finance" }}: ChurchCRM" loading="lazy">
     </div>
 </section>
 
@@ -108,7 +109,7 @@
         </div>
         <div class="ed-two-up ed-two-up--60-40" style="margin-top:clamp(40px,5vw,64px)">
             <div class="ed-media ed-shot">
-                <img src="{{ partial "cdn-shot.html" "dashboard-admin" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }} — ChurchCRM" loading="lazy">
+                <img src="{{ partial "cdn-shot.html" "dashboard-admin" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }}: ChurchCRM" loading="lazy">
             </div>
             <div>
                 <p class="ed-body">{{ i18n "gallery_dashboard_desc" }}</p>
@@ -117,11 +118,11 @@
         </div>
         <div class="ed-two-up" style="margin-top:clamp(28px,3vw,44px)">
             <figure style="margin:0">
-                <div class="ed-shot"><img src="{{ partial "cdn-shot.html" "people-directory-list" }}" width="1440" height="900" alt="{{ i18n "gallery_people_list" }} — ChurchCRM" loading="lazy"></div>
+                <div class="ed-shot"><img src="{{ partial "cdn-shot.html" "people-directory-list" }}" width="1440" height="900" alt="{{ i18n "gallery_people_list" }}: ChurchCRM" loading="lazy"></div>
                 <figcaption class="ed-meta" style="margin-top:12px">{{ i18n "gallery_people_list_desc" }}</figcaption>
             </figure>
             <figure style="margin:0">
-                <div class="ed-shot"><img src="{{ partial "cdn-shot.html" "settings-user-permissions" }}" width="1440" height="900" alt="{{ i18n "gallery_admin" }} — ChurchCRM" loading="lazy"></div>
+                <div class="ed-shot"><img src="{{ partial "cdn-shot.html" "settings-user-permissions" }}" width="1440" height="900" alt="{{ i18n "gallery_admin" }}: ChurchCRM" loading="lazy"></div>
                 <figcaption class="ed-meta" style="margin-top:12px">{{ i18n "gallery_admin_desc" }}</figcaption>
             </figure>
         </div>

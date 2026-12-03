@@ -1,5 +1,5 @@
-<footer class="pt-16 pb-6 bg-dark text-white mt-0">
-    <div class="container-xl mw-screen-xl">
+<footer class="ed-footer text-white mt-0">
+    <div class="container-xl">
         {{- $faqPage := .Site.GetPage "/faq.md" -}}
         {{- $aboutPage := .Site.GetPage "/about.md" -}}
         {{- $storyPage := .Site.GetPage "/story.md" -}}
@@ -7,41 +7,44 @@
         {{- $privacyPage := .Site.GetPage "/privacy.md" -}}
         {{- $securityPage := .Site.GetPage "/security.md" -}}
         {{- $testimonialsPage := .Site.GetPage "/testimonials.md" -}}
-        <div class="row g-6">
+        <div class="row g-4">
             <div class="col-lg-3">
-                <div class="d-inline-block mb-6">
+                <div class="d-inline-block mb-4">
                     <img src="{{ "media/brand/churchcrm-logo-paper-blue.svg" | relURL }}" class="churchcrm-footer-logo" width="180" height="60" alt="ChurchCRM">
                 </div>
-                <p class="text-sm text-white text-opacity-75 mb-5">
+                <p class="text-white text-opacity-75 ed-footer-space">
                     {{ i18n "footer_tagline" | default "Free, open-source church management software for every congregation." }}
                 </p>
-                <div class="hstack gap-4">
-                    <a class="text-base text-white text-opacity-50 text-opacity-100-hover" href="https://github.com/ChurchCRM/CRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_github" }}">
-                        <i class="bi bi-github"></i>
+                <div class="hstack gap-3">
+                    <a class="fs-6 text-white text-opacity-50 text-opacity-100-hover" href="https://github.com/ChurchCRM/CRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_github" }}">
+                        {{ partial "social-icon.html" (dict "name" "github") }}
                     </a>
-                    <a class="text-base text-white text-opacity-50 text-opacity-100-hover" href="https://www.facebook.com/getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_facebook" }}">
-                        <i class="bi bi-facebook"></i>
+                    <a class="fs-6 text-white text-opacity-50 text-opacity-100-hover" href="https://www.facebook.com/getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_facebook" }}">
+                        {{ partial "social-icon.html" (dict "name" "facebook") }}
                     </a>
-                    <a class="text-base text-white text-opacity-50 text-opacity-100-hover" href="https://www.instagram.com/getchurchcrm/" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_instagram" }}">
-                        <i class="bi bi-instagram"></i>
+                    <a class="fs-6 text-white text-opacity-50 text-opacity-100-hover" href="https://www.instagram.com/getchurchcrm/" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_instagram" }}">
+                        {{ partial "social-icon.html" (dict "name" "instagram") }}
                     </a>
-                    <a class="text-base text-white text-opacity-50 text-opacity-100-hover" href="https://x.com/getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_twitter" }}">
-                        <i class="bi bi-twitter-x"></i>
+                    <a class="fs-6 text-white text-opacity-50 text-opacity-100-hover" href="https://x.com/getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_twitter" }}">
+                        {{ partial "social-icon.html" (dict "name" "twitter-x") }}
                     </a>
-                    <a class="text-base text-white text-opacity-50 text-opacity-100-hover" href="https://www.linkedin.com/company/getchurchcrm/" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_linkedin" }}">
-                        <i class="bi bi-linkedin"></i>
+                    <a class="fs-6 text-white text-opacity-50 text-opacity-100-hover" href="https://www.linkedin.com/company/getchurchcrm/" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_linkedin" }}">
+                        {{ partial "social-icon.html" (dict "name" "linkedin") }}
+                    </a>
+                    <a class="fs-6 text-white text-opacity-50 text-opacity-100-hover" href="https://www.youtube.com/@getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_youtube" }}">
+                        {{ partial "social-icon.html" (dict "name" "youtube") }}
                     </a>
                 </div>
             </div>
             <div class="col-lg-2 col-sm-3 col-6 ms-lg-auto">
-                <h6 class="mb-3 text-white">{{ i18n "footer_product" }}</h6>
-                <ul class="list-unstyled text-sm">
+                <h6 class="text-white">{{ i18n "footer_product" }}</h6>
+                <ul class="list-unstyled">
                     <li class="py-1"><a href="{{ "/" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_home" }}</a></li>
                     <li class="py-1"><a href="{{ "/" | relLangURL }}#features" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_features" }}</a></li>
                     <li class="py-1"><a href="{{ "demo.html" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_demo" }}</a></li>
                     <li class="py-1"><a href="{{ "church-management-software/" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_software" }}</a></li>
                     <li class="py-1"><a href="{{ "install.html" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_install" }}</a></li>
-                    <li class="py-1"><a href="{{ "blog/" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_blog" }}</a></li>
+                    <li class="py-1"><a href="/blog/" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_blog" }}</a></li>
                     {{ with $testimonialsPage }}
                     <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "nav_church_stories" }}</a></li>
                     {{ end }}
@@ -51,20 +54,20 @@
                 </ul>
             </div>
             <div class="col-lg-2 col-sm-3 col-6">
-                <h6 class="mb-3 text-white">{{ i18n "footer_community" }}</h6>
-                <ul class="list-unstyled text-sm">
+                <h6 class="text-white">{{ i18n "footer_community" }}</h6>
+                <ul class="list-unstyled">
                     {{ with $communityPage }}
                     <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_get_involved" }}</a></li>
                     {{ end }}
                     <li class="py-1"><a href="https://github.com/ChurchCRM/CRM" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_github" }}</a></li>
                     <li class="py-1"><a href="https://discord.gg/tuWyFzj3Nj" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_discord" }}</a></li>
                     <li class="py-1"><a href="https://github.com/ChurchCRM/CRM/issues" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_report_issues" }}</a></li>
-                    <li class="py-1"><a href="https://poeditor.com/join/project/RABdnDSqAt" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_translations" }}</a></li>
+                    <li class="py-1"><a href="{{ "contributing.html" | relLangURL }}" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_translations" }}</a></li>
                 </ul>
             </div>
             <div class="col-lg-2 col-sm-3 col-6">
-                <h6 class="mb-3 text-white">{{ i18n "footer_resources" }}</h6>
-                <ul class="list-unstyled text-sm">
+                <h6 class="text-white">{{ i18n "footer_resources" }}</h6>
+                <ul class="list-unstyled">
                     {{ with $aboutPage }}
                     <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_about" }}</a></li>
                     {{ end }}
@@ -78,23 +81,23 @@
                     <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_security" }}</a></li>
                     {{ end }}
                     <li class="py-1"><a href="https://docs.churchcrm.io" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_documentation" }}</a></li>
-                    <li class="py-1"><a href="/contributing.html" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "nav_contributing" }}</a></li>
+                    <li class="py-1"><a href="{{ with .Site.GetPage "/contributing.md" }}{{ .RelPermalink }}{{ else }}/contributing.html{{ end }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "nav_contributing" }}</a></li>
                     <li class="py-1"><a href="https://github.com/ChurchCRM/CRM/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_latest_release" }}</a></li>
                     <li class="py-1"><a href="mailto:info@churchcrm.io" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_support_email" }}</a></li>
                 </ul>
             </div>
             <div class="col-lg-2 col-sm-3 col-6">
-                <h6 class="mb-3 text-white">{{ i18n "footer_connect" }}</h6>
-                <ul class="list-unstyled text-sm">
-                    <li class="py-1"><a href="https://www.facebook.com/getChurchCRM" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none"><i class="bi bi-facebook me-1"></i>{{ i18n "footer_facebook" }}</a></li>
-                    <li class="py-1"><a href="https://www.instagram.com/getchurchcrm/" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none"><i class="bi bi-instagram me-1"></i>{{ i18n "footer_instagram" }}</a></li>
-                    <li class="py-1"><a href="https://x.com/getChurchCRM" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none"><i class="bi bi-twitter-x me-1"></i>{{ i18n "footer_twitter" }}</a></li>
-                    <li class="py-1"><a href="https://www.linkedin.com/company/getchurchcrm/" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none"><i class="bi bi-linkedin me-1"></i>{{ i18n "footer_linkedin" }}</a></li>
+                <h6 class="text-white">{{ i18n "footer_connect" }}</h6>
+                <ul class="list-unstyled">
+                    <li class="py-1"><a href="https://www.facebook.com/getChurchCRM" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ partial "social-icon.html" (dict "name" "facebook" "class" "me-1") }}{{ i18n "footer_facebook" }}</a></li>
+                    <li class="py-1"><a href="https://www.instagram.com/getchurchcrm/" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ partial "social-icon.html" (dict "name" "instagram" "class" "me-1") }}{{ i18n "footer_instagram" }}</a></li>
+                    <li class="py-1"><a href="https://x.com/getChurchCRM" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ partial "social-icon.html" (dict "name" "twitter-x" "class" "me-1") }}{{ i18n "footer_twitter" }}</a></li>
+                    <li class="py-1"><a href="https://www.linkedin.com/company/getchurchcrm/" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ partial "social-icon.html" (dict "name" "linkedin" "class" "me-1") }}{{ i18n "footer_linkedin" }}</a></li>
                 </ul>
             </div>
         </div>
-        <hr class="mt-16 mb-5 border-white border-opacity-25">
-        <div class="d-flex justify-content-center align-items-center gap-4 mb-6">
+        <hr class="ed-footer-divider ed-footer-space border-white border-opacity-25">
+        <div class="d-flex justify-content-center align-items-center gap-3 mb-4">
             <div class="sf-root" data-id="3084679" data-badge="heart-badge-white" data-variant-id="sf" style="width:103px">
                 <a href="https://sourceforge.net/software/product/ChurchCRM/" target="_blank" rel="noopener noreferrer">ChurchCRM Reviews</a>
             </div>
@@ -108,19 +111,19 @@
         <script>(function () {var sc=document.createElement('script');sc.async=true;sc.src='https://b.sf-syn.com/badge_js?sf_id=3084679&variant_id=sf';var p=document.getElementsByTagName('script')[0];p.parentNode.insertBefore(sc, p);})();</script>
         <script>(function () {var sc=document.createElement('script');sc.async=true;sc.src='https://b.sf-syn.com/badge_js?sf_id=3084679&variant_id=sd';var p=document.getElementsByTagName('script')[0];p.parentNode.insertBefore(sc, p);})();</script>
         <script>(function () {var sc=document.createElement('script');sc.async=true;sc.src='https://b.sf-syn.com/badge_js?sf_id=3084679&variant_id=tbs';var p=document.getElementsByTagName('script')[0];p.parentNode.insertBefore(sc, p);})();</script>
-        <div class="row align-items-center justify-content-md-between pb-5">
+        <div class="row align-items-center justify-content-md-between ed-footer-end">
             <div class="col-md-6">
-                <div class="copyright text-sm text-center text-md-start text-white text-opacity-50">
+                <div class="copyright text-center text-md-start text-white text-opacity-50">
                     &copy; {{ now.Year }} ChurchCRM. {{ i18n "footer_copyright" }} &bull; <a href="https://github.com/ChurchCRM/CRM" target="_blank" rel="noopener noreferrer" class="text-white fw-semibold text-decoration-none">GitHub</a>{{ with $privacyPage }} &bull; <a href="{{ .RelPermalink }}" class="text-white text-opacity-75 text-decoration-none">{{ i18n "footer_privacy" }}</a>{{ end }}{{ with $aboutPage }} &bull; <a href="{{ .RelPermalink }}" class="text-white text-opacity-75 text-decoration-none">{{ i18n "footer_about" }}</a>{{ end }}{{ with $securityPage }} &bull; <a href="{{ .RelPermalink }}" class="text-white text-opacity-75 text-decoration-none">{{ i18n "footer_security" }}</a>{{ end }}
                 </div>
             </div>
             <div class="col-md-6">
-                <div class="text-center text-md-end mt-3 mt-md-0 text-white text-opacity-50 text-sm">
+                <div class="text-center text-md-end ed-footer-follow text-white text-opacity-50">
                     {{ i18n "footer_follow_us" }}
-                    <a href="https://www.facebook.com/getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_facebook" }}" class="text-white text-opacity-50 text-opacity-100-hover ms-2"><i class="bi bi-facebook"></i></a>
-                    <a href="https://www.instagram.com/getchurchcrm/" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_instagram" }}" class="text-white text-opacity-50 text-opacity-100-hover ms-2"><i class="bi bi-instagram"></i></a>
-                    <a href="https://x.com/getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_twitter" }}" class="text-white text-opacity-50 text-opacity-100-hover ms-2"><i class="bi bi-twitter-x"></i></a>
-                    <a href="https://www.linkedin.com/company/getchurchcrm/" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_linkedin" }}" class="text-white text-opacity-50 text-opacity-100-hover ms-2"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://www.facebook.com/getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_facebook" }}" class="text-white text-opacity-50 text-opacity-100-hover ms-2">{{ partial "social-icon.html" (dict "name" "facebook") }}</a>
+                    <a href="https://www.instagram.com/getchurchcrm/" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_instagram" }}" class="text-white text-opacity-50 text-opacity-100-hover ms-2">{{ partial "social-icon.html" (dict "name" "instagram") }}</a>
+                    <a href="https://x.com/getChurchCRM" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_twitter" }}" class="text-white text-opacity-50 text-opacity-100-hover ms-2">{{ partial "social-icon.html" (dict "name" "twitter-x") }}</a>
+                    <a href="https://www.linkedin.com/company/getchurchcrm/" target="_blank" rel="noopener noreferrer" title="{{ i18n "footer_linkedin" }}" class="text-white text-opacity-50 text-opacity-100-hover ms-2">{{ partial "social-icon.html" (dict "name" "linkedin") }}</a>
                 </div>
             </div>
         </div>

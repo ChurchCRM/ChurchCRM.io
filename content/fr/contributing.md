@@ -2,7 +2,7 @@
 title: "Comment Contribuer"
 description: "Apprenez comment contribuer à ChurchCRM. Soumettez des rapports de bugs, des correctifs de code, des améliorations de documentation, et plus."
 date: "2026-03-19"
-lastmod: "2026-03-19"
+lastmod: "2026-11-28"
 ---
 
 Nous adorons entendre les idées de nos utilisateurs ! C'est ce qui rend cette plateforme si excellente et polyvalente. Si vous avez une idée pour contribuer, veuillez prendre un moment pour la partager avec nous !
@@ -57,7 +57,7 @@ Si vous préférez installer manuellement ou si les options automatiques ne fonc
    - [Git](https://github.com/git-guides/install-git) ou [GitHub Desktop](https://desktop.github.com/)
    - [Node.js version 20+](https://nodejs.org/en/download/)
    - [Docker](https://docs.docker.com/desktop/)
-   - **PHP 8.4+** avec extensions : `bcmath`, `curl`, `gd`, `gettext`, `iconv`, `mbstring`, `mysqli`, `pdo_mysql`, `sodium`, `zip`, `zlib`
+   - [PHP](https://docs.churchcrm.io/installation/system-requirements)
    - [Composer](https://getcomposer.org/download/) (gestionnaire de dépendances PHP)
 
 2. **Cloner et Configurer :**
@@ -188,7 +188,7 @@ ChurchCRM maintient des normes strictes de qualité du code :
 - ✅ **Base de Données :** ORM Propel obligatoire (pas de SQL brut)
 - ✅ **HTML5 :** Uniquement CSS Bootstrap 4.6.2
 - ✅ **Services :** Logique métier dans les classes Service
-- ✅ **PHP 8.4+:** Types nullables explicites
+- ✅ **PHP:** Types nullables explicites
 - ✅ **i18n :** Enveloppez le texte de l'interface utilisateur avec `gettext()` ou `i18next.t()`
 
 Pour des normes complètes, voir `.github/copilot-instructions.md`

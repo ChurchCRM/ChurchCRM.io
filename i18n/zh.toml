@@ -72,10 +72,10 @@ other = "隐私优先"
 other = "基于角色的权限管理，数据归您所有"
 
 [feature_lamp]
-other = "标准 LAMP 架构"
+other = "自行托管"
 
 [feature_lamp_desc]
-other = "可在任何支持 PHP 的环境中运行"
+other = "在兼容的托管环境或自有服务器上运行"
 
 # Features Section
 [features_heading]
@@ -422,7 +422,7 @@ other = "可视化会友位置分布及邻里外展情况"
 other = "沟通工具"
 
 [demo_feat_communication_desc]
-other = "向会众发送电子邮件、短信及应用内消息"
+other = "向全体会众或指定小组发送电子邮件，并准备邮寄信函。"
 
 [demo_feat_reports]
 other = "报表与数据分析"
@@ -440,28 +440,13 @@ other = "立即体验在线演示——无需注册！"
 other = "志愿者协调"
 
 [demo_feat_volunteer_desc]
-other = "管理您教会的事工团队、任务分配和服侍机会。"
+other = "组织事工小组并跟踪志愿服务报名。"
 
 [demo_lang_global]
 other = "全球语言支持"
 
 [demo_lang_subtitle]
-other = "ChurchCRM 通过社区驱动的翻译服务全球各地的会众。"
-
-[demo_lang_europe]
-other = "欧洲"
-
-[demo_lang_americas]
-other = "美洲"
-
-[demo_lang_africa]
-other = "非洲与中东"
-
-[demo_lang_asia]
-other = "亚洲与太平洋"
-
-[demo_lang_hosted_note]
-other = "注意:由于 Softaculous 方面的限制,托管演示版可能无法提供下面列出的所有语言。安装您自己的副本以获得完整的语言支持。"
+other = "ChurchCRM 已完整翻译为 49 种语言及地区版本。"
 
 [demo_lang_missing]
 other = "没有您的语言？"
@@ -473,7 +458,7 @@ other = "通过社区翻译项目帮助我们添加或改进翻译。"
 other = "加入翻译项目"
 
 [demo_import_title]
-other = "导入演示数据"
+other = "打开演示后，导入示例数据"
 
 [demo_import_subtitle]
 other = "先加载示例记录，让演示看起来像真实的教会数据库。"
@@ -542,13 +527,10 @@ other = "打开导入指南"
 other = "隐私提醒"
 
 [demo_privacy_desc]
-other = "公共演示是共享的，会定期重置。请勿输入真实的会员、奉献、咨询或其他敏感的教会数据。"
-
-[demo_mobile_title]
-other = "最佳桌面体验"
+other = "请仅使用虚构的示例数据。"
 
 [demo_mobile_desc]
-other = "演示在移动设备上可以运行，但仪表板、报告和管理工作流程在笔记本电脑或平板电脑上更容易评估。"
+other = "手机也可以使用演示。平板电脑或电脑的屏幕更大，方便查看仪表盘和报表，并体验管理操作。"
 
 [install_your_own]
 other = "安装到自己的服务器"
@@ -587,35 +569,29 @@ other = "查看完整指南"
 [install_wizard_video_alt]
 other = "ChurchCRM 设置向导演示"
 
+[install_method_docker]
+other = "Docker"
+
+[install_approach_docker_who]
+other = "适合使用 VPS 或托管容器服务的情况。"
+
+[install_method_docker_desc]
+other = "使用生产环境 Compose 配置运行官方 ChurchCRM 镜像。"
+
 [install_wizard_note]
 other = "无论哪种方式，最后都是一样的：在浏览器中打开您的新 ChurchCRM 地址，安装向导会引导您连接数据库并创建管理员账户。"
 
 [install_req_intro]
-other = "大多数共享主机套餐已经满足这些要求。如不确定，请咨询您的主机提供商。"
-
-[install_req_php_value]
-other = "8.4 或更高版本"
-
-[install_req_db_value]
-other = "MySQL 8.0+ 或 MariaDB 10.5+"
-
-[install_req_server_value]
-other = "Apache 或 nginx，并启用 URL 重写"
-
-[install_req_disk_value]
-other = "起步大约需要 500 MB"
+other = "请参阅文档，了解 PHP、数据库、存储和 Web 服务器的要求。"
 
 [install_req_full_docs]
-other = "文档中列出了 ChurchCRM 所需的完整 PHP 扩展列表、数据库权限和内存设置。"
+other = "当前系统要求"
 
 [install_not_sure_title]
 other = "还不确定吗？"
 
 [install_not_sure_desc]
 other = "先试用在线演示，看看 ChurchCRM 是否适合您教会的工作方式，然后再回来安装。"
-
-[install_choose_method]
-other = "ChurchCRM 可在标准的 PHP 和 MySQL 主机环境中运行。选择哪种方式取决于您的主机提供的条件以及是否有技术支持。"
 
 [install_method_softaculous]
 other = "通过 Softaculous 一键安装"
@@ -637,18 +613,6 @@ other = "安装在您自己的 VPS 或 Linux 服务器上，完全掌控配置�
 
 [install_requirements]
 other = "系统要求"
-
-[install_req_php]
-other = "PHP"
-
-[install_req_mysql]
-other = "数据库"
-
-[install_req_apache]
-other = "Web 服务器"
-
-[install_req_disk]
-other = "磁盘空间"
 
 [install_need_help_title]
 other = "需要帮助？"
@@ -757,13 +721,13 @@ other = "返回主页"
 other = "在线演示 — 探索 ChurchCRM"
 
 [demo_header_subtitle]
-other = "完整演示包含示例数据 — 无需注册或安装。"
+other = "Softaculous 为每位访客创建私有的临时演示实例。"
 
 [demo_header_start]
 other = "开始演示"
 
 [demo_header_note]
-other = "无需账户 · 每日重置 · 永久免费"
+other = "无需账户或安装"
 
 [demo_nav_experience]
 other = "体验"
@@ -784,31 +748,19 @@ other = "信息"
 other = "体验 ChurchCRM 的实际操作"
 
 [demo_full_access]
-other = "我们的演示提供完整访问权限,以探索 ChurchCRM 的所有功能。使用它来学习如何管理教堂数据,组织成员,跟踪财务等。"
+other = "Softaculous 为每位访客创建私有的临时实例，并提供完整的管理员权限。使用包含 60+ 个家庭和 230+ 人的示例数据探索所有功能。"
 
 [demo_info_box_title]
 other = "演示信息"
 
-[demo_info_data]
-other = "数据:定期重置为演示数据"
-
-[demo_info_access]
-other = "访问:24/7 可用"
-
 [demo_info_duration]
-other = "时长:每个会话无时间限制"
+other = "演示会自动到期。"
 
 [demo_info_warning]
-other = "注意:不要输入真实或敏感信息。数据定期重置。"
-
-[demo_first_step_title]
-other = "第一步:导入演示数据"
+other = "请仅使用虚构的示例数据。"
 
 [demo_first_step_desc]
 other = "演示加载后，转到管理员仪表板 → 添加您的数据 → 使用演示数据探索，然后点击“导入演示数据”并确认，以使用示例家庭、人员、小组等数据填充系统。如果不执行此步骤，演示将显示为空。"
-
-[demo_first_step_time]
-other = "导入可能需要一些时间才能完成。完整说明请参阅上方的导入演示数据部分。"
 
 [demo_features_heading]
 other = "您可以做什么"
@@ -826,7 +778,7 @@ other = "使用详细的成员档案、联系信息和家庭关系来组织和�
 other = "财务追踪"
 
 [demo_feat_financial_desc]
-other = "记录捐赠、管理承诺、创建报告并维持教堂财务的透明度。"
+other = "管理奉献、存款和认捐，并生成财务报告。"
 
 [demo_feat_event_title]
 other = "事件管理"
@@ -914,9 +866,6 @@ other = "关注我们："
 [fab_help]
 other = "帮助"
 
-[fab_demo]
-other = "演示"
-
 [fab_help_label]
 other = "帮助"
 
@@ -996,9 +945,6 @@ other = "版本发布"
 
 [trust_languages]
 other = "支持语言"
-
-[trust_since]
-other = "活跃自"
 
 [trust_bar_headline]
 other = "开放构建，全球教会信赖。"
@@ -1091,7 +1037,7 @@ other = "费用、托管、数据、支持"
 other = "一个社区，而非支持工单。"
 
 [home_giving_body]
-other = "认捐、存款、基金和结算单——足够的结构，让你对会众负责，而不必把办公室变成会计部门。"
+other = "管理奉献、存款和认捐，并生成财务报告。"
 
 [home_giving_eyebrow]
 other = "03 — 奉献"
@@ -1100,7 +1046,7 @@ other = "03 — 奉献"
 other = "跟踪奉献与财务。"
 
 [home_own_data_body]
-other = "导出、迁移、备份，都由你决定。你不必依赖 ChurchCRM 永远作为你的服务提供方。"
+other = "管理员可通过管理面板导出 ChurchCRM 的所有数据。"
 
 [home_own_data_title]
 other = "数据归你所有。"
@@ -1324,23 +1270,11 @@ other = "ChurchCRM 帮助教会管理人员、小组、活动、奉献与志愿�
 [prod_hero_title]
 other = "为希望保持有序的教会打造的免费教会管理软件"
 
-[prod_hosting_1]
-other = "<strong>现有服务器或捐赠的托管：</strong>0 美元/月。如果你的教会已有服务器，或有人捐赠了托管服务，你可能无需额外费用。"
-
-[prod_hosting_2]
-other = "<strong>共享主机：</strong>3–10 美元/月。设置简单，适合大多数教会。除按照安装指南操作外，无需其他技术技能。"
-
-[prod_hosting_3]
-other = "<strong>Docker / VPS：</strong>根据流量情况为 5–50 美元/月。ChurchCRM 使用 Docker 进行开发和测试，但没有官方维护的生产镜像——你的 IT 志愿者需负责保持容器的更新与安全。完全的掌控，也意味着更多的责任。"
-
 [prod_hosting_intro]
 other = "<strong>软件本身是免费的。托管费用取决于你已有的资源。</strong>"
 
 [prod_hosting_intro2]
-other = "ChurchCRM 运行在标准的网络服务器上（PHP + MySQL）。费用取决于你选择的托管方式："
-
-[prod_hosting_tip]
-other = "<strong>小提示：</strong>如果发送大量邮件，邮件发送服务可能需要额外付费（10–20 美元/月）。这是可选项，与 ChurchCRM 本身无关。"
+other = "您可以自行托管 ChurchCRM，或选择独立托管服务商。项目不提供托管服务。费用取决于服务商和方案，已有兼容账户可能无需额外付费。容量取决于会众规模、使用情况、配置和托管资源。"
 
 [prod_hosting_title]
 other = "了解自行托管"
@@ -1370,7 +1304,7 @@ other = "通过 OpenStreetMap 提供的交互式地图——无需 Google 账号
 other = "零配置地图"
 
 [prod_pf_plugins_body]
-other = "内置 MailChimp、OpenLP 和 Vonage 短信集成，还有一套经过安全审查的社区插件系统，可从管理面板直接安装更多插件——无需手动编辑文件。"
+other = "通过插件连接 MailChimp、OpenLP 和 Vonage 短信服务。你可以在管理面板中安装其他插件。"
 
 [prod_pf_plugins_title]
 other = "插件生态系统"
@@ -1409,7 +1343,7 @@ other = "创建并管理活动，记录礼拜与项目的出席情况，并使�
 other = "规划活动并记录出席"
 
 [prod_wf_giving_body]
-other = "记录奉献、追踪奉献趋势、生成财务报表，并为税务凭证生成奉献报告。无需外部会计服务——ChurchCRM 满足教会所需的一切。"
+other = "管理奉献、存款和认捐，并生成财务报告。"
 
 [prod_wf_giving_title]
 other = "跟踪奉献与财务"
@@ -1451,7 +1385,7 @@ other = "自行托管，开源。随时导出。永不受制于供应商。"
 other = "数据归你所有。"
 
 [prod_why_free_body]
-other = "零软件成本。没有经常性费用。下载一次，永久使用。"
+other = "采用 MIT 许可证的免费开源软件，无需支付许可费或订阅费。"
 
 [prod_why_free_title]
 other = "免费，无需订阅。"
@@ -1478,7 +1412,7 @@ other = "教会用 ChurchCRM 完成的事情"
 other = "在每一种屏幕上查看 ChurchCRM"
 
 [shots_lead]
-other = "这些是加载了演示数据的真实 ChurchCRM 安装截图，而非设计稿。切换桌面、平板、手机或录屏，了解每个页面如何自适应以及功能如何运作。"
+other = "这些是加载了演示数据的真实 ChurchCRM 安装截图，而非设计稿。切换桌面、平板、手机或视频，了解每个页面如何自适应以及功能如何运作。"
 
 [shots_device_desktop]
 other = "桌面"
@@ -1490,10 +1424,10 @@ other = "平板"
 other = "手机"
 
 [shots_device_recordings]
-other = "🎬 录屏"
+other = "视频"
 
 [shots_recordings_heading]
-other = "录屏"
+other = "视频"
 
 [shots_view_full]
 other = "⤢ 查看大图"
@@ -1523,7 +1457,7 @@ other = "截图只能展示一部分——在线演示会用示例数据运行�
 other = "选择截图语言"
 
 [shots_device_aria]
-other = "选择设备尺寸或查看录屏"
+other = "选择设备尺寸或查看视频"
 
 [shots_area_aria]
 other = "按功能区域筛选"
@@ -1554,3 +1488,6 @@ other = "管理与设置"
 
 [shots_cat_setup]
 other = "安装设置"
+
+[support_security_desc]
+other = "通过 GitHub Security Advisories 私下报告漏洞"

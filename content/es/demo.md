@@ -1,7 +1,7 @@
 ---
-title: "Demo en vivo - ChurchCRM"
-description: "Explora ChurchCRM en acción con nuestro demo en vivo. No requiere instalación y los datos se restablecen cada día."
+title: "Demo en vivo"
+description: "Softaculous crea una demo privada y temporal para cada visitante."
 date: "2026-03-16"
-lastmod: "2026-03-16"
+lastmod: "2026-11-28"
 layout: demo
 ---

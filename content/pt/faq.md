@@ -2,44 +2,25 @@
 title: "Perguntas Frequentes"
 description: "Perguntas comuns sobre instalacao, acesso, solucao de problemas e boas praticas do ChurchCRM."
 date: "2026-03-16"
-lastmod: "2026-03-16"
+lastmod: "2026-11-28"
 layout: faq
 faqs:
   - q: "O ChurchCRM e realmente gratuito e open source?"
-    a: "Sim. O ChurchCRM é 100% gratuito e de código aberto, sem taxas de licença."
+    a: >-
+      O ChurchCRM é software livre e de código aberto sob a licença MIT, sem taxas de licença ou assinatura.
+
   - q: "Preciso de meu próprio servidor, ou posso instalar o ChurchCRM no meu computador local?"
     a: >-
-      O ChurchCRM não oferece hospedagem própria — o projeto não mantém nenhum servidor em nuvem
-      ao qual você possa se inscrever. Você é responsável por fornecer um ambiente para executar
-      o software. O ChurchCRM suporta apenas a pilha LAMP (Linux, Apache, MySQL, PHP) e deve
-      ser executado em um ambiente Linux. Dito isso, existem duas opções práticas se você não
-      tiver um servidor.
-
-
-      **Hospedagem compartilhada (recomendada para a maioria das igrejas):** Uma conta de
-      hospedagem compartilhada em qualquer provedor importante (Hostinger, Bluehost, SiteGround,
-      DreamHost e muitos outros) funciona em Linux e fornece tudo que o ChurchCRM precisa — PHP,
-      MySQL e Apache — por aproximadamente $3–$10 por mês. A maioria inclui o Softaculous, que
-      instala o ChurchCRM em poucos cliques. Esta é a configuração mais comum e permite que toda
-      a sua congregação acesse de qualquer dispositivo.
-
-
-      **Computador local com Docker (para testes ou uso individual):** A melhor forma de executar
-      o ChurchCRM localmente no Windows, Mac ou Linux é com o Docker — ele fornece automaticamente
-      o ambiente Linux e LAMP correto, sem configuração manual do servidor. O Docker Desktop é
-      gratuito e a imagem Docker oficial do ChurchCRM configura tudo com um único comando. A
-      limitação importante é que uma instalação local só é acessível naquele computador — outros
-      colaboradores não conseguirão fazer login de seus próprios dispositivos a menos que estejam
-      na mesma rede local.
-
-
-      Se o custo for uma preocupação, vários provedores oferecem planos por menos de $5 por mês
-      que suportam confortavelmente o ChurchCRM para uma congregação de qualquer tamanho.
+      Você hospeda o ChurchCRM ou escolhe um provedor independente. O projeto não oferece hospedagem gerenciada. O custo depende do provedor e do plano. Uma conta compatível existente pode evitar custos adicionais. A capacidade depende do tamanho da congregação, do uso, da configuração e dos recursos de hospedagem. requisitos do sistema: <https://docs.churchcrm.io/installation/system-requirements>. Para instalar em um computador local, use o Docker: <https://docs.churchcrm.io/installation/docker>
 
   - q: "Onde posso testar o ChurchCRM antes de instalar?"
-    a: "Use nossa página de demonstração localizada: [/pt/demo.html](/pt/demo.html)."
+    a: >-
+      O Softaculous cria uma instância privada e temporária para cada visitante, com acesso completo de administrador. Explore todos os recursos com dados de exemplo de mais de 60 famílias e mais de 230 pessoas. [Softaculous](/pt/demo.html)
+
   - q: "Quais sao os requisitos do servidor?"
-    a: "O ChurchCRM requer PHP 8.4+, MySQL 8.0+ (ou MariaDB compativel) e Apache com mod_rewrite."
+    a: >-
+      requisitos do sistema: <https://docs.churchcrm.io/installation/system-requirements>
+
   - q: "Qual e a forma mais rapida de instalar o ChurchCRM?"
     a: "Siga o guia de instalacao em [/pt/install.html](/pt/install.html). Se o seu provedor tiver Softaculous, normalmente e o caminho mais rapido."
   - q: "Como faço login em uma instalacao nova?"
@@ -53,9 +34,10 @@ faqs:
   - q: "Como adicionar logotipo ou papel timbrado com seguranca?"
     a: "Envie o arquivo para o diretorio Images e configure esse caminho nas configuracoes de relatorios. Evite substituir arquivos padrao para nao perder customizacoes em atualizacoes."
   - q: "Onde pedir ajuda ou reportar problemas?"
-    a: "Use GitHub Discussions para perguntas e GitHub Issues para bugs confirmados: https://github.com/ChurchCRM/CRM/discussions e https://github.com/ChurchCRM/CRM/issues"
+    a: >-
+      A maioria das perguntas no Discord recebe resposta em poucas horas. [Discord](https://discord.gg/tuWyFzj3Nj) · [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) · [Comunique vulnerabilidades em privado pelo GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new). Apenas a versão mais recente tem suporte. Correções de segurança chegam em novas versões. As versões anteriores continuam disponíveis sem patches ou correções retroativas.
   - q: "O que mudou no ChurchCRM 7.x?"
-    a: "A maior mudança é a reformulação completa da interface (Tabler/Bootstrap 5), modo escuro, sistema de plugins, mapas com OpenStreetMap sem chave de API e suporte para 46 idiomas."
+    a: "A maior mudança é a reformulação completa da interface (Tabler/Bootstrap 5), modo escuro, sistema de plugins, mapas com OpenStreetMap sem chave de API e suporte para 49 idiomas."
 
   - q: "Preciso de uma chave de API do Google Maps?"
     a: "Não. Os mapas usam OpenStreetMap e Leaflet — nenhuma chave de API é necessária."
@@ -68,6 +50,10 @@ faqs:
 
   - q: "Como faço upgrade de 6.x para 7.x?"
     a: "Faça backup do banco de dados, substitua os ficheiros da aplicação pelo novo pacote e acesse o site. A migração do banco de dados é executada automaticamente na inicialização."
+
+  - q: "Onde ficam os dados da nossa congregação?"
+    a: >-
+      Os registros da congregação ficam na sua instalação. O projeto não coleta esses dados de forma centralizada. Integrações configuradas pelo administrador podem enviar dados aos respectivos provedores. Por padrão, o aplicativo envia ao PostHog relatórios de erros, eventos de instalação e atualização e informações do sistema. As visualizações de página só são enviadas se um administrador escolher o nível Full. Os dados da igreja nunca são enviados.
 
 
 ---

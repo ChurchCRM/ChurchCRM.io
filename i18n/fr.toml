@@ -72,10 +72,10 @@ other = "Confidentialité avant tout"
 other = "Permissions par rôle, vos données vous appartiennent"
 
 [feature_lamp]
-other = "LAMP standard"
+other = "Auto-hébergé"
 
 [feature_lamp_desc]
-other = "Fonctionne partout où PHP est disponible"
+other = "Fonctionne sur un hébergement compatible ou votre propre serveur"
 
 # Features Section
 [features_heading]
@@ -422,7 +422,7 @@ other = "Visualiser la répartition géographique des paroissiens et les zones d
 other = "Outils de communication"
 
 [demo_feat_communication_desc]
-other = "Envoyer des courriels, SMS et messages internes à votre congrégation"
+other = "Envoyez des e-mails à votre assemblée ou à des groupes précis et préparez des lettres à envoyer par la poste."
 
 [demo_feat_reports]
 other = "Rapports et statistiques"
@@ -440,28 +440,13 @@ other = "Essayez la démo en direct dès maintenant — aucune inscription requi
 other = "Coordination des Bénévoles"
 
 [demo_feat_volunteer_desc]
-other = "Gérez les équipes de ministère, les affectations et les opportunités de service dans votre église."
+other = "Organisez les groupes de ministère et suivez les inscriptions aux activités bénévoles."
 
 [demo_lang_global]
 other = "Support Linguistique Mondial"
 
 [demo_lang_subtitle]
-other = "ChurchCRM sert des congrégations dans le monde entier avec des traductions pilotées par la communauté."
-
-[demo_lang_europe]
-other = "Europe"
-
-[demo_lang_americas]
-other = "Amériques"
-
-[demo_lang_africa]
-other = "Afrique et Moyen-Orient"
-
-[demo_lang_asia]
-other = "Asie et Pacifique"
-
-[demo_lang_hosted_note]
-other = "Remarque : la démo hébergée peut ne pas proposer toutes les langues listées ci-dessous, en raison d'une limitation du côté de Softaculous. Installez votre propre copie pour un support linguistique complet."
+other = "ChurchCRM est intégralement traduit dans 49 variantes linguistiques et régionales."
 
 [demo_lang_missing]
 other = "Votre langue manque ?"
@@ -473,7 +458,7 @@ other = "Aidez-nous à ajouter ou améliorer les traductions via le projet de tr
 other = "Rejoindre le projet de traduction"
 
 [demo_import_title]
-other = "Importer les Données de Démonstration"
+other = "Une fois la démo ouverte, importez les données d’exemple"
 
 [demo_import_subtitle]
 other = "Chargez d'abord des exemples d'enregistrements pour que la démo ressemble à une véritable base de données d'église."
@@ -542,13 +527,10 @@ other = "Ouvrir le guide d'importation"
 other = "Rappel sur la Confidentialité"
 
 [demo_privacy_desc]
-other = "La démo publique est partagée et réinitialisée régulièrement. N'entrez pas de vraies données de membres, de dons, de conseil ou d'autres données sensibles de l'église."
-
-[demo_mobile_title]
-other = "Mieux Visualisé sur Ordinateur"
+other = "Utilisez uniquement des données d’exemple fictives."
 
 [demo_mobile_desc]
-other = "La démo fonctionne sur mobile, mais les tableaux de bord, les rapports et les flux de travail d'administration sont plus faciles à évaluer sur un ordinateur portable ou une tablette."
+other = "La démo fonctionne sur téléphone. Une tablette ou un ordinateur offre plus d’espace pour explorer les tableaux de bord, les rapports et les tâches d’administration."
 
 [install_your_own]
 other = "Installer votre propre instance"
@@ -587,35 +569,29 @@ other = "Voir le guide complet"
 [install_wizard_video_alt]
 other = "Présentation de l'assistant de configuration de ChurchCRM"
 
+[install_method_docker]
+other = "Docker"
+
+[install_approach_docker_who]
+other = "Idéal si vous utilisez un VPS ou un hébergement de conteneurs géré."
+
+[install_method_docker_desc]
+other = "Exécutez l’image officielle de ChurchCRM avec la pile Compose de production."
+
 [install_wizard_note]
 other = "Chaque approche se termine de la même façon : vous ouvrez votre nouvelle adresse ChurchCRM dans un navigateur, et un assistant de configuration vous guide pour connecter la base de données et créer votre compte administrateur."
 
 [install_req_intro]
-other = "La plupart des offres d'hébergement mutualisé remplissent déjà ces conditions. Vérifiez auprès de votre hébergeur en cas de doute."
-
-[install_req_php_value]
-other = "8.4 ou plus récent"
-
-[install_req_db_value]
-other = "MySQL 8.0+ ou MariaDB 10.5+"
-
-[install_req_server_value]
-other = "Apache ou nginx avec la réécriture d'URL activée"
-
-[install_req_disk_value]
-other = "Environ 500 Mo pour commencer"
+other = "Consultez la documentation pour les exigences relatives à PHP, à la base de données, au stockage et au serveur web."
 
 [install_req_full_docs]
-other = "La documentation répertorie la liste complète des extensions PHP, des permissions de base de données et des réglages de mémoire requis par ChurchCRM."
+other = "Configuration requise actuelle"
 
 [install_not_sure_title]
 other = "Pas encore sûr ?"
 
 [install_not_sure_desc]
 other = "Essayez d'abord la démo en direct pour voir si ChurchCRM correspond au fonctionnement de votre église, puis revenez pour l'installer."
-
-[install_choose_method]
-other = "ChurchCRM fonctionne sur un hébergement PHP et MySQL standard. La bonne approche dépend de ce que propose votre hébergeur et de votre niveau d'aide technique."
 
 [install_method_softaculous]
 other = "Installation en un clic via Softaculous"
@@ -637,18 +613,6 @@ other = "Installez sur votre propre VPS ou serveur Linux pour un contrôle total
 
 [install_requirements]
 other = "Configuration requise"
-
-[install_req_php]
-other = "PHP"
-
-[install_req_mysql]
-other = "Base de données"
-
-[install_req_apache]
-other = "Serveur web"
-
-[install_req_disk]
-other = "Espace disque"
 
 [install_need_help_title]
 other = "Besoin d'aide ?"
@@ -757,13 +721,13 @@ other = "Retour à l'accueil"
 other = "Démo en direct — Explorez ChurchCRM"
 
 [demo_header_subtitle]
-other = "Démo complète avec données d'exemple — pas d'inscription ni d'installation requise."
+other = "Softaculous crée une démo privée et temporaire pour chaque visiteur."
 
 [demo_header_start]
 other = "Démarrer la démo"
 
 [demo_header_note]
-other = "Aucun compte requis · Réinitialisation quotidienne · Gratuit pour toujours"
+other = "Aucun compte ni installation requis"
 
 [demo_nav_experience]
 other = "Expérience"
@@ -784,31 +748,19 @@ other = "Informations"
 other = "Expérimentez ChurchCRM en action"
 
 [demo_full_access]
-other = "Notre démo vous donne un accès complet pour explorer toutes les fonctionnalités de ChurchCRM. Utilisez-la pour apprendre à gérer les données de votre église, organiser les membres, suivre les finances et bien plus encore."
+other = "Softaculous crée pour chaque visiteur une instance privée et temporaire avec des droits administrateur complets. Explorez toutes les fonctions avec des données d’exemple de plus de 60 familles et de plus de 230 personnes."
 
 [demo_info_box_title]
 other = "Informations sur la démo"
 
-[demo_info_data]
-other = "Données: Réinitialisées régulièrement avec des données d'exemple"
-
-[demo_info_access]
-other = "Accès: Disponible 24/7"
-
 [demo_info_duration]
-other = "Durée: Aucune limite de temps par session"
+other = "La démo expire automatiquement."
 
 [demo_info_warning]
-other = "Remarque: N'entrez pas d'informations réelles ou sensibles. Les données sont réinitialisées régulièrement."
-
-[demo_first_step_title]
-other = "Première étape: Importer les données de la démo"
+other = "Utilisez uniquement des données d’exemple fictives."
 
 [demo_first_step_desc]
 other = "Une fois la démo chargée, allez à Tableau de bord d’administration → Ajouter vos données → Explorer avec les données de démonstration. Cliquez ensuite sur \"Importer les données de démonstration\" et confirmez pour remplir le système avec des familles, des personnes, des groupes et d’autres données d’exemple. Sans cette étape, la démo apparaîtra vide."
-
-[demo_first_step_time]
-other = "L’importation peut prendre un peu de temps. Consultez la section Importer les données de démonstration ci-dessus pour les instructions complètes."
 
 [demo_features_heading]
 other = "Ce que vous pouvez faire"
@@ -826,7 +778,7 @@ other = "Organisez et gérez votre congrégation avec des profils de membres dé
 other = "Suivi financier"
 
 [demo_feat_financial_desc]
-other = "Enregistrez les dons, gérez les promesses, créez des rapports et maintenez la transparence dans les finances de votre église."
+other = "Gérez les dons, les dépôts et les promesses de dons, et produisez des rapports financiers."
 
 [demo_feat_event_title]
 other = "Gestion des événements"
@@ -914,9 +866,6 @@ other = "Suivez-nous :"
 [fab_help]
 other = "Aide"
 
-[fab_demo]
-other = "Démo"
-
 [fab_help_label]
 other = "Aide"
 
@@ -996,9 +945,6 @@ other = "Versions"
 
 [trust_languages]
 other = "Langues"
-
-[trust_since]
-other = "Actif depuis"
 
 [trust_bar_headline]
 other = "Construit en open source. Approuvé par des églises du monde entier."
@@ -1091,7 +1037,7 @@ other = "Coût, hébergement, données, support"
 other = "Une communauté, pas un ticket de support."
 
 [home_giving_body]
-other = "Promesses de don, dépôts, fonds et relevés — juste assez de structure pour rendre des comptes à votre congrégation, sans transformer le secrétariat en service comptable."
+other = "Gérez les dons, les dépôts et les promesses de dons, et produisez des rapports financiers."
 
 [home_giving_eyebrow]
 other = "03 — Les dons"
@@ -1100,7 +1046,7 @@ other = "03 — Les dons"
 other = "Suivez les dons et les finances."
 
 [home_own_data_body]
-other = "Exportez-les, déplacez-les, sauvegardez-les. Vous ne dépendez pas de ChurchCRM pour rester votre fournisseur à jamais."
+other = "Les administrateurs peuvent exporter toutes les données de ChurchCRM depuis le panneau d’administration."
 
 [home_own_data_title]
 other = "Vos données vous appartiennent."
@@ -1324,23 +1270,11 @@ other = "ChurchCRM aide les églises à gérer les personnes, les groupes, les �
 [prod_hero_title]
 other = "Logiciel gratuit de gestion d'église pour les églises qui veulent rester organisées"
 
-[prod_hosting_1]
-other = "<strong>Serveur existant ou hébergement donné :</strong> 0 $/mois. Si votre église a déjà un serveur ou que quelqu'un a fait don d'un hébergement, vous n'aurez peut-être aucun coût supplémentaire."
-
-[prod_hosting_2]
-other = "<strong>Hébergement mutualisé :</strong> 3–10 $/mois. Configuration facile. Convient à la plupart des églises. Aucune compétence technique requise au-delà de suivre les guides d'installation."
-
-[prod_hosting_3]
-other = "<strong>Docker / VPS :</strong> 5–50 $/mois selon le trafic. ChurchCRM est développé et testé avec Docker, mais il n'existe pas d'image de production officiellement maintenue — votre bénévole informatique est responsable de garder le conteneur à jour et sécurisé. Contrôle total, plus de responsabilité."
-
 [prod_hosting_intro]
 other = "<strong>Le logiciel est gratuit. Les coûts d'hébergement dépendent de ce dont vous disposez.</strong>"
 
 [prod_hosting_intro2]
-other = "ChurchCRM tourne sur un serveur web standard (PHP + MySQL). Vos coûts dépendent de la façon dont vous l'hébergez :"
-
-[prod_hosting_tip]
-other = "<strong>Astuce :</strong> L'envoi d'e-mails peut coûter un supplément (10–20 $/mois si vous envoyez beaucoup d'e-mails). C'est optionnel et distinct de ChurchCRM."
+other = "Vous hébergez ChurchCRM vous-même ou choisissez un hébergeur indépendant. Le projet ne propose pas d’hébergement géré. Le coût dépend du prestataire et de l’offre. Un compte compatible existant peut éviter des frais supplémentaires. La capacité dépend de la taille de la communauté, de l’utilisation, de la configuration et des ressources d’hébergement."
 
 [prod_hosting_title]
 other = "Comprendre l'auto-hébergement"
@@ -1370,7 +1304,7 @@ other = "Cartes interactives via OpenStreetMap — pas de compte Google, pas de 
 other = "Cartes sans configuration"
 
 [prod_pf_plugins_body]
-other = "Intégrations natives pour MailChimp, OpenLP et Vonage SMS, plus un système de plugins communautaires avec un installateur vérifié pour la sécurité, permettant d'en ajouter d'autres depuis le panneau d'administration — sans modifier de fichiers manuellement."
+other = "Utilisez des extensions pour connecter MailChimp, OpenLP et le service SMS de Vonage. Installez d’autres extensions depuis le panneau d’administration."
 
 [prod_pf_plugins_title]
 other = "Écosystème de plugins"
@@ -1409,7 +1343,7 @@ other = "Créez et gérez des événements, suivez la présence aux services et 
 other = "Planifiez des événements et suivez la présence"
 
 [prod_wf_giving_body]
-other = "Enregistrez les dons, suivez les tendances de générosité, générez des rapports financiers et produisez des relevés de dons pour les reçus fiscaux. Aucune comptabilité externe requise — ChurchCRM gère ce dont les églises ont besoin."
+other = "Gérez les dons, les dépôts et les promesses de dons, et produisez des rapports financiers."
 
 [prod_wf_giving_title]
 other = "Suivez les dons et les finances"
@@ -1451,7 +1385,7 @@ other = "Auto-hébergé et open source. Exportez à tout moment. Jamais dépenda
 other = "Vos données vous appartiennent."
 
 [prod_why_free_body]
-other = "Aucun coût logiciel. Pas de frais récurrents. Téléchargez-le une fois, utilisez-le pour toujours."
+other = "Logiciel libre et open source sous licence MIT, sans frais de licence ni d’abonnement."
 
 [prod_why_free_title]
 other = "Gratuit. Sans abonnement."
@@ -1478,7 +1412,7 @@ other = "Ce que les églises accomplissent avec ChurchCRM"
 other = "Découvrez ChurchCRM sur tous les écrans"
 
 [shots_lead]
-other = "De vraies captures d'écran d'une installation ChurchCRM avec des données de démonstration — pas des maquettes. Passez de l'ordinateur à la tablette, au téléphone ou aux enregistrements pour voir comment chaque écran s'adapte et comment fonctionnent les fonctionnalités."
+other = "De vraies captures d'écran d'une installation ChurchCRM avec des données de démonstration — pas des maquettes. Passez de l'ordinateur à la tablette, au téléphone ou aux vidéos pour voir comment chaque écran s'adapte et comment fonctionnent les fonctionnalités."
 
 [shots_device_desktop]
 other = "Ordinateur"
@@ -1490,10 +1424,10 @@ other = "Tablette"
 other = "Mobile"
 
 [shots_device_recordings]
-other = "🎬 Enregistrements"
+other = "Vidéos"
 
 [shots_recordings_heading]
-other = "Enregistrements"
+other = "Vidéos"
 
 [shots_view_full]
 other = "⤢ Voir en taille réelle"
@@ -1523,7 +1457,7 @@ other = "Les captures d'écran ne montrent qu'une partie de l'histoire : la dém
 other = "Choisir la langue des captures"
 
 [shots_device_aria]
-other = "Choisir la taille d'appareil ou voir les enregistrements"
+other = "Choisir la taille d'appareil ou voir les vidéos"
 
 [shots_area_aria]
 other = "Filtrer par domaine"
@@ -1554,3 +1488,6 @@ other = "Administration et paramètres"
 
 [shots_cat_setup]
 other = "Installation"
+
+[support_security_desc]
+other = "Signaler les vulnérabilités en privé via GitHub Security Advisories"
