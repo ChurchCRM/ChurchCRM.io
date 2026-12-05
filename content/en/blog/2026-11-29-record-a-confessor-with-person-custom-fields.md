@@ -1,0 +1,39 @@
+---
+title: "Record a Confessor and Last Confession Date in ChurchCRM"
+date: 2026-11-29
+draft: false
+description: "Set up two person custom fields for a confessor and last confession date, then control who can see them."
+summary: "Use ChurchCRM’s person custom fields to record a confessor and last confession date and limit who can see them."
+author: "ChurchCRM Team"
+keywords: "ChurchCRM person custom fields, confessor, last confession date, field permissions"
+tags: ["Church Management", "Privacy"]
+featured_image: ""
+featured_image_alt: ""
+social_image: ""
+social_image_alt: ""
+---
+
+If your church records who heard a confession and when it took place, you can keep both details on the person’s ChurchCRM record. Use one custom field to link to the confessor and a second to store the most recent date.
+
+## Create the two fields
+
+Make sure each confessor has a person record and belongs to a ChurchCRM group you can use for the picker, such as a **Clergy** group. Keep past confessors in that group: removing someone from it clears them from the **Confessor** field on every record that names them.
+
+Before recording real values, update to ChurchCRM 7.8.3 or later. Older releases can show restricted custom fields in search, the printed directory, and the verification email PDF, and can erase hidden values when someone else saves the record.
+
+1. Sign in as an administrator and open **People → Admin → Person Custom Fields**.
+2. Choose **Person from Group** as the type and enter **Confessor** as the name. Set **Security Option** to **bNotes** and select **Add New Field**.
+3. In the new **Confessor** row, choose your clergy group under **Special option**, then select **Save Changes**.
+4. Add another field with type **Date**, name it **Last Confession Date**, and select **bNotes** under **Security Option** before choosing **Add New Field**.
+
+## Check who can see them
+
+Set **bNotes** on both fields if your church reserves the **Notes** permission for the clergy who need access. Any account with that permission can see the fields, and administrators can see them as well. The clergy group controls which names appear in the confessor picker. The **Security Option** on each field controls who can see it.
+
+Review who already has **Notes** before entering real values. If other roles need **Notes** for their work, that option gives them access to these fields too. After entering sample values on a test record, open it with a clergy account that has **Notes** and with a non-admin account that lacks it. Confirm that the fields appear for the first account and are hidden for the second. See the [ChurchCRM permissions guide](https://docs.churchcrm.io/administration/security) for more about account permissions.
+
+## Record or update a confession
+
+Open the person’s profile and select **Edit**. In **Custom Fields**, choose the confessor, enter the last confession date, and select **Save**. The values stay on that person’s record. A clergy account needs permission to edit person records to make changes.
+
+The same pattern works for other pastoral notes, such as recording a pastoral contact and the date of a follow-up visit. See the [custom fields guide](https://docs.churchcrm.io/user-guide/custom-fields) for more field types, or explore [other ChurchCRM workflows](/workflows/).
