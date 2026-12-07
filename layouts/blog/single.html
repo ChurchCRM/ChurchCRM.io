@@ -48,7 +48,7 @@
     "publisher" (dict
         "@type" "Organization"
         "name" "ChurchCRM"
-        "logo" (dict "@type" "ImageObject" "url" (printf "%smedia/android-chrome-512x512.png" .Site.BaseURL))
+        "logo" (partial "brand-logo.html" .)
     )
     "url" .Permalink
     "inLanguage" .Language.Lang

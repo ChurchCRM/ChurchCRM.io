@@ -4,6 +4,8 @@ Official marketing website for [ChurchCRM](https://churchcrm.io/?utm_source=gith
 
 ## Content strategy
 
+Use the [editorial claim-review checklist](EDITORIAL-CHECKLIST.md) before publishing or updating site copy.
+
 This repository implements the approved ChurchCRM marketing strategy. Keep public copy outcome-first: show how ChurchCRM helps churches organize people, groups, events, attendance, giving, volunteers, and related workflows before introducing implementation details. Product claims must be verified against the current CRM application, documentation, and releases.
 
 ## Repository responsibility
@@ -23,8 +25,8 @@ Product claims must be verified against `ChurchCRM/CRM`; technical instructions 
 ## Tech Stack
 
 - **[Hugo](https://gohugo.io/)** static site generator (`uglyURLs = true` to preserve `.html` URLs for SEO)
-- **Webpixels CSS** — modern UI kit and CSS framework used for the site's components and utilities
-- **Bootstrap Icons 1.11** — icons
+- **Bootstrap 5.3.3** — CSS components and utilities, plus JavaScript for interactive components
+- **Inline SVGs** — social icons
 - **GitHub Actions** — automated build and deploy to GitHub Pages
 
 ## Local Development
@@ -113,7 +115,7 @@ ChurchCRM.io/
 - Local development: install Hugo then run `hugo server -D` to preview drafts at `http://localhost:1313`.
 - Production build: `hugo --minify` produces the static site in `public/`.
 - CI/CD: a GitHub Actions workflow (`.github/workflows/deploy.yml`) builds the site and deploys to GitHub Pages whenever code is pushed to `master`.
-- Static assets: CSS lives in `static/css/` (we use Webpixels CSS + custom styles in `styles.css`); images in `static/images/`.
+- Static assets: the site loads Bootstrap CSS followed by `static/css/styles.css` and `static/css/redesign-2026.css`. Local images live in `static/images/`.
 - If you want a similar site: fork this repo, update `hugo.toml` for your site params, add content under `content/`, and push to a branch configured to deploy.
 
 ## Screenshots
@@ -127,3 +129,5 @@ Push to `master` triggers the GitHub Actions workflow which:
 2. Deploys to GitHub Pages
 
 The live site is at [churchcrm.io](https://churchcrm.io/?utm_source=github&utm_medium=referral&utm_campaign=github_content&utm_content=website_readme_live_site).
+## Testimonials
+Follow the [testimonial permission and publishing guide](docs/testimonials.md) before adding or reusing a quote.

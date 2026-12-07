@@ -91,12 +91,49 @@ function metaContent(html, propOrName) {
   return m ? m[1] ?? m[2] ?? m[3] ?? null : null;
 }
 
+function checkPngDimensions(url, width, height, context) {
+  const filename = path.join(PUBLIC_DIR, new URL(url, "https://churchcrm.io").pathname);
+  if (!existsSync(filename)) {
+    fail(`missing PNG on ${context}: ${url}`);
+    return;
+  }
+  const png = readFileSync(filename);
+  if (png.length < 24 || png.subarray(0, 8).toString("hex") !== "89504e470d0a1a0a" ||
+      png.readUInt32BE(16) !== width || png.readUInt32BE(20) !== height) {
+    fail(`expected a ${width}×${height} PNG on ${context}: ${url}`);
+  }
+}
+
+function checkBrandLogos(value, context) {
+  if (value === null || typeof value !== "object") return;
+  if (Object.hasOwn(value, "logo")) {
+    const logo = value.logo;
+    if (logo?.["@type"] !== "ImageObject" || !/^https:\/\//.test(logo.url) ||
+        logo.width !== 512 || logo.height !== 512) {
+      fail(`expected an absolute 512×512 brand logo on ${context}`);
+    } else {
+      checkPngDimensions(logo.url, logo.width, logo.height, context);
+    }
+  }
+  for (const child of Object.values(value)) checkBrandLogos(child, context);
+}
+
 if (!existsSync(PUBLIC_DIR)) {
   console.error("public/ not found — run `hugo --minify` first.");
   process.exit(1);
 }
 
 const files = walkHtmlFiles(PUBLIC_DIR);
+
+for (const icon of JSON.parse(readFileSync(path.join(PUBLIC_DIR, "site.webmanifest"), "utf8")).icons) {
+  const [width, height] = icon.sizes.split("x").map(Number);
+  checkPngDimensions(icon.src, width, height, "site.webmanifest");
+}
+for (const size of [16, 32, 48]) {
+  checkPngDimensions(`/media/favicon-${size}x${size}.png`, size, size, "favicon set");
+}
+checkPngDimensions("/media/apple-touch-icon.png", 180, 180, "touch icon");
+checkPngDimensions("/images/social/churchcrm-default-social-1200x630.png", 1200, 630, "default social card");
 
 // --- Check 1: every JSON-LD block is valid JSON ---
 let jsonLdBlocks = 0;
@@ -110,7 +147,7 @@ for (const file of files) {
   for (const [, body] of blocks) {
     jsonLdBlocks += 1;
     try {
-      JSON.parse(body);
+      checkBrandLogos(JSON.parse(body), rel);
     } catch (e) {
       fail(`invalid JSON-LD on ${rel}: ${e.message}`);
     }

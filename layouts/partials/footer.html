@@ -44,7 +44,7 @@
                     <li class="py-1"><a href="{{ "demo.html" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_demo" }}</a></li>
                     <li class="py-1"><a href="{{ "church-management-software/" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_software" }}</a></li>
                     <li class="py-1"><a href="{{ "install.html" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_install" }}</a></li>
-                    <li class="py-1"><a href="{{ "blog/" | relLangURL }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_blog" }}</a></li>
+                    <li class="py-1"><a href="/blog/" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_blog" }}</a></li>
                     {{ with $testimonialsPage }}
                     <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "nav_church_stories" }}</a></li>
                     {{ end }}
@@ -62,7 +62,7 @@
                     <li class="py-1"><a href="https://github.com/ChurchCRM/CRM" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_github" }}</a></li>
                     <li class="py-1"><a href="https://discord.gg/tuWyFzj3Nj" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_discord" }}</a></li>
                     <li class="py-1"><a href="https://github.com/ChurchCRM/CRM/issues" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_report_issues" }}</a></li>
-                    <li class="py-1"><a href="https://poeditor.com/join/project/RABdnDSqAt" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_translations" }}</a></li>
+                    <li class="py-1"><a href="{{ "contributing.html" | relLangURL }}" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_translations" }}</a></li>
                 </ul>
             </div>
             <div class="col-lg-2 col-sm-3 col-6">
@@ -81,7 +81,7 @@
                     <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_security" }}</a></li>
                     {{ end }}
                     <li class="py-1"><a href="https://docs.churchcrm.io" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_documentation" }}</a></li>
-                    <li class="py-1"><a href="/contributing.html" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "nav_contributing" }}</a></li>
+                    <li class="py-1"><a href="{{ with .Site.GetPage "/contributing.md" }}{{ .RelPermalink }}{{ else }}/contributing.html{{ end }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "nav_contributing" }}</a></li>
                     <li class="py-1"><a href="https://github.com/ChurchCRM/CRM/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_latest_release" }}</a></li>
                     <li class="py-1"><a href="mailto:info@churchcrm.io" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_support_email" }}</a></li>
                 </ul>

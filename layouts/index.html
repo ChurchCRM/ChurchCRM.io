@@ -22,14 +22,20 @@
             </p>
         </div>
         <div class="ed-shot">
-            <img src="{{ partial "cdn-shot.html" "dashboard-hero" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }}: ChurchCRM" decoding="async" fetchpriority="high">
+            <picture>
+                {{- range partial "home-hero-captures.html" . }}
+                {{- if .width }}
+                <source media="{{ .media }}" srcset="{{ partial "cdn-shot.html" (dict "name" "dashboard-hero" "device" .device) }} {{ .width }}w" sizes="calc(100vw - 58px)" width="{{ .width }}" height="{{ .height }}">
+                {{- end }}
+                {{- end }}
+                <img src="{{ partial "cdn-shot.html" "dashboard-hero" }}" width="1440" height="900" alt="{{ i18n "gallery_dashboard" }}: ChurchCRM" decoding="async" fetchpriority="high">
+            </picture>
         </div>
     </div>
     <div class="ed-stats">
         <div class="ed-stat"><div class="ed-stat-num">25,000+</div><div class="ed-stat-label">{{ i18n "trust_downloads" }}</div></div>
         <div class="ed-stat"><div class="ed-stat-num">1,000+</div><div class="ed-stat-label">{{ i18n "trust_stars" }}</div></div>
         <div class="ed-stat"><div class="ed-stat-num">49</div><div class="ed-stat-label">{{ i18n "trust_languages" }}</div></div>
-        <div class="ed-stat"><div class="ed-stat-num">2014</div><div class="ed-stat-label">{{ i18n "trust_since" }}</div></div>
     </div>
 </section>
 

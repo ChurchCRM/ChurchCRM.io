@@ -1,2 +1,8 @@
-{{- /* CDN URL of a desktop capture in the current page language. Usage: {{ partial "cdn-shot.html" "dashboard-admin" }} */ -}}
-{{- return printf "%s/screenshots/%s/desktop/%s.png" site.Params.cdnBase site.Language.Lang . -}}
+{{- /* A localized capture URL. A string selects desktop, or pass a name and device. */ -}}
+{{- $name := . -}}
+{{- $device := "desktop" -}}
+{{- if reflect.IsMap . -}}
+    {{- $name = .name -}}
+    {{- $device = .device | default "desktop" -}}
+{{- end -}}
+{{- return printf "%s/screenshots/%s/%s/%s.png" site.Params.cdnBase site.Language.Lang $device $name -}}

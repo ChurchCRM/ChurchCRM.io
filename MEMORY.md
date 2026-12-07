@@ -61,7 +61,7 @@ Historical feature examples are not current capability evidence. Verify voluntee
 - Translation files at `i18n/{lang}.toml` (Hugo TOML format)
 - Keys are categorized by section (nav, hero, feature, gallery, etc.)
 - When restructuring homepage: reuse existing keys, add new ones only for genuinely new content
-- Use this repository’s Hugo `i18n/{lang}.toml` conventions; CRM locale/POEditor commands are not website commands.
+- Use this repository’s Hugo `i18n/{lang}.toml` conventions; CRM locale commands are not website commands.
 
 ---
 

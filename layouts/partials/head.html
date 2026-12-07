@@ -54,6 +54,7 @@
 <meta name="twitter:image" content="{{ $social.url }}">
 <meta name="twitter:image:alt" content="{{ $social.alt }}">
 
+{{- $brandLogo := partial "brand-logo.html" . -}}
 <!-- Structured data (Organization + WebSite) -->
 {{ if eq .Kind "home" -}}
 <script type="application/ld+json">
@@ -64,7 +65,7 @@
             "@type": "Organization",
             "name": "ChurchCRM",
             "url": "https://churchcrm.io",
-            "logo": "https://churchcrm.io/media/android-chrome-512x512.png",
+            "logo": {{ $brandLogo | jsonify | safeJS }},
             "sameAs": [
                 "https://github.com/ChurchCRM/CRM",
                 "https://www.facebook.com/getChurchCRM",
@@ -100,12 +101,12 @@
                 "Attendance tracking",
                 "Sunday School class and roster management",
                 "Self-service member portal",
-                "Event and volunteer management",
+                "Events, ministry groups and volunteer opportunity sign-ups",
                 "Giving, pledges, and donation tracking",
                 "Financial reports and analytics",
                 "Role-based permissions and privacy controls",
                 "CSV import/export and data backup",
-                "49 language support"
+                "Fully translated across 49 locales"
             ],
             "sameAs": [
                 "https://github.com/ChurchCRM/CRM",
@@ -136,7 +137,7 @@
             "@type": "Organization",
             "name": "ChurchCRM",
             "url": "https://churchcrm.io",
-            "logo": "https://churchcrm.io/media/android-chrome-512x512.png",
+            "logo": {{ $brandLogo | jsonify | safeJS }},
             "sameAs": [
                 "https://github.com/ChurchCRM/CRM",
                 "https://www.facebook.com/getChurchCRM",
@@ -178,10 +179,7 @@
         "@type": "Organization",
         "name": "ChurchCRM",
         "url": "https://churchcrm.io",
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://churchcrm.io/media/android-chrome-512x512.png"
-        }
+        "logo": {{ $brandLogo | jsonify | safeJS }}
     }
 }
 </script>
@@ -244,7 +242,9 @@
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://cdn.churchcrm.io">
 {{ if eq .Kind "home" -}}
-<link rel="preload" as="image" href="{{ partial "cdn-shot.html" "dashboard-hero" }}" fetchpriority="high">
+{{ range partial "home-hero-captures.html" . -}}
+<link rel="preload" as="image" href="{{ partial "cdn-shot.html" (dict "name" "dashboard-hero" "device" .device) }}" media="{{ .media }}" fetchpriority="high">
+{{ end -}}
 {{- end }}
 
 <!-- Bootstrap 5.3.3 CSS -->
@@ -257,6 +257,7 @@
 <!-- Favicons -->
 <link rel="icon" type="image/png" href="{{ "media/favicon-16x16.png" | relURL }}" sizes="16x16">
 <link rel="icon" type="image/png" href="{{ "media/favicon-32x32.png" | relURL }}" sizes="32x32">
+<link rel="icon" type="image/png" href="{{ "media/favicon-48x48.png" | relURL }}" sizes="48x48">
 <link rel="apple-touch-icon" href="{{ "media/apple-touch-icon.png" | relURL }}">
 <link rel="icon" type="image/png" href="{{ "media/android-chrome-192x192.png" | relURL }}" sizes="192x192">
 <link rel="icon" type="image/png" href="{{ "media/android-chrome-512x512.png" | relURL }}" sizes="512x512">

@@ -1,0 +1,6 @@
+{{- /* Each device capture has its own composition and aspect ratio. */ -}}
+{{- return slice
+    (dict "device" "mobile" "media" "(width < 576px)" "width" 430 "height" 932)
+    (dict "device" "tablet" "media" "(576px <= width < 900px)" "width" 1024 "height" 768)
+    (dict "device" "desktop" "media" "(width >= 900px)")
+-}}

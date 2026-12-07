@@ -2,7 +2,7 @@
 author: "George Dawoud"
 title: "Six New Locales in ChurchCRM 7.x — Now Speaking Malayalam, Filipino, and Four Flavors of Spanish"
 date: "2026-04-18"
-lastmod: "2026-04-23"
+lastmod: "2026-11-28"
 description: "ChurchCRM 7.x brought Malayalam, Filipino (Tagalog), and four regional Spanish variants to the family. Here is why that matters and who made it happen."
 summary: "Since 7.x shipped, two new locales have joined ChurchCRM — Malayalam and Filipino. Every one was contributed by volunteers."
 keywords: "churchcrm languages, free church software multilingual, churchcrm malayalam, churchcrm filipino tagalog, open source church management"
@@ -59,7 +59,7 @@ We do it anyway, because we believe three things:
 
 To every translator who has ever touched ChurchCRM — whether you added one string or thirty-four hundred — we are grateful. You are the reason a church admin in San Salvador or Kochi can open this software this morning and understand what it's telling them. That is ministry.
 
-We have a lot more languages to reach. If you'd like to help, the community translation project lives on POEditor and the [contributing guide](https://docs.churchcrm.io/contributing) explains how to join. No coding required. No obligation. Just your language and your time.
+We have a lot more languages to reach. If you'd like to help, translations live in the open on GitHub and the [contributing guide](https://churchcrm.io/contributing.html) explains how to join. No coding required. No obligation. Just your language and your time.
 
 > From the whole ChurchCRM volunteer team:
 >
@@ -70,6 +70,6 @@ We have a lot more languages to reach. If you'd like to help, the community tran
 
 ---
 
-*Want to try ChurchCRM in your language? [Try the live demo](https://churchcrm.io/demo.html) — 47 locales, free forever, self-hosted. Or [read the installation guide](https://docs.churchcrm.io/installation) to set it up on your own server.*
+*Want to try ChurchCRM in your language? [Try the live demo](https://churchcrm.io/demo.html) or [read the installation guide](https://docs.churchcrm.io/installation) to set it up on your own hosting.*
 
 > **Editor's note:** Localized phrases above were drafted by the ChurchCRM team for tone, not final accuracy. Native speakers from each community should review before publication.

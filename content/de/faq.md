@@ -2,45 +2,25 @@
 title: "Häufige Fragen"
 description: "Häufige Fragen zu Installation, Anmeldung, Fehlerbehebung und Best Practices für ChurchCRM."
 date: "2026-03-16"
-lastmod: "2026-03-16"
+lastmod: "2026-11-28"
 layout: faq
 faqs:
   - q: "Ist ChurchCRM wirklich kostenlos und Open Source?"
-    a: "Ja. ChurchCRM ist zu 100% kostenlos und Open Source, ohne Lizenzgebühren."
+    a: >-
+      ChurchCRM ist freie Open-Source-Software unter der MIT-Lizenz, ohne Lizenz- oder Abogebühren.
+
   - q: "Brauche ich einen eigenen Server, oder kann ich ChurchCRM auf meinem lokalen Computer installieren?"
     a: >-
-      ChurchCRM bietet kein eigenes Hosting an — es gibt keinen Cloud-Dienst oder verwalteten
-      Server des Projekts, bei dem man sich anmelden könnte. Sie sind selbst dafür verantwortlich,
-      eine Umgebung für die Software bereitzustellen. ChurchCRM unterstützt ausschließlich den
-      LAMP-Stack (Linux, Apache, MySQL, PHP) und muss daher in einer Linux-Umgebung betrieben
-      werden. Wenn Sie keinen Server haben, stehen Ihnen trotzdem zwei praktische Optionen zur
-      Verfügung.
-
-
-      **Shared Hosting (für die meisten Gemeinden empfohlen):** Ein Shared-Hosting-Konto bei
-      einem gängigen Anbieter (Hostinger, Bluehost, SiteGround, DreamHost u. v. m.) läuft unter
-      Linux und liefert alles, was ChurchCRM benötigt — PHP, MySQL und Apache — für ca. 3–10 €
-      pro Monat. Die meisten Anbieter beinhalten Softaculous, das ChurchCRM mit wenigen Klicks
-      installiert. Das ist die häufigste Konfiguration und macht ChurchCRM für Ihre gesamte
-      Gemeinde von jedem Gerät aus zugänglich.
-
-
-      **Lokaler Computer mit Docker (für Tests oder Einzelnutzung):** Der einfachste Weg,
-      ChurchCRM lokal auf Windows, Mac oder Linux zu betreiben, ist Docker — es stellt automatisch
-      die richtige Linux- und LAMP-Umgebung bereit, ohne manuelle Serverkonfiguration. Docker
-      Desktop ist kostenlos und das offizielle ChurchCRM-Docker-Image richtet alles mit einem
-      einzigen Befehl ein. Die wichtige Einschränkung ist, dass eine lokale Installation nur auf
-      diesem einen Computer zugänglich ist — andere Mitarbeitende können sich nicht von ihren
-      eigenen Geräten anmelden, es sei denn, sie befinden sich im selben lokalen Netzwerk.
-
-
-      Falls die Kosten ein Thema sind: Mehrere Hosting-Anbieter haben Tarife unter 5 €/Monat, die
-      ChurchCRM problemlos für eine Gemeinde jeder Größe betreiben.
+      Sie betreiben ChurchCRM selbst oder wählen einen unabhängigen Hosting-Anbieter. Das Projekt bietet kein Managed Hosting an. Die Kosten hängen von Anbieter und Tarif ab. Ein vorhandenes kompatibles Hosting-Konto kann ohne Zusatzkosten genutzt werden. Die Kapazität hängt von Gemeindegröße, Nutzung, Konfiguration und Hosting-Ressourcen ab. Systemanforderungen: <https://docs.churchcrm.io/installation/system-requirements>. Für die Installation auf einem lokalen Computer nutzen Sie Docker: <https://docs.churchcrm.io/installation/docker>
 
   - q: "Wo kann ich ChurchCRM vor der Installation testen?"
-    a: "Nutzen Sie unsere lokalisierte Demo-Seite: [/de/demo.html](/de/demo.html)."
+    a: >-
+      Softaculous erstellt für jeden Besucher eine private, temporäre Demo mit vollen Administratorrechten. Testen Sie alle Funktionen mit Beispieldaten von 60+ Familien und 230+ Personen. [Softaculous](/de/demo.html)
+
   - q: "Welche Serveranforderungen gibt es?"
-    a: "ChurchCRM benötigt PHP 8.4+, MySQL @@mysql@@+ (oder MariaDB @@mariadb@@+) und Apache mit mod_rewrite."
+    a: >-
+      Systemanforderungen: <https://docs.churchcrm.io/installation/system-requirements>
+
   - q: "Was ist der schnellste Installationsweg?"
     a: "Folgen Sie der Installationsanleitung unter [/de/install.html](/de/install.html). Wenn Ihr Hoster Softaculous anbietet, ist das meist der schnellste Weg."
   - q: "Wie melde ich mich nach einer frischen Installation an?"
@@ -54,9 +34,10 @@ faqs:
   - q: "Wie füge ich ein eigenes Logo oder Briefpapier update-sicher hinzu?"
     a: "Laden Sie die Datei in das Images-Verzeichnis hoch und hinterlegen Sie den Pfad in den Report-Einstellungen. Ersetzen Sie keine Standarddateien direkt, damit Updates Ihre Anpassungen nicht überschreiben."
   - q: "Wo bekomme ich Hilfe oder melde Bugs?"
-    a: "Für Fragen: GitHub Discussions. Für bestätigte Bugs: GitHub Issues. https://github.com/ChurchCRM/CRM/discussions und https://github.com/ChurchCRM/CRM/issues"
+    a: >-
+      Die meisten Fragen auf Discord werden innerhalb weniger Stunden beantwortet. [Discord](https://discord.gg/tuWyFzj3Nj) · [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) · [Sicherheitslücken vertraulich über GitHub Security Advisories melden](https://github.com/ChurchCRM/CRM/security/advisories/new). Nur die neueste Version wird unterstützt. Sicherheitskorrekturen erscheinen in neuen Versionen. Ältere Versionen bleiben ohne Patches und Rückportierungen verfügbar.
   - q: "Was hat sich in ChurchCRM 7.x geändert?"
-    a: "Die wichtigste Neuerung ist ein komplett überarbeitetes Interface in 7.1.0 (Tabler/Bootstrap 5), Dunkelmodus, Plugin-System, Karten mit OpenStreetMap ohne API-Schlüssel und Unterstützung für 46 Sprachen."
+    a: "Die wichtigste Neuerung ist ein komplett überarbeitetes Interface in 7.1.0 (Tabler/Bootstrap 5), Dunkelmodus, Plugin-System, Karten mit OpenStreetMap ohne API-Schlüssel und Unterstützung für 49 Sprachen."
 
   - q: "Benötige ich einen Google Maps API-Schlüssel?"
     a: "Nein. Karten werden mit OpenStreetMap und Leaflet dargestellt — kein API-Schlüssel erforderlich."
@@ -69,6 +50,10 @@ faqs:
 
   - q: "Wie führe ich ein Upgrade von 6.x auf 7.x durch?"
     a: "Datenbank sichern, Anwendungsdateien durch das neue Paket ersetzen und die Seite aufrufen. Die Datenbankmigration läuft automatisch beim Start."
+
+  - q: "Wo liegen unsere Gemeindedaten?"
+    a: >-
+      Gemeindedaten werden in Ihrer Installation gespeichert. Das Projekt sammelt sie nicht zentral. Von Administratoren eingerichtete Integrationen können Daten an ihre Anbieter übermitteln. Die Anwendung sendet standardmäßig Fehlerberichte, Installations- und Upgrade-Ereignisse sowie Systeminformationen an PostHog. Seitenaufrufe werden nur gesendet, wenn ein Administrator die Stufe „Full“ wählt. Gemeindedaten werden nie gesendet.
 
 
 ---

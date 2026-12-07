@@ -38,8 +38,6 @@
 
     <ul class="ed-list" style="max-width:700px;margin-top:clamp(32px,4vw,48px)">
         <li><span class="ed-list-label">{{ i18n "demo_info_box_title" }}</span><span class="ed-list-detail">{{ i18n "demo_info_duration" }}</span></li>
-        <li><span class="ed-list-label">{{ i18n "demo_info_data" }}</span><span class="ed-list-detail">{{ i18n "demo_info_access" }}</span></li>
-        <li><span class="ed-list-label">{{ i18n "demo_first_step_title" }}</span><span class="ed-list-detail">{{ i18n "demo_first_step_time" }}</span></li>
     </ul>
     <p class="ed-meta" style="margin-top:16px">{{ i18n "demo_info_warning" }}</p>
 </section>
@@ -73,9 +71,9 @@
         <div>
             <p class="ed-eyebrow">{{ i18n "demo_import_what" }}</p>
                 <ul class="ed-list">
-                    <li><span class="ed-list-label">50+ {{ i18n "demo_import_families" }}</span></li>
-                    <li><span class="ed-list-label">175+ {{ i18n "demo_import_people" }}</span></li>
-                    <li><span class="ed-list-label">15+ {{ i18n "demo_import_groups" }}</span></li>
+                    <li><span class="ed-list-label">60+ {{ i18n "demo_import_families" }}</span></li>
+                    <li><span class="ed-list-label">230+ {{ i18n "demo_import_people" }}</span></li>
+                    <li><span class="ed-list-label">{{ i18n "demo_import_groups" }}</span></li>
                     <li><span class="ed-list-label">{{ i18n "demo_import_notes" }}</span></li>
                     <li><span class="ed-list-label">{{ i18n "demo_import_optional" }}</span></li>
                 </ul>
@@ -125,47 +123,12 @@
         <p class="ed-eyebrow">{{ i18n "demo_eyebrow_localisation" }}</p>
         <h2 class="ed-h2">{{ i18n "demo_lang_global" }}</h2>
         <p class="ed-body" style="margin-top:24px">{{ i18n "demo_lang_subtitle" }}</p>
-        <p class="ed-meta" style="margin-top:16px">{{ i18n "demo_lang_hosted_note" }}</p>
-    </div>
-
-    <div style="margin-top:clamp(36px,4vw,56px)">
-        <p class="ed-eyebrow">{{ i18n "demo_lang_europe" }}</p>
-        <ul class="ed-lang-list">
-            <li>English</li><li>French</li><li>German</li><li>Italian</li><li>Spanish</li>
-            <li>Portuguese</li><li>Dutch</li><li>Polish</li><li>Russian</li><li>Swedish</li>
-            <li>Norwegian</li><li>Finnish</li><li>Greek</li><li>Hungarian</li><li>Czech</li>
-            <li>Romanian</li><li>Ukrainian</li><li>Albanian</li><li>Estonian</li><li>Croatian</li>
-            <li>Latvian</li><li>Slovenian</li><li>Serbian</li>
-        </ul>
-    </div>
-    <div style="margin-top:clamp(32px,3.5vw,48px)">
-        <p class="ed-eyebrow">{{ i18n "demo_lang_americas" }}</p>
-        <ul class="ed-lang-list">
-            <li>English <span>US</span></li><li>English <span>CA</span></li><li>English <span>JM</span></li>
-            <li>Spanish</li><li>Spanish <span>MX</span></li><li>Spanish <span>AR</span></li>
-            <li>Spanish <span>CO</span></li><li>Spanish <span>SV</span></li><li>Portuguese <span>BR</span></li>
-        </ul>
-    </div>
-    <div style="margin-top:clamp(32px,3.5vw,48px)">
-        <p class="ed-eyebrow">{{ i18n "demo_lang_africa" }}</p>
-        <ul class="ed-lang-list">
-            <li>English <span>ZA</span></li><li>Afrikaans</li><li>Arabic</li><li>Hebrew</li>
-            <li>Amharic</li><li>Swahili</li>
-        </ul>
-    </div>
-    <div style="margin-top:clamp(32px,3.5vw,48px)">
-        <p class="ed-eyebrow">{{ i18n "demo_lang_asia" }}</p>
-        <ul class="ed-lang-list">
-            <li>Chinese <span>Simpl.</span></li><li>Chinese <span>Trad.</span></li><li>Japanese</li>
-            <li>Korean</li><li>Hindi</li><li>Tamil</li><li>Telugu</li><li>Malayalam</li>
-            <li>Vietnamese</li><li>Thai</li><li>Indonesian</li><li>Burmese</li><li>English <span>AU</span></li>
-        </ul>
     </div>
 
     <div class="ed-dark" style="margin-top:clamp(48px,6vw,80px);padding:clamp(40px,5vw,64px);border-radius:12px">
         <p class="ed-body" style="margin:0">{{ i18n "demo_lang_missing" }}</p>
         <p class="ed-meta" style="margin:12px 0 24px">{{ i18n "demo_lang_contribute" }}</p>
-        <a href="https://poeditor.com/join/project/RABdnDSqAt" target="_blank" rel="noopener noreferrer" class="btn-ed btn-ed--on-dark">{{ i18n "demo_lang_join" }}</a>
+        <a href="{{ "contributing.html" | relLangURL }}" target="_blank" rel="noopener noreferrer" class="btn-ed btn-ed--on-dark">{{ i18n "demo_lang_join" }}</a>
     </div>
 </section>
 
@@ -180,7 +143,7 @@
         <div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:16px">
             <a href="{{ "church-management-software/" | relLangURL }}" class="ed-textlink">{{ i18n "demo_deciding_features" }}</a>
             <a href="{{ "screenshots/" | relLangURL }}" class="ed-textlink">{{ i18n "demo_deciding_screenshots" }}</a>
-            <a href="{{ "testimonials.html" | relLangURL }}" class="ed-textlink">{{ i18n "demo_deciding_stories" }}</a>
+            <a href="/testimonials.html" class="ed-textlink">{{ i18n "demo_deciding_stories" }}</a>
             <a href="{{ "connect.html" | relLangURL }}" class="ed-textlink">{{ i18n "demo_deciding_community" }}</a>
         </div>
     </div>

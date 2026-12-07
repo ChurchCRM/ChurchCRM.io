@@ -2,7 +2,7 @@
 title: "如何贡献"
 description: "了解如何为ChurchCRM做出贡献。提交错误报告、代码补丁、文档改进等。"
 date: "2026-03-19"
-lastmod: "2026-03-19"
+lastmod: "2026-11-28"
 ---
 
 我们喜欢听到用户的想法！这正是使该平台伟大多功能的原因。如果您有贡献的想法，请花时间与我们分享！
@@ -57,7 +57,7 @@ lastmod: "2026-03-19"
    - [Git](https://github.com/git-guides/install-git)或[GitHub Desktop](https://desktop.github.com/)
    - [Node.js版本20+](https://nodejs.org/en/download/)
    - [Docker](https://docs.docker.com/desktop/)
-   - **PHP 8.4+**配合扩展：`bcmath`, `curl`, `gd`, `gettext`, `iconv`, `mbstring`, `mysqli`, `pdo_mysql`, `sodium`, `zip`, `zlib`
+   - [PHP](https://docs.churchcrm.io/installation/system-requirements)
    - [Composer](https://getcomposer.org/download/)（PHP依赖管理器）
 
 2. **克隆和设置：**
