@@ -7,10 +7,10 @@ summary: "Use ChurchCRM’s person custom fields to record a confessor and last 
 author: "ChurchCRM Team"
 keywords: "ChurchCRM person custom fields, confessor, last confession date, field permissions"
 tags: ["Church Management", "Privacy"]
-featured_image: ""
-featured_image_alt: ""
-social_image: ""
-social_image_alt: ""
+featured_image: "/images/blogs/confessor-custom-fields.png"
+featured_image_alt: "Record a Confessor: keep the confessor and last confession date on each person record, visible only to those with permission."
+social_image: "/images/blogs/confessor-custom-fields.png"
+social_image_alt: "Record a Confessor: keep the confessor and last confession date on each person record, visible only to those with permission."
 ---
 
 If your church records who heard a confession and when it took place, you can keep both details on the person’s ChurchCRM record. Use one custom field to link to the confessor and a second to store the most recent date.
