@@ -581,6 +581,9 @@ other = "The software is free. Hosting is separate."
 [install_cost_note]
 other = "ChurchCRM has no license fee and no subscription. You still need somewhere to run it, so you may pay a hosting provider for the server, domain name, and backups. Cost and effort depend on the approach you choose below."
 
+[install_hosting_cta]
+other = "See where to host ChurchCRM"
+
 [install_approaches_title]
 other = "Choose an installation approach"
 

@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{- $demo := "demo.html" | relLangURL -}}
 {{- $home := "/" | relLangURL -}}
+{{- $hosting := "hosting.html" | relURL -}}
 {{- $docs := "https://docs.churchcrm.io/installation" -}}
 
 <!-- ============ HERO ============ -->
@@ -50,10 +51,15 @@
 
 <!-- ============ COST ============ -->
 <section class="ed-container ed-section ed-section--flush-top">
-    <div class="ed-section-head">
-        <p class="ed-eyebrow">{{ i18n "install_eyebrow_cost" }}</p>
-        <h2 class="ed-h2">{{ i18n "install_cost_title" }}</h2>
-        <p class="ed-body" style="margin-top:24px">{{ i18n "install_cost_note" }}</p>
+    <div class="ed-two-up ed-two-up--60-40">
+        <div class="ed-section-head">
+            <p class="ed-eyebrow">{{ i18n "install_eyebrow_cost" }}</p>
+            <h2 class="ed-h2">{{ i18n "install_cost_title" }}</h2>
+            <p class="ed-body" style="margin-top:24px">{{ i18n "install_cost_note" }}</p>
+        </div>
+        <div>
+            <a href="{{ $hosting }}" class="btn-ed">{{ i18n "install_hosting_cta" }}</a>
+        </div>
     </div>
 
     <div class="ed-shot ed-shot--wide" style="margin-top:clamp(40px,5vw,56px)">
