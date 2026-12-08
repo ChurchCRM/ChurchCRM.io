@@ -2,7 +2,7 @@
 title: "Security Policy"
 description: "How to report security vulnerabilities in ChurchCRM and stay informed about security patches and CVE disclosures."
 date: "2026-04-23"
-lastmod: "2026-11-28"
+lastmod: "2026-12-08"
 ---
 
 ## Stay Informed
@@ -65,6 +65,8 @@ Only the latest ChurchCRM release is supported. Security fixes ship in new relea
 ## Security Best Practices
 
 ChurchCRM should **only run on HTTPS**. If you do not have an SSL certificate, [Let's Encrypt](https://letsencrypt.org/) provides free certificates for any domain.
+
+Running ChurchCRM on your own server? The [Securing Your Installation](https://docs.churchcrm.io/installation/securing-your-installation) guide covers putting it on the internet safely: public HTTPS with the built-in sign-in, a gate such as Cloudflare Access or a VPN in front of it, and why keeping the installation up to date matters, since security fixes only land in the latest release.
 
 ---
 

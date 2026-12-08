@@ -2,7 +2,7 @@
 title: "Sicherheitsrichtlinie"
 description: "So melden Sie Sicherheitslücken in ChurchCRM und bleiben über Sicherheitsupdates und veröffentlichte CVEs auf dem Laufenden."
 date: "2026-04-23"
-lastmod: "2026-11-28"
+lastmod: "2026-12-08"
 ---
 
 ## Auf dem Laufenden bleiben
@@ -65,6 +65,8 @@ Wir unterstützen ausschließlich die neueste Version von ChurchCRM. Sicherheits
 ## Empfohlene Sicherheitsmaßnahmen
 
 Betreiben Sie ChurchCRM **ausschließlich über HTTPS**. Wenn Sie kein SSL-Zertifikat haben, erhalten Sie bei [Let’s Encrypt](https://letsencrypt.org/) kostenlose Zertifikate für beliebige Domains.
+
+Sie betreiben ChurchCRM auf Ihrem eigenen Server? Der Leitfaden [Installation absichern](https://docs.churchcrm.io/installation/securing-your-installation) zeigt, wie Sie die Installation sicher ins Internet stellen: öffentliches HTTPS mit der integrierten Anmeldung, ein vorgeschalteter Schutz wie Cloudflare Access oder ein VPN, und warum es wichtig ist, die Installation aktuell zu halten, da Sicherheitskorrekturen nur in der neuesten Version erscheinen.
 
 ---
 

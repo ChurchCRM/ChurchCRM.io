@@ -1,0 +1,7 @@
+{{- $group := "" -}}
+{{- $emptyMessage := "" -}}
+{{- if .IsNamedParams -}}
+    {{- $group = .Get "group" -}}
+    {{- $emptyMessage = .Get "empty" -}}
+{{- end -}}
+{{- partial "extensions.html" (dict "page" .Page "group" $group "emptyMessage" $emptyMessage) -}}

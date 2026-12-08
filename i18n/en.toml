@@ -953,6 +953,9 @@ other = "Screenshots"
 [nav_workflows]
 other = "Workflows"
 
+[nav_extensions]
+other = "Extensions"
+
 [gallery_see_more]
 other = "See more screenshots"
 
