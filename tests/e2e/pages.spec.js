@@ -45,7 +45,9 @@ for (const { name, path } of PAGES) {
       });
       page.on('pageerror', (err) => errors.push(err.message));
 
-      await page.goto(path, { waitUntil: 'networkidle' });
+      // 'load', not 'networkidle': install/demo embed an autoplaying CDN video
+      // that keeps the network busy for ~15s per test.
+      await page.goto(path, { waitUntil: 'load' });
 
       expect(errors).toEqual([]);
     });
