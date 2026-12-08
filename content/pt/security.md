@@ -2,7 +2,7 @@
 title: "Política de segurança"
 description: "Saiba como relatar vulnerabilidades no ChurchCRM e acompanhar correções de segurança e divulgações de CVEs."
 date: "2026-04-23"
-lastmod: "2026-11-28"
+lastmod: "2026-12-08"
 ---
 
 ## Acompanhe os avisos
@@ -65,6 +65,8 @@ Somente a versão mais recente do ChurchCRM recebe suporte. As correções de se
 ## Boas práticas de segurança
 
 O ChurchCRM deve **funcionar somente via HTTPS**. Se você ainda não tem um certificado SSL, a [Let’s Encrypt](https://letsencrypt.org/) fornece certificados gratuitos para qualquer domínio.
+
+Você executa o ChurchCRM no seu próprio servidor? O guia [Como proteger sua instalação](https://docs.churchcrm.io/installation/securing-your-installation) mostra como colocá-lo na internet com segurança: HTTPS público com o login integrado, uma proteção à frente, como o Cloudflare Access ou uma VPN, e por que é importante manter a instalação atualizada, já que as correções de segurança chegam apenas à versão mais recente.
 
 ---
 

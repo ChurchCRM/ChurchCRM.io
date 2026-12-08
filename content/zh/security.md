@@ -2,7 +2,7 @@
 title: "安全政策"
 description: "了解如何报告 ChurchCRM 的安全漏洞，以及如何获取安全补丁和 CVE 披露公告。"
 date: "2026-04-23"
-lastmod: "2026-11-28"
+lastmod: "2026-12-08"
 ---
 
 ## 获取安全公告
@@ -65,6 +65,8 @@ lastmod: "2026-11-28"
 ## 安全最佳实践
 
 ChurchCRM 应**仅通过 HTTPS 运行**。如果你没有 SSL 证书，可以通过 [Let’s Encrypt](https://letsencrypt.org/) 为任意域名获取免费证书。
+
+在自己的服务器上运行 ChurchCRM？[保护你的安装](https://docs.churchcrm.io/installation/securing-your-installation)指南介绍了如何安全地将其接入互联网：使用内置登录的公共 HTTPS、在前面加一道 Cloudflare Access 或 VPN 等网关，以及为什么保持安装为最新版本很重要，因为安全修复只会发布到最新版本中。
 
 ---
 
