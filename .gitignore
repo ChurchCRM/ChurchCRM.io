@@ -10,7 +10,6 @@ temp-seo-build/
 
 # Node (if added later)
 node_modules/
-package-lock.json
 yarn.lock
 
 # Playwright

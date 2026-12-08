@@ -8,6 +8,17 @@ static, has no forms, logins or server code, so the real risks are
 
 Reviewed at commit `1a17ebd`.
 
+## Status
+
+| # | Item | Status |
+|---|------|--------|
+| 1 | Branch protection | **Partly fixed.** `.github/CODEOWNERS` added. The ruleset on `master` and the `github-pages` environment restriction are repository settings an admin must turn on. |
+| 2 | sf-syn.com badge scripts | Fixed: scripts removed; plain review-site links kept. |
+| 3 | Bootstrap SRI | Fixed: hashes added (checked against the `bootstrap@5.3.3` npm package). `scripts/check-third-party-assets.mjs` now fails CI on any unpinned external script or stylesheet. |
+| 4 | Workflow token scope | Fixed in the workflows: `permissions: contents: read` on deploy, `persist-credentials: false` on both. Setting the repo default to read-only is still an admin task. |
+| 5 | npm lockfile | Fixed: `package-lock.json` committed, workflows use `npm ci`. |
+| 6 | Hugo checksum | Fixed: `HUGO_DEB_SHA256` verified with `sha256sum -c` before install. |
+
 ## Must fix
 
 ### 1. `master` has no branch protection or rulesets
