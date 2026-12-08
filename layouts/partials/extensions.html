@@ -1,0 +1,36 @@
+{{- $kinds := slice -}}
+{{- if eq .group "plugins" -}}
+    {{- $kinds = slice "core-plugin" "community-plugin" -}}
+{{- else if eq .group "systems" -}}
+    {{- $kinds = slice "external-system" -}}
+{{- end -}}
+{{- $kindLabels := dict "core-plugin" "Core plugin" "community-plugin" "Community plugin" "external-system" "External system" -}}
+{{- $rendered := false -}}
+<div class="row g-4" style="margin-block: 24px;">
+{{- range site.Data.extensions -}}
+    {{- if in $kinds .kind -}}
+        {{- $rendered = true }}
+    <div class="col-md-6">
+        <div class="card h-100">
+            <div class="card-body">
+                <h3 class="card-title h5">{{ .name }}</h3>
+                <p>
+                    <span class="badge text-bg-secondary">{{ index $kindLabels .kind }}</span>
+                    {{- with .badge }}
+                    <span class="badge text-bg-warning">{{ . }}</span>
+                    {{- end }}
+                </p>
+                <p class="card-text">{{ .blurb }}</p>
+                <p class="card-text"><small class="text-body-secondary">By {{ .author }}</small></p>
+                <a class="card-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">View project &rarr;</a>
+            </div>
+        </div>
+    </div>
+    {{- end -}}
+{{- end -}}
+</div>
+{{- if not $rendered -}}
+    {{- with .emptyMessage }}
+<p>{{ . }}</p>
+    {{- end -}}
+{{- end -}}

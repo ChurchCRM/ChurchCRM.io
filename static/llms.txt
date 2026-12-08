@@ -95,6 +95,7 @@ Congregation records are stored on the church’s installation. ChurchCRM does n
 - [Kiosk check-in](https://churchcrm.io/church-check-in/): Sunday morning check-in
 - [Screenshots](https://churchcrm.io/screenshots/): desktop, tablet, and phone
 - [Workflows](https://churchcrm.io/workflows/): recordings of common church tasks
+- [Extensions](https://churchcrm.io/extensions.html): plugins that ship with ChurchCRM, and systems the community has built on it
 - [FAQ](https://churchcrm.io/faq.html): cost, data, support, and fit
 
 ## Documentation

@@ -18,7 +18,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav gap-1 ed-nav-links mx-auto">
                 {{/* ── Product ── */}}
-                {{- $productActive := or (eq .Layout "church-management-software") (eq .Layout "screenshots") (eq .Layout "workflows") (eq .Layout "faq") -}}
+                {{- $productActive := or (eq .Layout "church-management-software") (eq .Layout "screenshots") (eq .Layout "workflows") (eq .Layout "faq") (eq .RelPermalink "/extensions.html") -}}
                 <li class="nav-item dropdown">
                     <a class="nav-link px-lg-3 py-lg-2 rounded dropdown-toggle {{ if $productActive }}active{{ end }}" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                         {{ i18n "nav_product" }}
@@ -38,6 +38,12 @@
                         <li>
                             <a class="dropdown-item {{ if eq .Layout "workflows" }}active{{ end }}" href="/workflows/">
                                 {{ i18n "nav_workflows" }}
+                            </a>
+                        </li>
+                        {{/* The extensions page is English-only for now, so this link is not language-prefixed. */}}
+                        <li>
+                            <a class="dropdown-item {{ if eq .RelPermalink "/extensions.html" }}active{{ end }}" href="/extensions.html">
+                                {{ i18n "nav_extensions" }}
                             </a>
                         </li>
                         {{ with $faqPage }}
