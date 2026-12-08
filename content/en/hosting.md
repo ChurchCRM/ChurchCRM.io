@@ -2,7 +2,7 @@
 title: "Where to Host ChurchCRM"
 description: "The ways to run ChurchCRM: try the demo, install in one click with Softaculous, deploy on RepoCloud, use free nonprofit hosting, or run it on your own server."
 date: "2026-12-06"
-lastmod: "2026-12-06"
+lastmod: "2026-12-08"
 keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, RepoCloud, free nonprofit hosting, Docker"
 ---
 
@@ -36,7 +36,7 @@ ChurchCRM is listed on **[RepoCloud](https://repocloud.io/details/churchcrm/)**,
 
 ## Run it yourself with Docker or a VPS
 
-Comfortable running a server? ChurchCRM publishes an official Docker image, `churchcrm/crm`, and the [Docker guide](https://docs.churchcrm.io/installation/docker) covers the setup. One honest note: Docker is not the route we recommend for a production church system. Most churches are better served by one of the options above, where looking after the server is simpler. A VPS with a standard web stack works too, following the [self-hosted installation guide](https://docs.churchcrm.io/installation/self-hosted).
+Comfortable running a server? ChurchCRM publishes an official Docker image, `churchcrm/crm`, and the [Docker guide](https://docs.churchcrm.io/installation/docker) covers the setup. One honest note: Docker is not the route we recommend for a production church system. Most churches are better served by one of the options above, where looking after the server is simpler. A VPS with a standard web stack works too, following the [self-hosted installation guide](https://docs.churchcrm.io/installation/self-hosted). Once it is running, the [Securing Your Installation](https://docs.churchcrm.io/installation/securing-your-installation) guide covers how to put it on the internet safely.
 
 ---
 
