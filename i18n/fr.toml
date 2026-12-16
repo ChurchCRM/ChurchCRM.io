@@ -556,6 +556,12 @@ other = "Choisissez une approche d'installation"
 
 [install_approach_softaculous_who]
 other = "Idéal si votre église n'a pas de personnel technique."
+[install_method_pikapods]
+other = "Installation en un clic via PikaPods"
+[install_method_pikapods_desc]
+other = "PikaPods fait fonctionner ChurchCRM pour vous sur sa plateforme gérée. Votre copie est prête en environ une minute, et les mises à jour ainsi que les sauvegardes nocturnes sont prises en charge pour vous."
+[install_approach_pikapods_who]
+other = "Idéal si votre église veut un hébergement sans serveur à gérer."
 
 [install_approach_cpanel_who]
 other = "Idéal si vous avez un hébergement cPanel sans Softaculous."
