@@ -1,9 +1,9 @@
 ---
 title: "Where to Host ChurchCRM"
-description: "The ways to run ChurchCRM: try the demo, install in one click with Softaculous, deploy on RepoCloud, use free nonprofit hosting, or run it on your own server."
+description: "The ways to run ChurchCRM: try the demo, install in one click with Softaculous, deploy on PikaPods or RepoCloud, use free nonprofit hosting, or run it on your own server."
 date: "2026-12-06"
-lastmod: "2026-12-08"
-keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, RepoCloud, free nonprofit hosting, Docker"
+lastmod: "2026-12-16"
+keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, PikaPods, RepoCloud, free nonprofit hosting, Docker"
 ---
 
 ChurchCRM is free software. The software itself costs nothing, in 49 languages, with people, families, groups, events, attendance, and giving and financial tracking. What a church needs is a place to run it. Hosting usually costs a few dollars a month, and there are several good routes, from the quickest one-click install to running your own server. This page walks through them in that order.
@@ -25,6 +25,8 @@ If your church already has shared web hosting, check whether it includes **Softa
 ## Deploy on a managed app platform
 
 ChurchCRM is listed on **[RepoCloud](https://repocloud.io/details/churchcrm/)**, a platform that runs open-source apps for you. You pick ChurchCRM from their catalog and deploy it there, and RepoCloud looks after the server side: the machine, the web address, and HTTPS. It suits a church that wants its own running copy without administering a server itself.
+
+ChurchCRM is also on **[PikaPods](https://www.pikapods.com/apps/churchcrm)**, a platform built for running open-source apps in one click. PikaPods sets ChurchCRM up for you, ready in about a minute, and looks after the running of it: updates are tested by the platform before they reach your copy, nightly backups go to storage you control, and you can use your own domain name with a free security certificate. It suits a church that wants ChurchCRM running right away, with no server to administer at all.
 
 ---
 
