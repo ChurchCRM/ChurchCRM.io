@@ -556,6 +556,12 @@ other = "选择安装方式"
 
 [install_approach_softaculous_who]
 other = "适合教会没有技术人员的情况。"
+[install_method_pikapods]
+other = "通过 PikaPods 一键安装"
+[install_method_pikapods_desc]
+other = "PikaPods 在其托管平台上为您运行 ChurchCRM。您的副本大约一分钟即可就绪，更新由平台为您处理。每晚备份会在您设置后保存到您自己的存储空间。"
+[install_approach_pikapods_who]
+other = "适合希望使用托管服务、无需自己维护服务器的教会。"
 
 [install_approach_cpanel_who]
 other = "适合拥有 cPanel 主机但没有 Softaculous 的情况。"

@@ -556,6 +556,12 @@ other = "اختر طريقة التثبيت"
 
 [install_approach_softaculous_who]
 other = "الأنسب إذا لم يكن لدى كنيستك طاقم تقني."
+[install_method_pikapods]
+other = "التثبيت بنقرة واحدة عبر PikaPods"
+[install_method_pikapods_desc]
+other = "تتولى PikaPods تشغيل ChurchCRM نيابةً عنك على منصتها المُدارة. تصبح نسختك جاهزة في غضون دقيقة تقريبًا، وتتولى المنصة التحديثات. وتُحفظ النسخ الاحتياطية الليلية في مساحة تخزين خاصة بك بعد أن تقوم بإعدادها."
+[install_approach_pikapods_who]
+other = "الأنسب إذا أرادت كنيستك استضافة دون الحاجة إلى إدارة خادم."
 
 [install_approach_cpanel_who]
 other = "الأنسب إذا كانت لديك استضافة cPanel بدون Softaculous."
