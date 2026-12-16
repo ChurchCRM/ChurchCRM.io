@@ -596,7 +596,7 @@ other = "Best if your church has no technical staff."
 [install_method_pikapods]
 other = "PikaPods one-click"
 [install_method_pikapods_desc]
-other = "PikaPods runs ChurchCRM for you on their managed platform. Your copy is ready in about a minute, and updates and nightly backups are handled for you."
+other = "PikaPods runs ChurchCRM for you on their managed platform. Your copy is ready in about a minute, and updates are handled for you. Nightly backups run to storage you control, once you set them up."
 [install_approach_pikapods_who]
 other = "Best if your church wants hosting with no server to look after."
 

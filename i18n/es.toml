@@ -559,7 +559,7 @@ other = "Lo mejor si su iglesia no cuenta con personal técnico."
 [install_method_pikapods]
 other = "Instalación con un clic mediante PikaPods"
 [install_method_pikapods_desc]
-other = "PikaPods ejecuta ChurchCRM por usted en su plataforma administrada. Su copia está lista en aproximadamente un minuto, y las actualizaciones y las copias de seguridad nocturnas están a cargo de la plataforma."
+other = "PikaPods ejecuta ChurchCRM por usted en su plataforma administrada. Su copia está lista en aproximadamente un minuto, y las actualizaciones están a cargo de la plataforma. Las copias de seguridad nocturnas se guardan en su propio almacenamiento, una vez que las configura."
 [install_approach_pikapods_who]
 other = "Lo mejor si su iglesia quiere alojamiento sin tener que administrar un servidor."
 

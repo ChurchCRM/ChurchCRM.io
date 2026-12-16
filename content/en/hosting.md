@@ -26,7 +26,7 @@ If your church already has shared web hosting, check whether it includes **Softa
 
 ChurchCRM is listed on **[RepoCloud](https://repocloud.io/details/churchcrm/)**, a platform that runs open-source apps for you. You pick ChurchCRM from their catalog and deploy it there, and RepoCloud looks after the server side: the machine, the web address, and HTTPS. It suits a church that wants its own running copy without administering a server itself.
 
-ChurchCRM is also on **[PikaPods](https://www.pikapods.com/apps/churchcrm)**, a platform built for running open-source apps in one click. PikaPods sets ChurchCRM up for you, ready in about a minute, and looks after the running of it: updates are tested by the platform before they reach your copy, nightly backups go to storage you control, and you can use your own domain name with a free security certificate. It suits a church that wants ChurchCRM running right away, with no server to administer at all.
+ChurchCRM is also on **[PikaPods](https://www.pikapods.com/apps/churchcrm)**, a platform built for running open-source apps in one click. PikaPods sets ChurchCRM up for you, ready in about a minute, and looks after the running of it: updates are tested by the platform before they reach your copy, nightly backups go to storage you control once you set them up, and you can use your own domain name with a free security certificate. It suits a church that wants ChurchCRM running right away, with no server to administer at all.
 
 ---
 

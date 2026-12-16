@@ -563,7 +563,7 @@ other = "Am besten, wenn Ihre Gemeinde kein technisches Personal hat."
 [install_method_pikapods]
 other = "PikaPods Ein-Klick-Installation"
 [install_method_pikapods_desc]
-other = "PikaPods betreibt ChurchCRM für Sie auf einer verwalteten Plattform. Ihre Kopie ist in etwa einer Minute bereit, und Updates sowie nächtliche Backups werden für Sie übernommen."
+other = "PikaPods betreibt ChurchCRM für Sie auf einer verwalteten Plattform. Ihre Kopie ist in etwa einer Minute bereit, und Updates werden für Sie übernommen. Nächtliche Backups laufen in Ihren eigenen Speicher, sobald Sie sie eingerichtet haben."
 [install_approach_pikapods_who]
 other = "Am besten, wenn Ihre Gemeinde ein Hosting ohne eigenen Server möchte."
 
