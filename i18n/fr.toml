@@ -554,6 +554,27 @@ other = "ChurchCRM n'a ni frais de licence ni abonnement. Vous avez tout de mêm
 [install_approaches_title]
 other = "Choisissez une approche d'installation"
 
+[install_lane_cpanel]
+other = "cPanel"
+
+[install_lane_cpanel_who]
+other = "Le meilleur choix pour la plupart des églises. Si le site web de votre église fonctionne déjà sur un hébergement avec cPanel, c’est le chemin le plus court."
+
+[install_lane_docker]
+other = "Docker"
+
+[install_lane_docker_who]
+other = "Le meilleur choix pour les églises disposant d’un VPS ou d’un bénévole à l’aise avec les conteneurs, et pour celles qui préfèrent confier l’hébergement à un tiers."
+
+[install_lane_manual]
+other = "Entièrement manuel"
+
+[install_lane_manual_who]
+other = "Le meilleur choix pour les églises disposant d’une aide informatique qui gère un serveur directement et veut un contrôle total, sans panneau et sans conteneurs entre les deux."
+
+[install_pikapods_disclosure]
+other = "Par souci de transparence : PikaPods reverse une partie de ce que paient ses clients ChurchCRM au projet ChurchCRM, sans coût supplémentaire pour vous. C’est l’une des nombreuses bonnes façons d’utiliser ChurchCRM, et toutes les approches de cette page aboutissent au même logiciel."
+
 [install_approach_softaculous_who]
 other = "Idéal si votre église n'a pas de personnel technique."
 [install_method_pikapods]

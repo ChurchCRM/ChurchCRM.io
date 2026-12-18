@@ -554,6 +554,27 @@ other = "ChurchCRM 没有许可费用，也不需要订阅。不过您仍需要�
 [install_approaches_title]
 other = "选择安装方式"
 
+[install_lane_cpanel]
+other = "cPanel"
+
+[install_lane_cpanel_who]
+other = "适合大多数教会的选择。如果您教会的网站已经运行在带 cPanel 的主机上，这是最短的路径。"
+
+[install_lane_docker]
+other = "Docker"
+
+[install_lane_docker_who]
+other = "适合拥有 VPS 或有熟悉容器的志愿者的教会，也适合希望把托管交给别人处理的人。"
+
+[install_lane_manual]
+other = "完全手动"
+
+[install_lane_manual_who]
+other = "适合有 IT 协助、直接管理服务器并希望完全掌控的教会，没有控制面板，也没有容器居中。"
+
+[install_pikapods_disclosure]
+other = "坦诚说明：PikaPods 会将其 ChurchCRM 客户所付款项的一部分分享给 ChurchCRM 项目，不会向您收取额外费用。这是运行 ChurchCRM 的几种好方法之一，本页的每种方式最终都指向同一款软件。"
+
 [install_approach_softaculous_who]
 other = "适合教会没有技术人员的情况。"
 [install_method_pikapods]

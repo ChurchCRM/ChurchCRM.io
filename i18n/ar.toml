@@ -554,6 +554,27 @@ other = "لا توجد رسوم ترخيص أو اشتراك لـ ChurchCRM. م�
 [install_approaches_title]
 other = "اختر طريقة التثبيت"
 
+[install_lane_cpanel]
+other = "cPanel"
+
+[install_lane_cpanel_who]
+other = "الخيار الأفضل لمعظم الكنائس. إذا كان موقع كنيستك يعمل بالفعل على استضافة مزودة بـ cPanel، فهذا هو الطريق الأقصر."
+
+[install_lane_docker]
+other = "Docker"
+
+[install_lane_docker_who]
+other = "الخيار الأفضل للكنائس التي لديها خادم افتراضي أو متطوع مرتاح للعمل مع الحاويات، ولمن يفضل أن يتولى غيره أمر الاستضافة."
+
+[install_lane_manual]
+other = "يدوي بالكامل"
+
+[install_lane_manual_who]
+other = "الخيار الأفضل للكنائس التي لديها مساعدة تقنية تدير الخادم مباشرة وتريد تحكمًا كاملًا، دون لوحة تحكم ودون حاويات في المنتصف."
+
+[install_pikapods_disclosure]
+other = "من باب الشفافية: تشارك PikaPods جزءًا مما يدفعه عملاء ChurchCRM لديها مع مشروع ChurchCRM، دون أي تكلفة إضافية عليك. إنها واحدة من عدة طرق جيدة لتشغيل ChurchCRM، وكل الطرق في هذه الصفحة تنتهي إلى البرنامج نفسه."
+
 [install_approach_softaculous_who]
 other = "الأنسب إذا لم يكن لدى كنيستك طاقم تقني."
 [install_method_pikapods]

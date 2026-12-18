@@ -587,6 +587,27 @@ other = "See where to host ChurchCRM"
 [install_approaches_title]
 other = "Choose an installation approach"
 
+[install_lane_cpanel]
+other = "cPanel"
+
+[install_lane_cpanel_who]
+other = "Best for most churches. If your church website already runs on hosting with cPanel, this is the shortest path."
+
+[install_lane_docker]
+other = "Docker"
+
+[install_lane_docker_who]
+other = "Best for churches with a VPS or a volunteer comfortable with containers, and for anyone who wants hosting handled for them."
+
+[install_lane_manual]
+other = "Fully manual"
+
+[install_lane_manual_who]
+other = "Best for churches with IT help who manage a server directly and want full control, with no panel and no containers in between."
+
+[install_pikapods_disclosure]
+other = "In the interest of openness: PikaPods shares a portion of what its ChurchCRM customers pay with the ChurchCRM project, at no extra cost to you. It is one of several good ways to run ChurchCRM, and every approach on this page ends at the same software."
+
 [install_method_softaculous]
 other = "Softaculous one-click"
 [install_method_softaculous_desc]
