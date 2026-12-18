@@ -122,6 +122,20 @@ ChurchCRM.io/
 
 Screenshots come from the CDN. The `/screenshots/` page and the main pages read the captures and `manifest.json` from `params.cdnBase` (`https://cdn.churchcrm.io`) at build time, so new captures appear on the next build. Nothing is copied into this repo. Blog artwork is the website's own and lives in `static/images/blogs/`.
 
+## Browser smoke tests
+
+After `hugo --minify`, run `npm run test:e2e:install-browsers` and
+`npm run test:e2e`. All checks run on desktop Chromium; tests tagged
+`@responsive` also run on mobile Chromium. CI retains one retry and records a
+trace on the first retry, but fails if a test only passes on retry.
+
+The full suite checks real CDN resources. If the CDN is unreachable and you
+already have a built `public/` directory, run the markup, layout, and interaction
+checks independently with `npm run test:e2e -- --grep-invert @cdn-live`.
+Run the live image and resource-error checks with
+`npm run test:e2e -- --grep @cdn-live` once connectivity returns. CI runs both
+sets by default. A fresh Hugo build still requires the CDN manifest.
+
 ## Deployment
 
 Push to `master` triggers the GitHub Actions workflow which:

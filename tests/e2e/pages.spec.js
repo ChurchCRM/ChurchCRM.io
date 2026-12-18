@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 /**
  * Smoke + responsive-layout checks for the site's highest-traffic pages.
  * Runs against the built `public/` directory (see playwright.config.js),
- * once per project (desktop-chromium, mobile-chromium).
+ * on desktop; responsive checks also run on mobile.
  *
  * Scope is deliberately minimal: catch a broken page, a missing primary
  * CTA, or a layout that overflows horizontally -- not a full visual
@@ -18,43 +18,45 @@ const PAGES = [
 ];
 
 for (const { name, path } of PAGES) {
-  test.describe(name, () => {
-    test(`loads and has valid page structure (${path})`, async ({ page }) => {
-      const response = await page.goto(path);
-      expect(response?.status()).toBe(200);
+  test(`${name} loads, has valid structure, primary CTAs and no horizontal overflow`, { tag: '@responsive' }, async ({ page }) => {
+    const response = await page.goto(path, { waitUntil: 'domcontentloaded' });
+    expect(response?.status()).toBe(200);
+    await expect(page).toHaveTitle(/ChurchCRM/);
+    const h1 = page.locator('h1');
+    await expect(h1).toHaveCount(1);
+    await expect(h1).not.toHaveText('');
 
-      await expect(page).toHaveTitle(/ChurchCRM/);
+    if (name === 'homepage' || name === 'install') {
+      await expect(page.locator('a[href*="demo.html"]').first()).toBeAttached();
+    }
+    if (name === 'homepage') {
+      await expect(page.locator('a[href*="install.html"]').first()).toBeAttached();
+    }
+    if (name === 'demo') {
+      await expect(page.locator('a[href*="softaculous.com/demos/churchcrm"]').first()).toBeAttached();
+    }
 
-      const h1 = page.locator('h1');
-      await expect(h1).toHaveCount(1);
-      await expect(h1).not.toHaveText('');
+    await page.evaluate(() => document.fonts.ready);
+    const hasOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth
+    );
+    expect(hasOverflow).toBe(false);
+  });
+
+  test(`${name} has no console errors`, { tag: '@cdn-live' }, async ({ page }) => {
+    const errors = [];
+    page.on('console', (msg) => {
+      if (msg.type() === 'error') errors.push(msg.text());
     });
+    page.on('pageerror', (err) => errors.push(err.message));
 
-    test(`has no horizontal overflow (${path})`, async ({ page }) => {
-      await page.goto(path);
-      const hasOverflow = await page.evaluate(
-        () => document.documentElement.scrollWidth > document.documentElement.clientWidth
-      );
-      expect(hasOverflow).toBe(false);
-    });
-
-    test(`has no console errors (${path})`, async ({ page }) => {
-      const errors = [];
-      page.on('console', (msg) => {
-        if (msg.type() === 'error') errors.push(msg.text());
-      });
-      page.on('pageerror', (err) => errors.push(err.message));
-
-      // 'load', not 'networkidle': install/demo embed an autoplaying CDN video
-      // that keeps the network busy for ~15s per test.
-      await page.goto(path, { waitUntil: 'load' });
-
-      expect(errors).toEqual([]);
-    });
+    // Retain the load event for resource errors, including CDN media.
+    await page.goto(path, { waitUntil: 'load' });
+    expect(errors).toEqual([]);
   });
 }
 
-test('German headings fit on narrow Home and Install pages', async ({ page }) => {
+test('German headings fit on narrow Home and Install pages', { tag: '@responsive' }, async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   for (const path of ['/de/', '/de/install.html']) {
     await page.goto(path, { waitUntil: 'domcontentloaded' });
@@ -66,73 +68,50 @@ test('German headings fit on narrow Home and Install pages', async ({ page }) =>
   }
 });
 
-test.describe('primary CTA structure', () => {
-  test('homepage links to both Demo and Install', async ({ page }) => {
-    await page.goto('/');
-    await expect(page.locator('a[href*="demo.html"]').first()).toBeAttached();
-    await expect(page.locator('a[href*="install.html"]').first()).toBeAttached();
-  });
-
-  test('install page links back to Demo', async ({ page }) => {
-    await page.goto('/install.html');
-    await expect(page.locator('a[href*="demo.html"]').first()).toBeAttached();
-  });
-
-  test('demo page links to the Softaculous demo instance', async ({ page }) => {
-    await page.goto('/demo.html');
-    await expect(page.locator('a[href*="softaculous.com/demos/churchcrm"]').first()).toBeAttached();
-  });
-});
-
 test.describe('link underlines', () => {
   const decoration = (locator) => locator.evaluate((el) => getComputedStyle(el).textDecorationLine);
 
-  test('navigation links are not underlined', async ({ page }) => {
-    await page.goto('/');
-    expect(await decoration(page.locator('a.navbar-brand'))).toBe('none');
-    expect(await decoration(page.locator('a.nav-link').first())).toBe('none');
-    expect(await decoration(page.locator('footer a').first())).toBe('none');
-  });
-
-  test('blog rows and in-page navigation are not underlined', async ({ page }) => {
-    await page.goto('/blog/');
+  test('blog rows and in-page navigation are not underlined, prose links are underlined', { tag: '@responsive' }, async ({ page }) => {
+    await page.goto('/blog/', { waitUntil: 'domcontentloaded' });
     expect(await decoration(page.locator('a.ed-post-row').first())).toBe('none');
-    await page.goto('/tags/');
+    await page.goto('/tags/', { waitUntil: 'domcontentloaded' });
     expect(await decoration(page.locator('.breadcrumb a').first())).toBe('none');
-    await page.goto('/demo.html');
+    await page.goto('/demo.html', { waitUntil: 'domcontentloaded' });
     expect(await decoration(page.locator('nav[aria-label="On this page"] a').first())).toBe('none');
-  });
-
-  test('prose links are underlined', async ({ page }) => {
-    await page.goto('/demo.html');
     expect(await decoration(page.locator('p a[href="https://www.softaculous.com"]'))).toBe('underline');
   });
 });
 
 test.describe('navbar', () => {
-  test('pairs Install and Demo as the primary actions', async ({ page }) => {
-    await page.goto('/');
+  test('primary actions, navigation link styling and English blog placement', { tag: '@responsive' }, async ({ page }) => {
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
     const ctas = page.locator('.ed-nav-ctas a');
     await expect(ctas).toHaveCount(2);
     await expect(ctas.nth(0)).toHaveAttribute('href', /install\.html$/);
     await expect(ctas.nth(1)).toHaveAttribute('href', /demo\.html$/);
     await expect(page.locator('.navbar-nav a.nav-link[href$="demo.html"], .navbar-nav a.nav-link[href$="install.html"]')).toHaveCount(0);
+    const decoration = (locator) => locator.evaluate((el) => getComputedStyle(el).textDecorationLine);
+    expect(await decoration(page.locator('a.navbar-brand'))).toBe('none');
+    expect(await decoration(page.locator('a.nav-link').first())).toBe('none');
+    expect(await decoration(page.locator('footer a').first())).toBe('none');
+    await expect(page.locator('.navbar-nav > .nav-item > a.nav-link[href="/blog/"]')).toBeAttached();
+    await expect(page.locator('.dropdown-menu a[href="/blog/"]')).toHaveCount(0);
   });
 
-  test('keeps Demo in the bar when the menu is collapsed', async ({ page }) => {
+  test('keeps Demo in the bar when the menu is collapsed', { tag: '@responsive' }, async ({ page }) => {
     for (const width of [320, 820]) {
       await page.setViewportSize({ width, height: 800 });
-      await page.goto('/');
+      await page.goto('/', { waitUntil: 'domcontentloaded' });
       await expect(page.locator('.ed-nav-demo')).toBeVisible();
       const bar = await page.locator('.ed-nav').boundingBox();
       expect(bar.height, `one-row header at ${width}px`).toBeLessThan(80);
     }
   });
 
-  test('opens the Product dropdown on desktop and inside the mobile menu', async ({ page }) => {
+  test('opens the Product dropdown on desktop and inside the mobile menu', { tag: '@responsive' }, async ({ page }) => {
     for (const width of [390, 1440]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto('/');
+      await page.goto('/', { waitUntil: 'domcontentloaded' });
 
       const menu = page.locator('#navbarNav');
       if (width === 390) {
@@ -151,14 +130,8 @@ test.describe('navbar', () => {
     }
   });
 
-  test('blog is top-level in English', async ({ page }) => {
-    await page.goto('/');
-    await expect(page.locator('.navbar-nav > .nav-item > a.nav-link[href="/blog/"]')).toBeAttached();
-    await expect(page.locator('.dropdown-menu a[href="/blog/"]')).toHaveCount(0);
-  });
-
   test('blog stays under Community in languages without posts', async ({ page }) => {
-    await page.goto('/es/');
+    await page.goto('/es/', { waitUntil: 'domcontentloaded' });
     await expect(page.locator('.navbar-nav > .nav-item > a.nav-link[href="/blog/"]')).toHaveCount(0);
     await expect(page.locator('.dropdown-menu a[href="/blog/"]')).toBeAttached();
   });
@@ -166,7 +139,7 @@ test.describe('navbar', () => {
 
 test('both Start Demo buttons send a single launch event with their location', async ({ page }) => {
   await page.route('https://www.googletagmanager.com/**', (route) => route.abort());
-  await page.goto('/demo.html');
+  await page.goto('/demo.html', { waitUntil: 'domcontentloaded' });
 
   for (const location of ['demo_hero', 'demo_experience']) {
     const button = page.locator(`a[data-ga-location="${location}"]`);
@@ -188,7 +161,7 @@ test('both Start Demo buttons send a single launch event with their location', a
 test.describe('link-in-bio landing pages', () => {
   for (const network of ['instagram', 'facebook', 'linkedin', 'x']) {
     test(`/${network}.html tags network on view and CTA clicks`, async ({ page }) => {
-      await page.goto(`/${network}.html`);
+      await page.goto(`/${network}.html`, { waitUntil: 'domcontentloaded' });
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
 
       await page.locator('main a[href*="demo.html"]').first().evaluate((a) => a.addEventListener('click', (e) => e.preventDefault()));
@@ -205,7 +178,7 @@ test.describe('link-in-bio landing pages', () => {
   }
 });
 
-test('church story pages keep their URLs and fit the viewport', async ({ page }) => {
+test('church story pages keep their URLs and fit the viewport', { tag: '@responsive' }, async ({ page }) => {
   const paths = [
     '/testimonials.html',
     '/blog/2026-04-12-missouri-church-testimonial.html',

@@ -6,8 +6,9 @@ import { test, expect } from '@playwright/test';
  *
  * Covers: main pages and blog use CDN captures in the page language, the
  * /screenshots/ page (manifest, device toggle, locale selector, saved
- * choice), the seven localized pages, and their SEO tags. Needs network
- * access to cdn.churchcrm.io, which the site itself depends on.
+ * choice), the seven localized pages, and their SEO tags. Live image loading
+ * is tagged @cdn-live; markup and gallery interactions can run against an
+ * existing build without live media.
  */
 
 const CDN = 'https://cdn.churchcrm.io/screenshots';
@@ -45,9 +46,9 @@ function trackLocalScreenshotRequests(page) {
 
 test.describe('main pages use CDN captures in the page language', () => {
   for (const [path, lang] of [['/', 'en'], ['/es/', 'es'], ['/ar/', 'ar']]) {
-    test(`home ${path} -> ${lang}`, async ({ page }) => {
+    test(`home ${path} -> ${lang}`, { tag: '@responsive' }, async ({ page }) => {
       const hits = trackLocalScreenshotRequests(page);
-      await page.goto(path);
+      await page.goto(path, { waitUntil: 'domcontentloaded' });
       const srcs = await page.$$eval('img[src*="cdn.churchcrm.io/screenshots"]', (is) => is.map((i) => i.getAttribute('src')));
       expect(srcs.length).toBeGreaterThanOrEqual(6);
       for (const s of srcs) expect(s).toContain(`/screenshots/${lang}/desktop/`);
@@ -60,24 +61,18 @@ test.describe('main pages use CDN captures in the page language', () => {
       );
       expect(matchingPreloads).toEqual([heroUrl]);
       expect(hits).toEqual([]);
+      if (lang === 'en') {
+        const missing = await page.$$eval('img[src*="cdn.churchcrm.io/screenshots"]', (is) =>
+          is.filter((i) => i.getAttribute('width') !== '1440' || i.getAttribute('height') !== '900').length);
+        expect(missing).toBe(0);
+        await expect(page.locator('link[rel="preconnect"][href="https://cdn.churchcrm.io"]')).toHaveCount(1);
+      }
     });
   }
 
-  test('captured images carry width/height to avoid layout shift', async ({ page }) => {
-    await page.goto('/');
-    const missing = await page.$$eval('img[src*="cdn.churchcrm.io/screenshots"]', (is) =>
-      is.filter((i) => i.getAttribute('width') !== '1440' || i.getAttribute('height') !== '900').length);
-    expect(missing).toBe(0);
-  });
-
-  test('head preconnects to the CDN', async ({ page }) => {
-    await page.goto('/');
-    await expect(page.locator('link[rel="preconnect"][href="https://cdn.churchcrm.io"]')).toHaveCount(1);
-  });
-
   test('blog post images and sharing tags use the CDN', async ({ page }) => {
     const hits = trackLocalScreenshotRequests(page);
-    await page.goto('/blog/2026-09-19-managing-inactive-and-deceased-members.html');
+    await page.goto('/blog/2026-09-19-managing-inactive-and-deceased-members.html', { waitUntil: 'domcontentloaded' });
     const og = await page.locator('meta[property="og:image"]').getAttribute('content');
     const tw = await page.locator('meta[name="twitter:image"]').getAttribute('content');
     expect(og).toMatch(/^https:\/\/cdn\.churchcrm\.io\/screenshots\/en\/desktop\/.+\.png$/);
@@ -92,7 +87,7 @@ test.describe('main pages use CDN captures in the page language', () => {
 test.describe('/screenshots/ (English)', () => {
   test('lists all 8 languages, opens in English, shows only English captures', async ({ page }) => {
     const hits = trackLocalScreenshotRequests(page);
-    const response = await page.goto('/screenshots/');
+    const response = await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
     expect(response?.status()).toBe(200);
     await expect(page.locator('h1')).toHaveCount(1);
     const options = await page.$$eval('#locale-selector option', (os) => os.map((o) => o.value));
@@ -107,8 +102,8 @@ test.describe('/screenshots/ (English)', () => {
     expect(hits).toEqual([]);
   });
 
-  test('device toggle swaps to tablet and mobile captures', async ({ page }) => {
-    await page.goto('/screenshots/');
+  test('device toggle swaps to tablet and mobile captures', { tag: '@responsive' }, async ({ page }) => {
+    await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
     await page.click('[data-device="tablet"]');
     const tablet = await firstVisibleImage(page);
     expect(tablet.src).toContain('/en/tablet/');
@@ -119,23 +114,23 @@ test.describe('/screenshots/ (English)', () => {
     expect([mobile.w, mobile.h]).toEqual(['430', '932']);
   });
 
-  test('videos play from the CDN', async ({ page }) => {
-    await page.goto('/screenshots/');
+  test('videos play from the CDN', { tag: '@responsive' }, async ({ page }) => {
+    await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
     await page.click('[data-device="videos"]');
     const sources = await page.$$eval('.ed-shot-card[data-item-type="video"] source', (s) => s.map((x) => x.getAttribute('src')));
     expect(sources.length).toBeGreaterThan(0);
     for (const s of sources) expect(s).toMatch(/^https:\/\/cdn\.churchcrm\.io\/videos\/.+\.webm$/);
   });
 
-  test('a visible capture actually loads from the CDN', async ({ page }) => {
-    await page.goto('/screenshots/');
+  test('a visible capture actually loads from the CDN', { tag: ['@cdn-live', '@responsive'] }, async ({ page }) => {
+    await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
     const img = page.locator('.ed-shot-card[data-locale="en"] img').first();
     await img.scrollIntoViewIfNeeded();
     await expect.poll(() => img.evaluate((i) => i.complete && i.naturalWidth), { timeout: 20_000 }).toBeGreaterThan(0);
   });
 
-  test('language selector switches captures and the choice survives a reload', async ({ page }) => {
-    await page.goto('/screenshots/');
+  test('language selector switches captures and the choice survives a reload', { tag: '@responsive' }, async ({ page }) => {
+    await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
     await page.selectOption('#locale-selector', 'pt');
     let cards = await visibleCards(page);
     expect(cards.length).toBeGreaterThan(10);
@@ -144,14 +139,14 @@ test.describe('/screenshots/ (English)', () => {
       expect(c.src).toContain(`${CDN}/pt/desktop/`);
     }
     expect(await page.evaluate(() => localStorage.getItem('screenshotLocale'))).toBe('pt');
-    await page.reload();
+    await page.reload({ waitUntil: 'domcontentloaded' });
     await expect(page.locator('#locale-selector')).toHaveValue('pt');
     cards = await visibleCards(page);
     for (const c of cards) expect(c.locale).toBe('pt');
   });
 
-  test('theme toggle swaps to the dark capture and changes its label', async ({ page }) => {
-    await page.goto('/screenshots/');
+  test('theme toggle swaps to the dark capture and changes its label', { tag: '@responsive' }, async ({ page }) => {
+    await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
     const btn = page.locator('.ed-shot-card[data-locale="en"] .ed-shot-theme-btn').first();
     const label = await btn.textContent();
     await btn.click();
@@ -165,7 +160,7 @@ test.describe('localized /<lang>/screenshots/ pages', () => {
   for (const lang of LANGS) {
     test(`${lang}: page, language, captures, copy and SEO tags`, async ({ page, request }) => {
       const hits = trackLocalScreenshotRequests(page);
-      const response = await page.goto(`/${lang}/screenshots/`);
+      const response = await page.goto(`/${lang}/screenshots/`, { waitUntil: 'domcontentloaded' });
       expect(response?.status()).toBe(200);
       await expect(page.locator('html')).toHaveAttribute('lang', lang);
       if (lang === 'ar') await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
@@ -209,9 +204,9 @@ test.describe('localized /<lang>/screenshots/ pages', () => {
 
 test.describe('hreflang x-default', () => {
   test('points at the English version of the page, not the homepage', async ({ page }) => {
-    await page.goto('/pt/faq.html');
+    await page.goto('/pt/faq.html', { waitUntil: 'domcontentloaded' });
     expect(await page.locator('link[hreflang="x-default"]').getAttribute('href')).toMatch(/\/faq\.html$/);
-    await page.goto('/pt/');
+    await page.goto('/pt/', { waitUntil: 'domcontentloaded' });
     expect(await page.locator('link[hreflang="x-default"]').getAttribute('href')).toMatch(/^https?:\/\/[^/]+\/$/);
   });
 });

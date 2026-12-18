@@ -8,6 +8,7 @@ export default defineConfig({
   workers: process.env.CI ? 4 : undefined,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
+  failOnFlakyTests: !!process.env.CI,
   reporter: process.env.CI ? [['github'], ['list'], ['html', { open: 'never' }]] : 'list',
   use: {
     baseURL: `http://localhost:${PORT}`,
@@ -26,6 +27,7 @@ export default defineConfig({
     },
     {
       name: 'mobile-chromium',
+      grep: /@responsive/,
       use: { ...devices['Pixel 7'] },
     },
   ],
