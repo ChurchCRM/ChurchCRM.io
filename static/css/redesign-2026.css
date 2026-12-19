@@ -205,10 +205,10 @@ body.ed .ed-blue p, body.ed .ed-blue .ed-value-grid p { color: var(--paper); }
 .ed-hero--install .ed-section-head { max-width: none; }
 .ed-hero--install .ed-display { font-size: clamp(40px, 4.25vw, 64px); }
 .ed-hero--install .ed-eyebrow { margin-bottom: 12px; }
-.ed-hero--install .ed-lead { margin-top: 16px; max-width: 90ch; }
+.ed-hero--install .ed-lead { margin-top: 16px; max-width: 62ch; }
 @media (min-width: 1200px) {
     .ed-hero--install .ed-display { font-size: 72px; }
-    .ed-hero--install .ed-lead { max-width: 78ch; font-size: 17px; line-height: 1.45; }
+    .ed-hero--install .ed-lead { max-width: 62ch; font-size: 17px; line-height: 1.45; }
     .ed-hero--install #approaches > .ed-meta { max-width: 90ch; }
 }
 .ed-hero--install #approaches { margin-top: 32px; }
@@ -348,6 +348,11 @@ body.ed .ed-blue p, body.ed .ed-blue .ed-value-grid p { color: var(--paper); }
     .ed-list > li, .ed-list > a, .ed-list > li > a { flex-direction: column; align-items: stretch; gap: 4px; }
     .ed-list .ed-list-detail { text-align: start; }
 }
+
+/* install page help list: keep each label with its description instead of
+   stretching them to opposite ends of a wide row */
+#help .ed-list > li > a { flex-direction: column; align-items: stretch; gap: 4px; }
+#help .ed-list .ed-list-detail { text-align: start; }
 
 /* ---- decision cards: the ONE place cards survive ------------------------- */
 .ed-decisions {
