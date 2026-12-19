@@ -1576,13 +1576,13 @@ other = "在款项存入银行之前，逐一核对每笔存款。"
 other = "认捐和基金并排显示，让您随时清楚状况。"
 
 [shots_cap_portal_sign_in]
-other = "成员在家用发送到邮箱的验证码登录。"
+other = "会友在家用发送到邮箱的验证码登录。"
 
 [shots_cap_portal_sign_in_code]
-other = "通过电子邮件发送的短验证码，让成员登录既简单又安全。"
+other = "通过电子邮件发送的短验证码，让会友登录既简单又安全。"
 
 [shots_cap_portal_member_add_family_member]
-other = "成员可以在家添加新的家庭成员。"
+other = "会友可以在家添加新的家庭成员。"
 
 [shots_cap_people_self_register_portal_member]
 other = "新家庭可以自行登记，工作人员会先审核每一份登记。"
@@ -1594,7 +1594,7 @@ other = "观看一个家庭页面如何一步步建立起来。"
 other = "观看儿童在自助机签到和签退。"
 
 [shots_cap_vid_volunteer_staff_sunday]
-other = "观看主日崇拜的服侍团队如何一步步安排。"
+other = "观看主日崇拜的服事团队如何一步步安排。"
 
 [shots_cap_vid_find_person_by_name]
 other = "几秒钟按姓名找到一个人。"
@@ -1678,3 +1678,21 @@ other = "接待第一次来访的朋友。"
 
 [shots_cap_vid_portal_member_update_address]
 other = "会友更新家庭地址。"
+
+[shots_back_top]
+other = "返回顶部"
+
+[shots_close]
+other = "关闭"
+
+[shots_checkin_text]
+other = "本图库中的自助机画面记录了一个主日早晨的完整过程。"
+
+[shots_checkin_link]
+other = "逐步了解签到流程（英文）"
+
+[shots_workflows_text]
+other = "比起浏览界面，更想看实际操作？"
+
+[shots_workflows_link]
+other = "观看工作流程（英文）"

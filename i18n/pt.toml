@@ -1678,3 +1678,21 @@ other = "Receba quem visita pela primeira vez."
 
 [shots_cap_vid_portal_member_update_address]
 other = "Um membro atualiza o endereço da família."
+
+[shots_back_top]
+other = "Voltar ao topo"
+
+[shots_close]
+other = "Fechar"
+
+[shots_checkin_text]
+other = "As imagens do quiosque nesta galeria mostram uma manhã de domingo, do começo ao fim."
+
+[shots_checkin_link]
+other = "Veja o check-in passo a passo (em inglês)"
+
+[shots_workflows_text]
+other = "Prefere ver o trabalho sendo feito a navegar pelas telas?"
+
+[shots_workflows_link]
+other = "Assistir aos fluxos de trabalho (em inglês)"

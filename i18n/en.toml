@@ -1944,3 +1944,9 @@ other = "Welcome a first-time visitor."
 
 [shots_cap_vid_portal_member_update_address]
 other = "A member updates the family address."
+
+[shots_back_top]
+other = "Back to top"
+
+[shots_close]
+other = "Close"

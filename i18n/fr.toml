@@ -1678,3 +1678,21 @@ other = "Accueillez un nouveau visiteur."
 
 [shots_cap_vid_portal_member_update_address]
 other = "Un membre met à jour l’adresse de la famille."
+
+[shots_back_top]
+other = "Retour en haut"
+
+[shots_close]
+other = "Fermer"
+
+[shots_checkin_text]
+other = "Les images de la borne dans cette galerie montrent un dimanche matin, du début à la fin."
+
+[shots_checkin_link]
+other = "Suivre l’enregistrement étape par étape (en anglais)"
+
+[shots_workflows_text]
+other = "Vous préférez voir le travail se faire plutôt que parcourir les écrans ?"
+
+[shots_workflows_link]
+other = "Voir les parcours en vidéo (en anglais)"

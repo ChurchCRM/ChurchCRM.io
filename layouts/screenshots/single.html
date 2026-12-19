@@ -171,7 +171,7 @@
       {{- end -}}
     {{- end }}
     {{- if or $shots $vids }}
-    <div style="margin-top:36px">
+    <div class="ed-shot-cat" style="margin-top:36px">
         <h3 style="margin-bottom:20px">{{ with index $catKeys $category }}{{ i18n . }}{{ else }}{{ $category }}{{ end }}</h3>
         <div class="ed-shot-grid ed-shot-grid--compact">
             {{- range sort $shots "title" }}
@@ -186,7 +186,12 @@
     {{- end }}
 </section>
 
-<dialog class="ed-shot-dialog"><img alt=""></dialog>
+<button type="button" class="ed-shot-top" hidden aria-label="{{ i18n "shots_back_top" }}">&uarr;</button>
+
+<dialog class="ed-shot-dialog">
+    <button type="button" class="ed-shot-close" aria-label="{{ i18n "shots_close" }}">&times;</button>
+    <img alt="">
+</dialog>
 
 <!-- ============ CTA ============ -->
 <section class="ed-container ed-section">
@@ -228,6 +233,7 @@
     } catch (e) {}
 
     function applyState() {
+        document.body.dataset.shotDevice = currentDevice;
         cards.forEach(function (card) {
             card.style.display = card.getAttribute('data-locale') === currentLocale ? '' : 'none';
         });
@@ -266,6 +272,12 @@
         });
     }
     applyState();
+
+    var toTop = document.querySelector('.ed-shot-top');
+    function showToTop() { toTop.hidden = window.scrollY < 600; }
+    window.addEventListener('scroll', showToTop, { passive: true });
+    showToTop();
+    toTop.addEventListener('click', function () { window.scrollTo({ top: 0 }); });
 
     var dialog = document.querySelector('.ed-shot-dialog');
     var big = dialog.querySelector('img');

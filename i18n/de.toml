@@ -1681,3 +1681,21 @@ other = "Erstbesucher willkommen heißen."
 
 [shots_cap_vid_portal_member_update_address]
 other = "Ein Mitglied aktualisiert die Familienanschrift."
+
+[shots_back_top]
+other = "Nach oben"
+
+[shots_close]
+other = "Schließen"
+
+[shots_checkin_text]
+other = "Die Kiosk-Bilder in dieser Galerie zeigen einen Sonntagmorgen von Anfang bis Ende."
+
+[shots_checkin_link]
+other = "Den Check-in Schritt für Schritt ansehen (Englisch)"
+
+[shots_workflows_text]
+other = "Sehen Sie lieber bei der Arbeit zu, statt durch Ansichten zu blättern?"
+
+[shots_workflows_link]
+other = "Arbeitsabläufe ansehen (Englisch)"

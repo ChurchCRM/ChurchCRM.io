@@ -1678,3 +1678,21 @@ other = "رحّب بزائر لأول مرة."
 
 [shots_cap_vid_portal_member_update_address]
 other = "عضو يحدّث عنوان العائلة."
+
+[shots_back_top]
+other = "العودة إلى الأعلى"
+
+[shots_close]
+other = "إغلاق"
+
+[shots_checkin_text]
+other = "تعرض صور الكشك في هذا المعرض صباح أحد واحد من بدايته إلى نهايته."
+
+[shots_checkin_link]
+other = "تابع تسجيل الحضور خطوة بخطوة (بالإنجليزية)"
+
+[shots_workflows_text]
+other = "هل تفضّل مشاهدة العمل على تصفّح الشاشات؟"
+
+[shots_workflows_link]
+other = "شاهد سير العمل (بالإنجليزية)"
