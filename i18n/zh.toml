@@ -1521,3 +1521,14 @@ other = "安装设置"
 
 [support_security_desc]
 other = "通过 GitHub Security Advisories 私下报告漏洞"
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "按主题浏览"
+
+[blog_newer]
+other = "较新的文章"
+
+[blog_older]
+other = "较早的文章"

@@ -1521,3 +1521,14 @@ other = "الإعداد"
 
 [support_security_desc]
 other = "أبلغ عن الثغرات بشكل خاص عبر GitHub Security Advisories"
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "تصفح حسب الموضوع"
+
+[blog_newer]
+other = "المقالات الأحدث"
+
+[blog_older]
+other = "المقالات الأقدم"

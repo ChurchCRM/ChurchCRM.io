@@ -1,7 +1,7 @@
 ---
-title: "Keeping Your Congregation Safe: Why ChurchCRM 7.0.0 Updates Matter"
+title: "Keeping Your Congregation Safe: Why Staying Current with ChurchCRM Updates Matters"
 date: "2026-02-25"
-lastmod: "2026-11-28"
+lastmod: "2026-12-19"
 draft: false
 author: "George Dawoud"
 description: "How the 7.0.x releases hardened security and privacy in ChurchCRM, plus practical upgrade steps to keep your congregation's data safe."
@@ -11,6 +11,8 @@ tags: ["Security", "Updates", "Privacy"]
 featured_image: "/images/blogs/7.0.0-upgrade.png"
 featured_image_alt: "Church administrator securing congregant data"
 ---
+
+*This post is from February 2026, when the 7.0 series was the current release. The details below describe that series. The advice has not changed: only the latest release is supported, and security fixes ship in new releases, so staying current is the protection.*
 
 Have you ever worried that a visitor slipped through the follow-up process, or that a volunteer's account could be exposed by a weak password? ChurchCRM exists to serve churches — helping your leaders, volunteers, and administrators care for your people safely and simply. The 7.0.0–7.0.3 release series focuses on protecting that trust: fixing security issues, improving privacy, and making important improvements that keep your data and people safe.
 
