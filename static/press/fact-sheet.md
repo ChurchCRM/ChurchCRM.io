@@ -10,6 +10,7 @@ ChurchCRM helps a church keep its people, families, groups, events, attendance, 
 
 - Founded: 2014
 - Category: Church Management
+- Company size: volunteer-run, no employees
 - License: MIT, free and open source
 - Price: $0 for the software, no per-member fees, no premium tiers
 - Free trial: yes, the live demo, in the browser with no signup

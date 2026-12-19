@@ -32,6 +32,7 @@ ChurchCRM is responsive on phones and tablets, runs in 49 languages, and is read
 
 - Founded: 2014
 - Category: Church Management
+- Company size: volunteer-run, no employees
 - License: MIT, free and open source
 - Price: $0 for the software, no per-member fees, no premium tiers
 - Free trial: yes, the live demo below, in the browser with no signup
@@ -147,6 +148,7 @@ Sunday morning check-in on a kiosk: children waiting to check in, who is already
 
 - Square logo, PNG (460 by 460): **[logo-square.png](/press/logo-square.png)**
 - Wide wordmark, PNG: **[churchcrm-logo-ink-blue.png](/media/brand/churchcrm-logo-ink-blue.png)**
+- Wide wordmark, PNG, for dark backgrounds: **[churchcrm-logo-paper-blue.png](/press/churchcrm-logo-paper-blue.png)**
 - Wide wordmark, SVG, for light backgrounds: **[churchcrm-logo-ink-blue.svg](/media/brand/churchcrm-logo-ink-blue.svg)**
 - Wide wordmark, SVG, light version for dark backgrounds: **[churchcrm-logo-paper-blue.svg](/media/brand/churchcrm-logo-paper-blue.svg)**
 
