@@ -5,7 +5,8 @@
  * Runs against a built Hugo site (the `public/` directory produced by
  * `hugo --minify`) and asserts that every published blog post is both
  * rendered and linked from its language's blog index (/blog/ or
- * /<lang>/blog/).
+ * /<lang>/blog/). Topic chips must also match the tags and counts of
+ * published posts written in that language.
  *
  * Hugo silently skips posts that are `draft: true`, dated in the future,
  * or past their `expiryDate` -- the build succeeds, the post just isn't
@@ -69,16 +70,19 @@ for (const lang of readdirSync(contentDir)) {
   const blogOutDir = path.join(publicDir, prefix, "blog");
   // The index is paginated (#251 layer 6): a post counts as listed when it
   // is linked from the first page or any /blog/page/N/ page.
-  let indexHtml = "";
+  const indexPages = [];
+  const expectedTopics = new Map();
   const indexFile = path.join(blogOutDir, "index.html");
-  if (existsSync(indexFile)) indexHtml += readFileSync(indexFile, "utf8");
+  if (existsSync(indexFile)) indexPages.push(indexFile);
   const pageDir = path.join(blogOutDir, "page");
   if (existsSync(pageDir)) {
     for (const n of readdirSync(pageDir)) {
       const f = path.join(pageDir, n, "index.html");
-      if (existsSync(f)) indexHtml += readFileSync(f, "utf8");
+      if (existsSync(f)) indexPages.push(f);
     }
   }
+
+  const indexHtml = indexPages.map((file) => readFileSync(file, "utf8")).join("");
 
   for (const entry of readdirSync(blogDir)) {
     if (!entry.endsWith(".md") || entry.startsWith("_")) continue;
@@ -114,6 +118,27 @@ for (const lang of readdirSync(contentDir)) {
       fail(`${label} is not linked from ${prefix}/blog/`);
     } else {
       pass(`${permalink} is rendered and listed on ${prefix}/blog/`);
+      if ((fm.language || lang) === lang) {
+        const html = readFileSync(path.join(publicDir, permalink), "utf8");
+        const tags = html.match(/<p[^>]*ed-post-tags[^>]*>([\s\S]*?)<\/p>/)?.[1] || "";
+        const links = tags.matchAll(/<a href=(?:"([^"]+)"|([^\s>]+))/g);
+        for (const link of new Set(Array.from(links, (match) => match[1] || match[2]))) {
+          expectedTopics.set(link, (expectedTopics.get(link) || 0) + 1);
+        }
+      }
+    }
+  }
+
+  for (const file of indexPages) {
+    const html = readFileSync(file, "utf8");
+    const chips = [...html.matchAll(/<a href=(?:"([^"]+)"|([^\s>]+)) class=(?:"ed-device-toggle-btn"|ed-device-toggle-btn)[^>]*>[^<]* \((\d+)\)<\/a>/g)];
+    const actualTopics = new Map(chips.map((match) => [match[1] || match[2], Number(match[3])]));
+    const label = path.relative(publicDir, file);
+    if (chips.length !== actualTopics.size || actualTopics.size !== expectedTopics.size ||
+        [...expectedTopics].some(([link, count]) => actualTopics.get(link) !== count)) {
+      fail(`${label} topic chips do not match the language's published posts`);
+    } else {
+      pass(`${label} lists ${actualTopics.size} topics with accurate locale counts`);
     }
   }
 }
