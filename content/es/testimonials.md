@@ -8,7 +8,7 @@ keywords: "testimonios de iglesias, historias de usuarios, reseñas de software 
 
 ## Resultados en iglesias reales
 
-ChurchCRM acumula más de 25.000 descargas y se usa en congregaciones de todo el mundo. Descubre cómo lo utilizan en su día a día.
+ChurchCRM acumula más de 50.000 descargas y se usa en congregaciones de todo el mundo. Descubre cómo lo utilizan en su día a día.
 
 ---
 

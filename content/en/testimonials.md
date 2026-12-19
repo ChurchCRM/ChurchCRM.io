@@ -8,7 +8,7 @@ keywords: "church testimonials, customer stories, church management software rev
 
 ## Real Churches. Real Results.
 
-ChurchCRM has 25,000+ lifetime downloads and is used by congregations around the world. See how churches use it day to day.
+ChurchCRM has 50,000+ lifetime downloads and is used by congregations around the world. See how churches use it day to day.
 
 ---
 

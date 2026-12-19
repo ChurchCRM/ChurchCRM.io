@@ -1,6 +1,6 @@
 ---
 title: "The Story of ChurchCRM"
-description: "How a simple question asked by church volunteers led to a free, open-source church management system downloaded more than 25,000 times worldwide."
+description: "How a simple question asked by church volunteers led to a free, open-source church management system downloaded more than 50,000 times worldwide."
 date: "2026-04-23"
 lastmod: "2026-11-28"
 keywords: "ChurchCRM history, origin story, church management software, open-source church tools"
@@ -109,7 +109,7 @@ The project remains community-driven, with all decisions made by the global volu
 
 ## Where We Are Now
 
-ChurchCRM has 25,000+ lifetime downloads and is used by congregations around the world.
+ChurchCRM has 50,000+ lifetime downloads and is used by congregations around the world.
 
 - **Financial independence** — No subscription fees mean more money for ministry
 - **Data ownership** — Complete control over member information

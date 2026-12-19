@@ -31,7 +31,7 @@ ChurchCRM isn't a product made by a company. It's a project maintained by a glob
 
 ## A Global Community
 
-ChurchCRM has 25,000+ lifetime downloads and is used by congregations around the world. It is fully translated across 49 locales.
+ChurchCRM has 50,000+ lifetime downloads and is used by congregations around the world. It is fully translated across 49 locales.
 
 The community includes:
 

@@ -8,7 +8,7 @@ keywords: "depoimentos de igrejas, histórias de usuários, avaliações de soft
 
 ## Resultados em igrejas reais
 
-O ChurchCRM já teve mais de 25 mil downloads e é usado por congregações de todo o mundo. Veja como elas usam o sistema no dia a dia.
+O ChurchCRM já teve mais de 50 mil downloads e é usado por congregações de todo o mundo. Veja como elas usam o sistema no dia a dia.
 
 ---
 
