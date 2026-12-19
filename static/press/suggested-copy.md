@@ -35,6 +35,7 @@ ChurchCRM is responsive on phones and tablets, runs in 49 languages, and is read
 - Category: Church Management
 - License: MIT
 - Company size: Volunteer-run, no employees
+- Headquarters: A volunteer project built by churches around the world, with no office
 - Support: Documentation, community forum and Discord, GitHub issues. No phone or live chat.
 - Training: Documentation and video tutorials
 - Overview video: https://www.youtube.com/watch?v=2JS45nGundY
