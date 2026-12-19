@@ -1,0 +1,49 @@
+{{/*
+  shot-card.html — one screenshot card for the screenshots page.
+
+  Params (dict):
+    entry      — one manifest entry (desktop screenshot)
+    files      — dict of every relativePath in the manifest
+    lead       — show large
+    cdn        — CDN base URL
+    currentLang — the page language; cards for other locales start hidden
+    caption    — visitor caption text (already translated); when empty the
+                 manifest title is used (full archive only)
+
+  The tablet and mobile files are the pipeline's real per-device
+  captures, at the same path with the device segment swapped.
+*/}}
+{{- $e := .entry -}}
+{{- $cdn := .cdn -}}
+{{- $desktop := printf "%s/%s" $cdn $e.relativePath -}}
+{{- $files := .files -}}
+<figure class="ed-shot-card{{ if .lead }} ed-shot-card--lead{{ end }}" data-item-type="screenshot" data-locale="{{ $e.locale }}"{{ if ne $e.locale .currentLang }} style="display:none"{{ end }}>
+    <div class="ed-shot">
+        <a class="ed-shot-link" href="{{ $desktop }}" target="_blank" rel="noopener" aria-label="{{ i18n "shots_view_full_aria" }}: {{ $e.title }}">
+            <img
+                src="{{ $desktop }}"
+                data-locale="{{ $e.locale }}"
+                data-desktop="{{ $desktop }}"
+                {{- range $device := slice "tablet" "mobile" }}
+                {{- $path := replace $e.relativePath "/desktop/" (printf "/%s/" $device) }}
+                {{- if index $files $path }} {{ printf "data-%s=%q" $device (printf "%s/%s" $cdn $path) | safeHTMLAttr }}{{ end }}
+                {{- end }}
+                {{- if $e.dark }}
+                {{- range $device := slice "desktop" "tablet" "mobile" }}
+                {{- $path := replace (replace $e.relativePath "/desktop/" (printf "/%s/" $device)) (printf "/%s.png" $e.name) (printf "/%s.png" $e.dark) }}
+                {{- if index $files $path }} {{ printf "data-%s-dark=%q" $device (printf "%s/%s" $cdn $path) | safeHTMLAttr }}{{ end }}
+                {{- end }}
+                {{- end }}
+                alt="ChurchCRM: {{ $e.title }}"
+                width="1440" height="900"
+                loading="lazy">
+            <span class="ed-shot-expand" aria-hidden="true">{{ i18n "shots_view_full" }}</span>
+        </a>
+        {{- if $e.dark }}
+        <button type="button" class="ed-shot-theme-btn" data-theme="light" data-dark-label="{{ i18n "shots_dark" }}" data-light-label="{{ i18n "shots_light" }}" data-dark-aria="{{ i18n "shots_dark_aria" }}" data-light-aria="{{ i18n "shots_light_aria" }}" aria-label="{{ i18n "shots_dark_aria" }}">{{ i18n "shots_dark" }}</button>
+        {{- end }}
+    </div>
+    <figcaption class="ed-meta" style="margin-top:12px">
+        <span class="ed-list-label" style="display:block">{{ .caption | default $e.title }}</span>
+    </figcaption>
+</figure>

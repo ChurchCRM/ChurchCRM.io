@@ -1442,7 +1442,7 @@ other = "Чего церкви добиваются с ChurchCRM"
 other = "ChurchCRM на любом экране"
 
 [shots_lead]
-other = "Реальные скриншоты работающей установки ChurchCRM с демонстрационными данными — это не макеты. Переключайтесь между компьютером, планшетом, телефоном и видео, чтобы увидеть, как каждый экран адаптируется и как работают функции."
+other = "Выберите свою роль и посмотрите нужные экраны: компьютер, планшет или телефон. Данные вымышленные."
 
 [shots_device_desktop]
 other = "Компьютер"
@@ -1522,6 +1522,89 @@ other = "Установка"
 [support_security_desc]
 other = "Сообщайте об уязвимостях конфиденциально через GitHub Security Advisories"
 
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_sunday]
+other = "Помощники по воскресеньям"
+
+[shots_group_money]
+other = "Казначеи"
+
+[shots_archive_summary]
+other = "Другие экраны"
+
+[shots_archive_intro]
+other = "Остальные экраны текущей версии по разделам."
+
+[shots_demo_repeat_text]
+other = "Читать описание можно лишь до определённого предела. Живая демонстрация создаёт личную копию ChurchCRM только для вас, с уже внесёнными примерами семей."
+
+[shots_cap_dashboard_people]
+other = "Вся ваша церковь одним взглядом: новые люди, дни рождения и кто ждёт посещения."
+
+[shots_cap_people_directory_list]
+other = "Найдите любого человека за секунды, а затем распечатайте справочник или почтовые наклейки."
+
+[shots_cap_people_family_overview]
+other = "Вся семья на одной странице: контакты, пожертвования и история вместе."
+
+[shots_cap_people_photo_gallery]
+other = "Фотосправочник, который помогает всем сопоставить имена и лица."
+
+[shots_cap_people_map_find_neighbors]
+other = "Смотрите семьи на карте и находите тех, кто живёт рядом друг с другом."
+
+[shots_cap_dashboard_sundayschool]
+other = "Классы воскресной школы, учителя и посещаемость в одном месте."
+
+[shots_cap_events_attendance_overview]
+other = "Безопасно отмечайте приход и уход детей и смотрите, кто был."
+
+[shots_cap_kiosk_guest_form]
+other = "Гости без предварительной записи могут сами зарегистрироваться в киоске."
+
+[shots_cap_dashboard_events]
+other = "Все события в одном календаре, от воскресных богослужений до малых групп."
+
+[shots_cap_dashboard_finance]
+other = "Итоги и тенденции пожертвований, без электронных таблиц."
+
+[shots_cap_finance_deposit_reports]
+other = "Проверяйте каждый депозит, прежде чем деньги уйдут в банк."
+
+[shots_cap_finance_pledge_report]
+other = "Обещания и фонды рядом, чтобы вы всегда знали положение дел."
+
+[shots_cap_portal_sign_in]
+other = "Прихожане входят из дома по коду, отправленному на их электронную почту."
+
+[shots_cap_portal_sign_in_code]
+other = "Короткий код по почте делает вход для прихожан простым и безопасным."
+
+[shots_cap_portal_member_add_family_member]
+other = "Прихожане могут из дома добавить нового члена семьи."
+
+[shots_cap_people_self_register_portal_member]
+other = "Новые семьи могут зарегистрироваться сами, а сотрудники сначала проверяют каждую регистрацию."
+
+[shots_cap_vid_family_profile_tour]
+other = "Посмотрите, как собирается страница семьи, деталь за деталью."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "Посмотрите, как ребёнка отмечают на входе и выходе на киоске."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "Посмотрите, как шаг за шагом собирается команда воскресного богослужения."
+
+[shots_cap_vid_find_person_by_name]
+other = "Найдите человека по имени за секунды."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "Быстро введите партию пожертвований, одно за другим."
+
+[shots_cap_vid_group_message_from_cart]
+other = "Отправьте сообщение всей группе сразу."
+
 # Blog index pagination and topics (#251 layer 6).
 
 [blog_topics_heading]
@@ -1532,3 +1615,84 @@ other = "Более новые записи"
 
 [blog_older]
 other = "Более ранние записи"
+
+[shots_group_pastor]
+other = "Пасторы и священники"
+
+[shots_group_office]
+other = "Церковный офис"
+
+[shots_group_members]
+other = "Прихожане"
+
+[shots_group_pastor_lead]
+other = "Знайте своих людей: кто новый, кто перестал приходить и кого навестить."
+
+[shots_group_office_lead]
+other = "Справочники, сообщения и календарь без бумажной волокиты."
+
+[shots_group_sunday_lead]
+other = "Отмечайте детей, встречайте гостей и смотрите, кто служит."
+
+[shots_group_money_lead]
+other = "Вносите пожертвования один раз и получайте отчёты по фондам и обещаниям."
+
+[shots_group_members_lead]
+other = "Семьи входят из дома и сами обновляют свои данные."
+
+[shots_cap_person_confession_fields_in_editor]
+other = "Добавляйте поля своей традиции, например дату последней исповеди."
+
+[shots_cap_person_inactive_profile]
+other = "Сохраняйте историю тех, кто переехал или перестал приходить."
+
+[shots_cap_email_composer_form]
+other = "Пишите семье или целой группе с одного экрана."
+
+[shots_cap_events_calendar_overview]
+other = "Богослужения, встречи и группы в одном календаре."
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "Сразу видно, какие воскресные служения ещё не заняты."
+
+[shots_cap_finance_deposit_entry]
+other = "Быстро вносите пожертвования, по одному депозиту."
+
+[shots_cap_portal_member_home]
+other = "Простая главная страница для прихожан на любом телефоне."
+
+[shots_cap_portal_member_family]
+other = "Прихожане сами проверяют данные своей семьи."
+
+[shots_cap_volunteer_portal_schedule]
+other = "Волонтёры видят, когда они служат."
+
+[shots_cap_portal_member_calendar]
+other = "Церковный календарь для прихожан."
+
+[shots_cap_vid_find_neighbors_search]
+other = "Планируйте посещения семей, живущих рядом."
+
+[shots_cap_vid_register_first_time_visitor]
+other = "Встретьте гостя, пришедшего впервые."
+
+[shots_cap_vid_portal_member_update_address]
+other = "Прихожанин обновляет адрес семьи."
+
+[shots_back_top]
+other = "Наверх"
+
+[shots_close]
+other = "Закрыть"
+
+[shots_checkin_text]
+other = "Изображения киоска в этой галерее показывают одно воскресное утро от начала до конца."
+
+[shots_checkin_link]
+other = "Регистрация шаг за шагом (на английском)"
+
+[shots_workflows_text]
+other = "Хотите увидеть работу в действии, а не просто листать экраны?"
+
+[shots_workflows_link]
+other = "Смотреть рабочие процессы (на английском)"

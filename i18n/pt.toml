@@ -1442,7 +1442,7 @@ other = "O que as igrejas realizam com o ChurchCRM"
 other = "Veja o ChurchCRM em todas as telas"
 
 [shots_lead]
-other = "Capturas de tela reais de uma instalação do ChurchCRM com dados de demonstração — não são maquetes. Alterne entre computador, tablet, celular ou vídeos para ver como cada tela se adapta e como os recursos funcionam."
+other = "Escolha quem você é e veja as telas que usaria, no computador, tablet ou celular. Dados de exemplo."
 
 [shots_device_desktop]
 other = "Computador"
@@ -1522,6 +1522,89 @@ other = "Instalação"
 [support_security_desc]
 other = "Comunique vulnerabilidades em privado pelo GitHub Security Advisories"
 
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_sunday]
+other = "Ajudantes de domingo"
+
+[shots_group_money]
+other = "Tesoureiros"
+
+[shots_archive_summary]
+other = "Mais telas"
+
+[shots_archive_intro]
+other = "O restante da versão atual, agrupado por área."
+
+[shots_demo_repeat_text]
+other = "Ler sobre o programa tem limite. A demonstração ao vivo cria uma cópia particular do ChurchCRM só para você, com famílias de exemplo já cadastradas."
+
+[shots_cap_dashboard_people]
+other = "Veja toda a sua igreja de relance: pessoas novas, aniversários e quem precisa de uma visita."
+
+[shots_cap_people_directory_list]
+other = "Encontre qualquer pessoa em segundos e imprima um diretório ou etiquetas de correspondência."
+
+[shots_cap_people_family_overview]
+other = "Uma família inteira em uma página: contato, doações e histórico juntos."
+
+[shots_cap_people_photo_gallery]
+other = "Um diretório com fotos que ajuda todos a ligar nomes a rostos."
+
+[shots_cap_people_map_find_neighbors]
+other = "Veja as famílias em um mapa e encontre as que moram perto umas das outras."
+
+[shots_cap_dashboard_sundayschool]
+other = "Classes da escola dominical, professores e presença em um só lugar."
+
+[shots_cap_events_attendance_overview]
+other = "Registre a entrada e a saída das crianças com segurança e veja quem esteve presente."
+
+[shots_cap_kiosk_guest_form]
+other = "Visitantes que chegam sem cadastro podem se registrar sozinhos no quiosque."
+
+[shots_cap_dashboard_events]
+other = "Todos os eventos em um só calendário, dos cultos de domingo aos pequenos grupos."
+
+[shots_cap_dashboard_finance]
+other = "Totais e tendências de doações, sem planilha."
+
+[shots_cap_finance_deposit_reports]
+other = "Confira cada depósito antes de o dinheiro ir ao banco."
+
+[shots_cap_finance_pledge_report]
+other = "Compromissos e fundos lado a lado, para você sempre saber como estão as coisas."
+
+[shots_cap_portal_sign_in]
+other = "Os membros entram de casa com um código enviado ao e-mail deles."
+
+[shots_cap_portal_sign_in_code]
+other = "Um código curto por e-mail mantém o acesso dos membros simples e seguro."
+
+[shots_cap_portal_member_add_family_member]
+other = "Os membros podem adicionar um novo integrante da família de casa."
+
+[shots_cap_people_self_register_portal_member]
+other = "Famílias novas podem se cadastrar sozinhas, e a equipe confere cada cadastro antes."
+
+[shots_cap_vid_family_profile_tour]
+other = "Veja a página de uma família se montar, detalhe por detalhe."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "Veja a entrada e a saída de uma criança no quiosque."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "Veja a equipe de um culto de domingo sendo montada, passo a passo."
+
+[shots_cap_vid_find_person_by_name]
+other = "Encontre uma pessoa pelo nome em segundos."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "Lance um lote de doações rapidamente, uma após a outra."
+
+[shots_cap_vid_group_message_from_cart]
+other = "Envie uma mensagem para um grupo inteiro de uma vez."
+
 # Blog index pagination and topics (#251 layer 6).
 
 [blog_topics_heading]
@@ -1532,3 +1615,84 @@ other = "Postagens mais recentes"
 
 [blog_older]
 other = "Postagens mais antigas"
+
+[shots_group_pastor]
+other = "Pastores e padres"
+
+[shots_group_office]
+other = "Secretaria da igreja"
+
+[shots_group_members]
+other = "Membros"
+
+[shots_group_pastor_lead]
+other = "Conheça o seu povo: quem chegou, quem se afastou e quem visitar."
+
+[shots_group_office_lead]
+other = "Diretórios, mensagens e calendário, sem papelada."
+
+[shots_group_sunday_lead]
+other = "Faça o check-in das crianças, receba visitantes e veja quem está servindo."
+
+[shots_group_money_lead]
+other = "Registre as ofertas uma vez e gere relatórios de fundos e compromissos."
+
+[shots_group_members_lead]
+other = "As famílias entram de casa para manter os próprios dados atualizados."
+
+[shots_cap_person_confession_fields_in_editor]
+other = "Adicione os campos que sua tradição precisa, como a última confissão."
+
+[shots_cap_person_inactive_profile]
+other = "Guarde o histórico de quem se mudou ou deixou de vir."
+
+[shots_cap_email_composer_form]
+other = "Escreva para uma família ou um grupo inteiro em uma só tela."
+
+[shots_cap_events_calendar_overview]
+other = "Cultos, reuniões e grupos em um só calendário."
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "Veja num relance quais funções de domingo ainda precisam de alguém."
+
+[shots_cap_finance_deposit_entry]
+other = "Lance a oferta rapidamente, um depósito de cada vez."
+
+[shots_cap_portal_member_home]
+other = "Uma página inicial simples para os membros, em qualquer celular."
+
+[shots_cap_portal_member_family]
+other = "Os membros conferem os dados da própria família."
+
+[shots_cap_volunteer_portal_schedule]
+other = "Os voluntários veem quando vão servir."
+
+[shots_cap_portal_member_calendar]
+other = "O calendário da igreja, à disposição dos membros."
+
+[shots_cap_vid_find_neighbors_search]
+other = "Planeje visitas a famílias que moram perto."
+
+[shots_cap_vid_register_first_time_visitor]
+other = "Receba quem visita pela primeira vez."
+
+[shots_cap_vid_portal_member_update_address]
+other = "Um membro atualiza o endereço da família."
+
+[shots_back_top]
+other = "Voltar ao topo"
+
+[shots_close]
+other = "Fechar"
+
+[shots_checkin_text]
+other = "As imagens do quiosque nesta galeria mostram uma manhã de domingo, do começo ao fim."
+
+[shots_checkin_link]
+other = "Veja o check-in passo a passo (em inglês)"
+
+[shots_workflows_text]
+other = "Prefere ver o trabalho sendo feito a navegar pelas telas?"
+
+[shots_workflows_link]
+other = "Assistir aos fluxos de trabalho (em inglês)"

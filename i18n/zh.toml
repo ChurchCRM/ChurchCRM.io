@@ -1442,7 +1442,7 @@ other = "教会用 ChurchCRM 完成的事情"
 other = "在每一种屏幕上查看 ChurchCRM"
 
 [shots_lead]
-other = "这些是加载了演示数据的真实 ChurchCRM 安装截图，而非设计稿。切换桌面、平板、手机或视频，了解每个页面如何自适应以及功能如何运作。"
+other = "选择您的身份，查看您会用到的界面：电脑、平板或手机。均为示例数据。"
 
 [shots_device_desktop]
 other = "桌面"
@@ -1522,6 +1522,89 @@ other = "安装设置"
 [support_security_desc]
 other = "通过 GitHub Security Advisories 私下报告漏洞"
 
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_sunday]
+other = "主日同工"
+
+[shots_group_money]
+other = "财务同工"
+
+[shots_archive_summary]
+other = "更多界面"
+
+[shots_archive_intro]
+other = "当前版本的其他界面，按类别分组。"
+
+[shots_demo_repeat_text]
+other = "光看介绍还不够。在线演示会为您创建一份专属的 ChurchCRM 副本，里面已经有示例家庭。"
+
+[shots_cap_dashboard_people]
+other = "一眼看到全教会：新朋友、生日，以及谁需要探访。"
+
+[shots_cap_people_directory_list]
+other = "几秒钟找到任何人，然后打印通讯录或邮寄标签。"
+
+[shots_cap_people_family_overview]
+other = "一个家庭在一页上：联系方式、奉献和历史记录都在一处。"
+
+[shots_cap_people_photo_gallery]
+other = "带照片的通讯录，帮助大家把名字和面孔对上。"
+
+[shots_cap_people_map_find_neighbors]
+other = "在地图上查看家庭，找到住得近的家庭。"
+
+[shots_cap_dashboard_sundayschool]
+other = "主日学班级、教师和出勤集中在一处。"
+
+[shots_cap_events_attendance_overview]
+other = "安全地为儿童签到和签退，并查看谁来过。"
+
+[shots_cap_kiosk_guest_form]
+other = "未登记的访客可以在自助机上自行登记。"
+
+[shots_cap_dashboard_events]
+other = "所有活动都在一个日历上，从主日崇拜到小组聚会。"
+
+[shots_cap_dashboard_finance]
+other = "奉献总额和趋势，不用电子表格。"
+
+[shots_cap_finance_deposit_reports]
+other = "在款项存入银行之前，逐一核对每笔存款。"
+
+[shots_cap_finance_pledge_report]
+other = "认捐和基金并排显示，让您随时清楚状况。"
+
+[shots_cap_portal_sign_in]
+other = "会友在家用发送到邮箱的验证码登录。"
+
+[shots_cap_portal_sign_in_code]
+other = "通过电子邮件发送的短验证码，让会友登录既简单又安全。"
+
+[shots_cap_portal_member_add_family_member]
+other = "会友可以在家添加新的家庭成员。"
+
+[shots_cap_people_self_register_portal_member]
+other = "新家庭可以自行登记，工作人员会先审核每一份登记。"
+
+[shots_cap_vid_family_profile_tour]
+other = "观看一个家庭页面如何一步步建立起来。"
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "观看儿童在自助机签到和签退。"
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "观看主日崇拜的服事团队如何一步步安排。"
+
+[shots_cap_vid_find_person_by_name]
+other = "几秒钟按姓名找到一个人。"
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "快速录入一批奉献，一笔接一笔。"
+
+[shots_cap_vid_group_message_from_cart]
+other = "一次向整个小组发送消息。"
+
 # Blog index pagination and topics (#251 layer 6).
 
 [blog_topics_heading]
@@ -1532,3 +1615,84 @@ other = "较新的文章"
 
 [blog_older]
 other = "较早的文章"
+
+[shots_group_pastor]
+other = "牧师与神父"
+
+[shots_group_office]
+other = "教会办公室"
+
+[shots_group_members]
+other = "会友"
+
+[shots_group_pastor_lead]
+other = "了解您的会众：谁是新朋友、谁很久没来、该探访谁。"
+
+[shots_group_office_lead]
+other = "通讯录、消息和日历，告别纸质表格。"
+
+[shots_group_sunday_lead]
+other = "为儿童签到、接待来宾，查看今天谁在服事。"
+
+[shots_group_money_lead]
+other = "奉献只需录入一次，即可生成基金和认捐报告。"
+
+[shots_group_members_lead]
+other = "各家庭在家登录，自行更新资料。"
+
+[shots_cap_person_confession_fields_in_editor]
+other = "按您的传统添加字段，例如最近一次告解。"
+
+[shots_cap_person_inactive_profile]
+other = "搬走或不再聚会的人，记录依然保留。"
+
+[shots_cap_email_composer_form]
+other = "在同一个界面给一个家庭或整个小组写信。"
+
+[shots_cap_events_calendar_overview]
+other = "聚会、会议和小组都在一个日历上。"
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "一眼看出主日哪些岗位还缺人。"
+
+[shots_cap_finance_deposit_entry]
+other = "按存款单逐笔快速录入奉献。"
+
+[shots_cap_portal_member_home]
+other = "为会友准备的简洁首页，任何手机都能用。"
+
+[shots_cap_portal_member_family]
+other = "会友可以自己核对家庭资料。"
+
+[shots_cap_volunteer_portal_schedule]
+other = "义工可以查看自己的服事时间。"
+
+[shots_cap_portal_member_calendar]
+other = "会友随时查看教会日历。"
+
+[shots_cap_vid_find_neighbors_search]
+other = "为住得近的家庭安排探访。"
+
+[shots_cap_vid_register_first_time_visitor]
+other = "接待第一次来访的朋友。"
+
+[shots_cap_vid_portal_member_update_address]
+other = "会友更新家庭地址。"
+
+[shots_back_top]
+other = "返回顶部"
+
+[shots_close]
+other = "关闭"
+
+[shots_checkin_text]
+other = "本图库中的自助机画面记录了一个主日早晨的完整过程。"
+
+[shots_checkin_link]
+other = "逐步了解签到流程（英文）"
+
+[shots_workflows_text]
+other = "比起浏览界面，更想看实际操作？"
+
+[shots_workflows_link]
+other = "观看工作流程（英文）"

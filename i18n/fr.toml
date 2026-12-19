@@ -1442,7 +1442,7 @@ other = "Ce que les églises accomplissent avec ChurchCRM"
 other = "Découvrez ChurchCRM sur tous les écrans"
 
 [shots_lead]
-other = "De vraies captures d'écran d'une installation ChurchCRM avec des données de démonstration — pas des maquettes. Passez de l'ordinateur à la tablette, au téléphone ou aux vidéos pour voir comment chaque écran s'adapte et comment fonctionnent les fonctionnalités."
+other = "Choisissez votre rôle pour voir vos écrans, sur ordinateur, tablette ou téléphone. Données fictives."
 
 [shots_device_desktop]
 other = "Ordinateur"
@@ -1522,6 +1522,89 @@ other = "Installation"
 [support_security_desc]
 other = "Signaler les vulnérabilités en privé via GitHub Security Advisories"
 
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_sunday]
+other = "Bénévoles du dimanche"
+
+[shots_group_money]
+other = "Trésoriers"
+
+[shots_archive_summary]
+other = "Autres écrans"
+
+[shots_archive_intro]
+other = "Le reste de la version actuelle, classé par domaine."
+
+[shots_demo_repeat_text]
+other = "Lire des explications a ses limites. La démo en direct crée une copie privée de ChurchCRM rien que pour vous, avec des familles d'exemple déjà saisies."
+
+[shots_cap_dashboard_people]
+other = "Toute votre église en un coup d'œil : les nouvelles personnes, les anniversaires et qui a besoin d'une visite."
+
+[shots_cap_people_directory_list]
+other = "Trouvez n'importe qui en quelques secondes, puis imprimez un annuaire ou des étiquettes d'envoi."
+
+[shots_cap_people_family_overview]
+other = "Toute une famille sur une page : coordonnées, dons et historique réunis."
+
+[shots_cap_people_photo_gallery]
+other = "Un annuaire photo qui aide chacun à mettre un nom sur un visage."
+
+[shots_cap_people_map_find_neighbors]
+other = "Voyez les familles sur une carte et trouvez celles qui habitent près les unes des autres."
+
+[shots_cap_dashboard_sundayschool]
+other = "Classes d'école du dimanche, enseignants et présence au même endroit."
+
+[shots_cap_events_attendance_overview]
+other = "Enregistrez l'arrivée et le départ des enfants en sécurité, et voyez qui était là."
+
+[shots_cap_kiosk_guest_form]
+other = "Les visiteurs qui arrivent sans inscription peuvent s'enregistrer eux-mêmes à la borne."
+
+[shots_cap_dashboard_events]
+other = "Tous les événements dans un seul calendrier, des cultes du dimanche aux petits groupes."
+
+[shots_cap_dashboard_finance]
+other = "Totaux et tendances des dons, sans tableur."
+
+[shots_cap_finance_deposit_reports]
+other = "Vérifiez chaque dépôt avant que l'argent parte à la banque."
+
+[shots_cap_finance_pledge_report]
+other = "Engagements et fonds côte à côte, pour toujours savoir où vous en êtes."
+
+[shots_cap_portal_sign_in]
+other = "Les membres se connectent depuis chez eux avec un code envoyé à leur adresse e-mail."
+
+[shots_cap_portal_sign_in_code]
+other = "Un code court par e-mail garde la connexion des membres simple et sûre."
+
+[shots_cap_portal_member_add_family_member]
+other = "Les membres peuvent ajouter un nouveau membre de leur famille depuis chez eux."
+
+[shots_cap_people_self_register_portal_member]
+other = "Les nouvelles familles peuvent s'inscrire elles-mêmes, et l'équipe vérifie chaque inscription d'abord."
+
+[shots_cap_vid_family_profile_tour]
+other = "Regardez la page d'une famille se construire, détail par détail."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "Voyez un enfant enregistré à l'arrivée et au départ à la borne."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "Voyez l'équipe d'un culte du dimanche se constituer, étape par étape."
+
+[shots_cap_vid_find_person_by_name]
+other = "Trouvez une personne par son nom en quelques secondes."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "Saisissez un lot de dons rapidement, l'un après l'autre."
+
+[shots_cap_vid_group_message_from_cart]
+other = "Envoyez un message à tout un groupe en une fois."
+
 # Blog index pagination and topics (#251 layer 6).
 
 [blog_topics_heading]
@@ -1532,3 +1615,84 @@ other = "Articles plus récents"
 
 [blog_older]
 other = "Articles plus anciens"
+
+[shots_group_pastor]
+other = "Pasteurs et prêtres"
+
+[shots_group_office]
+other = "Secrétariat"
+
+[shots_group_members]
+other = "Membres"
+
+[shots_group_pastor_lead]
+other = "Connaissez les vôtres : qui est nouveau, qui s’est éloigné et qui visiter."
+
+[shots_group_office_lead]
+other = "Annuaires, messages et calendrier, sans paperasse."
+
+[shots_group_sunday_lead]
+other = "Enregistrez les enfants, accueillez les visiteurs et voyez qui sert."
+
+[shots_group_money_lead]
+other = "Saisissez les dons une fois, puis suivez fonds et promesses."
+
+[shots_group_members_lead]
+other = "Les familles se connectent de chez elles pour tenir leurs informations à jour."
+
+[shots_cap_person_confession_fields_in_editor]
+other = "Ajoutez les champs propres à votre tradition, comme la dernière confession."
+
+[shots_cap_person_inactive_profile]
+other = "Gardez l’historique de ceux qui ont déménagé ou ne viennent plus."
+
+[shots_cap_email_composer_form]
+other = "Écrivez à une famille ou à tout un groupe depuis un seul écran."
+
+[shots_cap_events_calendar_overview]
+other = "Offices, réunions et groupes sur un seul calendrier."
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "Voyez d’un coup d’œil les rôles du dimanche à pourvoir."
+
+[shots_cap_finance_deposit_entry]
+other = "Saisissez rapidement l’offrande, dépôt par dépôt."
+
+[shots_cap_portal_member_home]
+other = "Une page d’accueil simple pour les membres, sur tout téléphone."
+
+[shots_cap_portal_member_family]
+other = "Les membres vérifient eux-mêmes les informations de leur famille."
+
+[shots_cap_volunteer_portal_schedule]
+other = "Les bénévoles voient quand ils servent."
+
+[shots_cap_portal_member_calendar]
+other = "Le calendrier de l’église, à portée des membres."
+
+[shots_cap_vid_find_neighbors_search]
+other = "Préparez des visites aux familles voisines."
+
+[shots_cap_vid_register_first_time_visitor]
+other = "Accueillez un nouveau visiteur."
+
+[shots_cap_vid_portal_member_update_address]
+other = "Un membre met à jour l’adresse de la famille."
+
+[shots_back_top]
+other = "Retour en haut"
+
+[shots_close]
+other = "Fermer"
+
+[shots_checkin_text]
+other = "Les images de la borne dans cette galerie montrent un dimanche matin, du début à la fin."
+
+[shots_checkin_link]
+other = "Suivre l’enregistrement étape par étape (en anglais)"
+
+[shots_workflows_text]
+other = "Vous préférez voir le travail se faire plutôt que parcourir les écrans ?"
+
+[shots_workflows_link]
+other = "Voir les parcours en vidéo (en anglais)"

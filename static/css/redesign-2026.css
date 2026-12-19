@@ -689,3 +689,41 @@ body.ed .blog-content th { font-family: var(--font-ui); font-size: 15px; line-he
     margin-top: 0.5rem;
     font-size: 0.9rem;
 }
+
+/* Screenshots page: sticky "who are you" bar, large lead capture, in-page zoom */
+.ed-shot-bar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid rgba(21, 25, 30, 0.1); }
+.ed-shot-bar-inner { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding-block: 8px; }
+.ed-shot-nav { display: flex; gap: 20px; overflow-x: auto; white-space: nowrap; max-width: 100%; }
+body.ed .ed-shot-nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--ink); }
+.ed-shot-section { scroll-margin-top: 140px; }
+.ed-shot-card--lead { grid-column: 1 / -1; max-width: 960px; }
+.ed-shot-grid--compact { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.ed-shot-dialog { position: fixed; inset: 0; margin: auto; width: fit-content; height: fit-content; border: 0; padding: 0; border-radius: 12px; overflow: visible; background: var(--paper); max-width: 86vw; max-height: 80vh; cursor: zoom-out; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); }
+.ed-shot-dialog img { display: block; max-width: 86vw; max-height: 80vh; border-radius: 12px; }
+.ed-shot-close { position: absolute; top: -18px; right: -18px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #fff; color: #15191E; font-size: 28px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35); }
+.ed-shot-dialog::backdrop { background: rgba(21, 25, 30, 0.7); }
+@media (max-width: 575px) {
+  .ed-shot-bar .ed-device-toggle { flex-wrap: nowrap; max-width: 100%; }
+  .ed-shot-bar .ed-device-toggle-btn { padding: 8px 10px; font-size: 14px; min-width: 0; }
+}
+/* Below the site header. On narrow screens the device row slides under the header and only the section links stay. */
+.ed-shot-bar { top: 68px; }
+@media (max-width: 991px) {
+  .ed-shot-bar { top: -5px; }
+  .ed-shot-bar-inner { flex-direction: column-reverse; align-items: flex-start; }
+  .ed-shot-section { scroll-margin-top: 130px; }
+}
+/* Phone and tablet captures stay near their real size instead of filling a desktop-wide card. */
+body[data-shot-device="mobile"] .ed-shot-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); align-items: start; }
+body[data-shot-device="mobile"] .ed-shot-card { grid-column: auto; width: 100%; max-width: 300px; justify-self: center; }
+body[data-shot-device="tablet"] .ed-shot-grid { align-items: start; }
+body[data-shot-device="tablet"] .ed-shot-card { grid-column: auto; width: 100%; max-width: 480px; justify-self: center; }
+/* Recordings are desktop only. */
+body[data-shot-device="tablet"] .ed-shot-card[data-item-type="video"],
+body[data-shot-device="mobile"] .ed-shot-card[data-item-type="video"] { display: none; }
+body[data-shot-device="tablet"] .ed-shot-cat:not(:has([data-item-type="screenshot"])),
+body[data-shot-device="mobile"] .ed-shot-cat:not(:has([data-item-type="screenshot"])) { display: none; }
+.ed-shot-top { position: fixed; right: 22px; bottom: 84px; z-index: 1030; width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--primary-2026); color: var(--paper); font-size: 22px; cursor: pointer; }
+.ed-shot-top[hidden] { display: none; }
+/* Smooth scrolling over this long page stops short of the section, so jump. */
+:root:has(.ed-shot-bar) { scroll-behavior: auto; }

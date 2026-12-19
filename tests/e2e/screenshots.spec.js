@@ -108,15 +108,51 @@ test.describe('/screenshots/ (English)', () => {
     const tablet = await firstVisibleImage(page);
     expect(tablet.src).toContain('/en/tablet/');
     expect([tablet.w, tablet.h]).toEqual(['1024', '768']);
+    expect((await page.locator('.ed-shot-card--lead[data-locale="en"] img').first().boundingBox()).width).toBeLessThanOrEqual(480);
     await page.click('[data-device="mobile"]');
     const mobile = await firstVisibleImage(page);
+    // recordings are desktop only
+    await expect(page.locator('.ed-shot-card[data-item-type="video"]').first()).toBeHidden();
     expect(mobile.src).toContain('/en/mobile/');
     expect([mobile.w, mobile.h]).toEqual(['430', '932']);
+    // phone captures are never stretched past phone size
+    expect((await page.locator('.ed-shot-card--lead[data-locale="en"] img').first().boundingBox()).width).toBeLessThanOrEqual(430);
+  });
+
+  test('every visitor link has a section, and clicking a capture enlarges it in place', async ({ page }) => {
+    await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
+    for (const a of await page.locator('.ed-shot-nav a').all()) {
+      await expect(page.locator(`section${await a.getAttribute('href')}`)).toHaveCount(1);
+    }
+    await page.locator('.ed-shot-link').first().click();
+    await expect(page.locator('dialog.ed-shot-dialog')).toBeVisible();
+    await expect.poll(async () => {
+      const box = await page.locator('dialog.ed-shot-dialog').boundingBox();
+      return Math.abs(box.x + box.width / 2 - page.viewportSize().width / 2) < 20 && box.y > 0;
+    }).toBe(true);
+    await page.click('.ed-shot-close');
+    await expect(page.locator('dialog.ed-shot-dialog')).toBeHidden();
+    expect(new URL(page.url()).pathname).toBe('/screenshots/');
+  });
+
+  test('a section link shows its heading below the bar, and back to top returns', { tag: '@responsive' }, async ({ page }) => {
+    await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
+    const top = page.locator('.ed-shot-top');
+    await expect(top).toBeHidden();
+    await page.click('.ed-shot-nav a[href="#money"]');
+    await expect.poll(async () => {
+      const bar = await page.locator('.ed-shot-bar').boundingBox();
+      const h = await page.locator('#money h2').boundingBox();
+      return h.y >= bar.y + bar.height && h.y < page.viewportSize().height / 2;
+    }).toBe(true);
+    await top.click();
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
   });
 
   test('videos play from the CDN', { tag: '@responsive' }, async ({ page }) => {
+    // Videos are not a device toggle: they sit with the visitor they help.
     await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
-    await page.click('[data-device="videos"]');
+    expect(await page.locator('[data-device="videos"]').count()).toBe(0);
     const sources = await page.$$eval('.ed-shot-card[data-item-type="video"] source', (s) => s.map((x) => x.getAttribute('src')));
     expect(sources.length).toBeGreaterThan(0);
     for (const s of sources) expect(s).toMatch(/^https:\/\/cdn\.churchcrm\.io\/videos\/.+\.webm$/);

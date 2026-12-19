@@ -1442,7 +1442,7 @@ other = "ما تحققه الكنائس باستخدام ChurchCRM"
 other = "شاهد ChurchCRM على كل شاشة"
 
 [shots_lead]
-other = "لقطات شاشة حقيقية من تثبيت ChurchCRM يعمل ببيانات تجريبية — وليست تصاميم أولية. بدّل بين سطح المكتب والجهاز اللوحي والهاتف أو مقاطع الفيديو لترى كيف تتكيّف كل شاشة وكيف تعمل الميزات."
+other = "اختر دورك لترى الشاشات التي ستستخدمها على الكمبيوتر أو الجهاز اللوحي أو الهاتف. بيانات تجريبية."
 
 [shots_device_desktop]
 other = "سطح المكتب"
@@ -1522,6 +1522,89 @@ other = "الإعداد"
 [support_security_desc]
 other = "أبلغ عن الثغرات بشكل خاص عبر GitHub Security Advisories"
 
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_sunday]
+other = "خدام يوم الأحد"
+
+[shots_group_money]
+other = "أمناء الصندوق"
+
+[shots_archive_summary]
+other = "شاشات أخرى"
+
+[shots_archive_intro]
+other = "بقية شاشات الإصدار الحالي، مجمّعة حسب القسم."
+
+[shots_demo_repeat_text]
+other = "القراءة عن البرنامج لها حدود. العرض التجريبي المباشر ينشئ نسخة خاصة من ChurchCRM لك وحدك، وفيها عائلات نموذجية جاهزة."
+
+[shots_cap_dashboard_people]
+other = "ترى كنيستك كلها في لمحة واحدة: الأشخاص الجدد، وأعياد الميلاد، ومن يحتاج إلى زيارة."
+
+[shots_cap_people_directory_list]
+other = "ابحث عن أي شخص في ثوانٍ، ثم اطبع دليلًا أو ملصقات بريدية."
+
+[shots_cap_people_family_overview]
+other = "عائلة كاملة في صفحة واحدة: بيانات الاتصال والعطاء والسجل معًا."
+
+[shots_cap_people_photo_gallery]
+other = "دليل بالصور يساعد الجميع على ربط الأسماء بالوجوه."
+
+[shots_cap_people_map_find_neighbors]
+other = "شاهد العائلات على خريطة وابحث عن العائلات التي تسكن قرب بعضها."
+
+[shots_cap_dashboard_sundayschool]
+other = "فصول مدارس الأحد والمعلمون والحضور في مكان واحد."
+
+[shots_cap_events_attendance_overview]
+other = "سجّل دخول الأطفال وخروجهم بأمان واعرف من كان حاضرًا."
+
+[shots_cap_kiosk_guest_form]
+other = "يمكن للضيوف الذين يصلون دون تسجيل أن يسجلوا أنفسهم عند الكشك."
+
+[shots_cap_dashboard_events]
+other = "كل الفعاليات في تقويم واحد، من خدمات الأحد إلى المجموعات الصغيرة."
+
+[shots_cap_dashboard_finance]
+other = "مجاميع العطاء واتجاهاته، دون جداول بيانات."
+
+[shots_cap_finance_deposit_reports]
+other = "راجع كل إيداع قبل أن يذهب المال إلى البنك."
+
+[shots_cap_finance_pledge_report]
+other = "التعهدات والصناديق جنبًا إلى جنب، لتعرف دائمًا أين تقف الأمور."
+
+[shots_cap_portal_sign_in]
+other = "يسجل الأعضاء الدخول من المنزل برمز يُرسل إلى بريدهم الإلكتروني."
+
+[shots_cap_portal_sign_in_code]
+other = "رمز قصير عبر البريد الإلكتروني يجعل تسجيل دخول الأعضاء بسيطًا وآمنًا."
+
+[shots_cap_portal_member_add_family_member]
+other = "يمكن للأعضاء إضافة فرد جديد إلى العائلة من المنزل."
+
+[shots_cap_people_self_register_portal_member]
+other = "يمكن للعائلات الجديدة تسجيل نفسها، ويراجع الفريق كل تسجيل أولًا."
+
+[shots_cap_vid_family_profile_tour]
+other = "شاهد صفحة عائلة تتجمع، تفصيلًا بعد تفصيل."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "شاهد تسجيل دخول طفل وخروجه عند الكشك."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "شاهد كيف يُبنى فريق خدمة الأحد، خطوة بخطوة."
+
+[shots_cap_vid_find_person_by_name]
+other = "ابحث عن شخص بالاسم في ثوانٍ."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "أدخل دفعة من العطاءات بسرعة، واحدة تلو الأخرى."
+
+[shots_cap_vid_group_message_from_cart]
+other = "أرسل رسالة إلى مجموعة كاملة دفعة واحدة."
+
 # Blog index pagination and topics (#251 layer 6).
 
 [blog_topics_heading]
@@ -1532,3 +1615,84 @@ other = "المقالات الأحدث"
 
 [blog_older]
 other = "المقالات الأقدم"
+
+[shots_group_pastor]
+other = "القساوسة والكهنة"
+
+[shots_group_office]
+other = "مكتب الكنيسة"
+
+[shots_group_members]
+other = "الأعضاء"
+
+[shots_group_pastor_lead]
+other = "اعرف شعبك: من الجديد، ومن ابتعد، ومن يحتاج إلى زيارة."
+
+[shots_group_office_lead]
+other = "الأدلة والرسائل والتقويم دون أوراق."
+
+[shots_group_sunday_lead]
+other = "سجّل حضور الأطفال، ورحّب بالضيوف، واعرف من يخدم."
+
+[shots_group_money_lead]
+other = "سجّل العطايا مرة واحدة، ثم استخرج تقارير الصناديق والتعهدات."
+
+[shots_group_members_lead]
+other = "تسجّل العائلات الدخول من المنزل لتحديث بياناتها."
+
+[shots_cap_person_confession_fields_in_editor]
+other = "أضف الحقول التي تحتاجها كنيستك، مثل تاريخ آخر اعتراف."
+
+[shots_cap_person_inactive_profile]
+other = "احتفظ بسجل من انتقل أو توقف عن الحضور."
+
+[shots_cap_email_composer_form]
+other = "راسل عائلة أو مجموعة كاملة من شاشة واحدة."
+
+[shots_cap_events_calendar_overview]
+other = "الخدمات والاجتماعات والمجموعات في تقويم واحد."
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "اعرف بنظرة أي خدمات الأحد ما زالت تحتاج إلى من يتولاها."
+
+[shots_cap_finance_deposit_entry]
+other = "أدخل العطاء بسرعة، إيداعًا بعد آخر."
+
+[shots_cap_portal_member_home]
+other = "صفحة رئيسية بسيطة للأعضاء على أي هاتف."
+
+[shots_cap_portal_member_family]
+other = "يراجع الأعضاء بيانات عائلاتهم بأنفسهم."
+
+[shots_cap_volunteer_portal_schedule]
+other = "يرى الخدام مواعيد خدمتهم."
+
+[shots_cap_portal_member_calendar]
+other = "تقويم الكنيسة في متناول الأعضاء."
+
+[shots_cap_vid_find_neighbors_search]
+other = "خطّط لزيارة العائلات المتجاورة."
+
+[shots_cap_vid_register_first_time_visitor]
+other = "رحّب بزائر لأول مرة."
+
+[shots_cap_vid_portal_member_update_address]
+other = "عضو يحدّث عنوان العائلة."
+
+[shots_back_top]
+other = "العودة إلى الأعلى"
+
+[shots_close]
+other = "إغلاق"
+
+[shots_checkin_text]
+other = "تعرض صور الكشك في هذا المعرض صباح أحد واحد من بدايته إلى نهايته."
+
+[shots_checkin_link]
+other = "تابع تسجيل الحضور خطوة بخطوة (بالإنجليزية)"
+
+[shots_workflows_text]
+other = "هل تفضّل مشاهدة العمل على تصفّح الشاشات؟"
+
+[shots_workflows_link]
+other = "شاهد سير العمل (بالإنجليزية)"
