@@ -549,38 +549,35 @@ other = "ChurchCRM 仪表盘，安装完成后的主屏幕"
 other = "软件是免费的，托管费用另计。"
 
 [install_cost_note]
-other = "ChurchCRM 没有许可费用，也不需要订阅。不过您仍需要一个运行环境，因此可能需要向主机提供商支付服务器、域名和备份的费用。成本和工作量取决于您下面选择的方式。"
+other = "ChurchCRM 不收取许可费或订阅费。您可能需要向托管服务商支付服务器、域名和备份费用。成本和所需工作取决于您选择的托管方式。"
 
 [install_approaches_title]
 other = "选择安装方式"
 
-[install_lane_cpanel]
-other = "cPanel"
+[install_lane_automatic]
+other = "无需在向导中配置数据库"
 
-[install_lane_cpanel_who]
-other = "适合大多数教会的选择。如果您教会的网站已经运行在带 cPanel 的主机上，这是最短的路径。"
+[install_lane_automatic_who]
+other = "这些方式会在您打开 ChurchCRM 前连接数据库。"
 
-[install_lane_docker]
-other = "Docker"
-
-[install_lane_docker_who]
-other = "适合拥有 VPS 或有熟悉容器的志愿者的教会，也适合希望把托管交给别人处理的人。"
+[install_pikapods_cta]
+other = "访问 PikaPods"
 
 [install_lane_manual]
-other = "完全手动"
+other = "手动配置数据库"
 
 [install_lane_manual_who]
-other = "适合有 IT 协助、直接管理服务器并希望完全掌控的教会，没有控制面板，也没有容器居中。"
+other = "这些方式需要创建数据库，并在安装向导中连接数据库。"
 
 [install_pikapods_disclosure]
-other = "坦诚说明：PikaPods 会将其 ChurchCRM 客户所付款项的一部分分享给 ChurchCRM 项目，不会向您收取额外费用。这是运行 ChurchCRM 的几种好方法之一，本页的每种方式最终都指向同一款软件。"
+other = "PikaPods 将部分 ChurchCRM 托管收入分享给项目，您无需支付额外费用。"
 
 [install_approach_softaculous_who]
 other = "适合教会没有技术人员的情况。"
 [install_method_pikapods]
 other = "通过 PikaPods 一键安装"
 [install_method_pikapods_desc]
-other = "PikaPods 在其托管平台上为您运行 ChurchCRM。您的副本大约一分钟即可就绪，更新由平台为您处理。每晚备份会在您设置后保存到您自己的存储空间。"
+other = "PikaPods 为您托管 ChurchCRM，并负责更新。托管费用每月 {{ .pikapods_price }} 起。您可以设置每晚备份到自己掌控的存储空间。"
 [install_approach_pikapods_who]
 other = "适合希望使用托管服务、无需自己维护服务器的教会。"
 
@@ -600,16 +597,13 @@ other = "ChurchCRM 设置向导演示"
 other = "Docker"
 
 [install_approach_docker_who]
-other = "适合使用 VPS 或托管容器服务的情况。"
+other = "适合有人员维护服务器的教会。"
 
 [install_method_docker_desc]
-other = "使用生产环境 Compose 配置运行官方 ChurchCRM 镜像。"
-
-[install_wizard_note]
-other = "无论哪种方式，最后都是一样的：在浏览器中打开您的新 ChurchCRM 地址，安装向导会引导您连接数据库并创建管理员账户。"
+other = "使用官方 Docker 镜像（{{ .docker_image }}）及最新的 Docker Compose 指南。数据库会自动连接，无需运行安装向导。"
 
 [install_req_intro]
-other = "请参阅文档，了解 PHP、数据库、存储和 Web 服务器的要求。"
+other = "请选择支持 PHP {{ .php }} 或更高版本，以及受支持的 MySQL {{ .mysql }}+ 或 MariaDB {{ .mariadb }}+ 的托管服务。完整要求请参阅指南。"
 
 [install_req_full_docs]
 other = "当前系统要求"
@@ -636,7 +630,7 @@ other = "创建数据库，使用 cPanel 的文件管理器上传文件，然后
 other = "自托管服务器"
 
 [install_method_direct_desc]
-other = "安装在您自己的 VPS 或 Linux 服务器上，完全掌控配置、更新和备份。"
+other = "在自己的服务器上安装 ChurchCRM。创建数据库、上传文件，然后按照安装向导操作。"
 
 [install_requirements]
 other = "系统要求"
@@ -1199,10 +1193,10 @@ other = "角色、成员、分配"
 other = "组织教会的日常事务。"
 
 [install_eyebrow_approaches]
-other = "02 — 方案选择"
+other = "01：安装方式"
 
 [install_eyebrow_cost]
-other = "01 — 费用"
+other = "02：费用"
 
 [install_eyebrow_support]
 other = "04 — 支持"

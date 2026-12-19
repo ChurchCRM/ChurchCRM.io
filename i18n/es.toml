@@ -549,38 +549,35 @@ other = "El panel de ChurchCRM, la pantalla principal tras finalizar la instalac
 other = "El software es gratuito. El alojamiento es aparte."
 
 [install_cost_note]
-other = "ChurchCRM no tiene cuota de licencia ni suscripción. Aun así necesita un lugar donde ejecutarlo, por lo que podría pagar a un proveedor de alojamiento por el servidor, el dominio y las copias de seguridad. El costo y el esfuerzo dependen del método que elija a continuación."
+other = "ChurchCRM no tiene coste de licencia ni suscripción. Es posible que pagues a un proveedor por el servidor, el dominio y las copias de seguridad. El coste y el esfuerzo dependen del alojamiento que elijas."
 
 [install_approaches_title]
 other = "Elija un método de instalación"
 
-[install_lane_cpanel]
-other = "cPanel"
+[install_lane_automatic]
+other = "Sin configurar la base de datos en el asistente"
 
-[install_lane_cpanel_who]
-other = "La mejor opción para la mayoría de las iglesias. Si el sitio web de su iglesia ya funciona en un alojamiento con cPanel, este es el camino más corto."
+[install_lane_automatic_who]
+other = "Estas opciones conectan la base de datos antes de abrir ChurchCRM."
 
-[install_lane_docker]
-other = "Docker"
-
-[install_lane_docker_who]
-other = "La mejor opción para iglesias con un VPS o un voluntario que se siente cómodo con los contenedores, y para quienes prefieren que el alojamiento lo gestione otro."
+[install_pikapods_cta]
+other = "Visitar PikaPods"
 
 [install_lane_manual]
-other = "Totalmente manual"
+other = "Configuración manual de la base de datos"
 
 [install_lane_manual_who]
-other = "La mejor opción para iglesias con ayuda de TI que administran un servidor directamente y quieren control total, sin panel y sin contenedores de por medio."
+other = "Estas opciones requieren crear una base de datos y conectarla en el asistente de instalación."
 
 [install_pikapods_disclosure]
-other = "Por transparencia: PikaPods comparte una parte de lo que pagan sus clientes de ChurchCRM con el proyecto ChurchCRM, sin costo adicional para usted. Es una de varias buenas maneras de usar ChurchCRM, y todos los enfoques de esta página terminan en el mismo software."
+other = "PikaPods comparte parte de los ingresos por alojar ChurchCRM con el proyecto, sin coste adicional para ti."
 
 [install_approach_softaculous_who]
 other = "Lo mejor si su iglesia no cuenta con personal técnico."
 [install_method_pikapods]
 other = "Instalación con un clic mediante PikaPods"
 [install_method_pikapods_desc]
-other = "PikaPods ejecuta ChurchCRM por usted en su plataforma administrada. Su copia está lista en aproximadamente un minuto, y las actualizaciones están a cargo de la plataforma. Las copias de seguridad nocturnas se guardan en su propio almacenamiento, una vez que las configura."
+other = "PikaPods ejecuta ChurchCRM por ti e incluye las actualizaciones. El alojamiento cuesta desde {{ .pikapods_price }} al mes. Configura copias nocturnas en un almacenamiento que controles."
 [install_approach_pikapods_who]
 other = "Lo mejor si su iglesia quiere alojamiento sin tener que administrar un servidor."
 
@@ -600,16 +597,13 @@ other = "Recorrido por el asistente de configuración de ChurchCRM"
 other = "Docker"
 
 [install_approach_docker_who]
-other = "Lo mejor si usa un VPS o un alojamiento de contenedores administrado."
+other = "Para iglesias que cuentan con alguien que pueda mantener su servidor."
 
 [install_method_docker_desc]
-other = "Ejecute la imagen oficial de ChurchCRM con la configuración Compose de producción."
-
-[install_wizard_note]
-other = "Todos los métodos terminan igual: abre la nueva dirección de ChurchCRM en un navegador y un asistente de configuración lo guía para conectar la base de datos y crear su cuenta de administrador."
+other = "Usa la imagen oficial de Docker ({{ .docker_image }}) y la guía actual de Docker Compose. Así se conecta la base de datos y se omite el asistente de instalación."
 
 [install_req_intro]
-other = "Consulta la documentación para conocer los requisitos de PHP, base de datos, almacenamiento y servidor web."
+other = "Elige un alojamiento con PHP {{ .php }} o posterior y una versión compatible de MySQL {{ .mysql }}+ o MariaDB {{ .mariadb }}+. Consulta la guía para ver todos los requisitos."
 
 [install_req_full_docs]
 other = "Requisitos actuales del sistema"
@@ -636,7 +630,7 @@ other = "Cree una base de datos, suba los archivos con el Administrador de archi
 other = "Servidor autoalojado"
 
 [install_method_direct_desc]
-other = "Instale en su propio VPS o servidor Linux para tener control total sobre la configuración, las actualizaciones y las copias de seguridad."
+other = "Instala ChurchCRM en tu propio servidor. Crea una base de datos, sube los archivos y sigue el asistente de instalación."
 
 [install_requirements]
 other = "Requisitos del Sistema"
@@ -1199,10 +1193,10 @@ other = "Roles, membresía, asignación"
 other = "Organiza el trabajo de la iglesia."
 
 [install_eyebrow_approaches]
-other = "02 — Opciones"
+other = "01: Opciones de instalación"
 
 [install_eyebrow_cost]
-other = "01 — Lo que cuesta"
+other = "02: Cuánto cuesta"
 
 [install_eyebrow_support]
 other = "04 — Soporte"

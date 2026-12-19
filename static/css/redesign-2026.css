@@ -371,11 +371,14 @@ body.ed a.ed-decision:hover { color: #141414; }
 .ed-decision p { font-size: 17px; line-height: 1.7; color: var(--muted-2026); margin: 0; }
 .ed-hero--install .ed-decisions { margin-top: 24px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 600px) { .ed-hero--install .ed-decisions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 992px) { .ed-hero--install .ed-decisions { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 992px) { .ed-hero--install .ed-decisions--three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .ed-hero--install .ed-decision { padding: 20px; }
 .ed-hero--install .ed-decision .ed-eyebrow { margin-bottom: 10px; }
-.ed-hero--install .ed-decision h3 { font-size: 19px; }
-.ed-hero--install .ed-decision p:last-child { font-size: 15px; line-height: 1.6; }
+.ed-hero--install .ed-decision h4 { font-family: var(--font-display); font-size: 21px; margin-bottom: 10px; }
+.ed-hero--install .ed-decision p { font-size: 15px; line-height: 1.6; margin-bottom: 10px; }
+.ed-hero--install .ed-decision-audience { font-weight: 600; color: var(--ink); }
+.ed-hero--install .ed-decision .ed-textlink { display: inline-block; margin-top: 8px; }
+@media (min-width: 600px) and (max-width: 991px) { .ed-decisions--three > :last-child { grid-column: 1 / -1; } }
 
 /* value grid inside blue section */
 .ed-value-grid {
