@@ -1025,6 +1025,9 @@ other = "Privacy Policy"
 [footer_about]
 other = "About"
 
+[footer_press_kit]
+other = "Press Kit"
+
 [footer_security]
 other = "Security"
 
