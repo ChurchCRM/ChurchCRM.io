@@ -82,6 +82,22 @@ test.describe('link underlines', () => {
   });
 });
 
+for (const locale of ['', '/ar', '/de', '/es', '/fr', '/pt', '/ru', '/zh']) {
+  test(`hosting and install buttons retain their editorial colors (${locale || '/en'})`, { tag: '@responsive' }, async ({ page }) => {
+    for (const path of ['/hosting.html', '/install.html']) {
+      await page.goto(`${locale}${path}`, { waitUntil: 'domcontentloaded' });
+      const buttons = page.locator('main a.btn-ed');
+      expect(await buttons.count()).toBeGreaterThan(0);
+      for (const button of await buttons.all()) {
+        await expect(button).toBeVisible();
+        await expect(button).toHaveCSS('color', 'rgb(250, 248, 245)');
+        await expect(button).toHaveCSS('background-color', 'rgb(29, 74, 110)');
+        await expect(button).toHaveCSS('text-decoration-line', 'none');
+      }
+    }
+  });
+}
+
 test.describe('navbar', () => {
   test('primary actions, navigation link styling and English blog placement', { tag: '@responsive' }, async ({ page }) => {
     await page.goto('/', { waitUntil: 'domcontentloaded' });
