@@ -579,7 +579,7 @@ other = "The ChurchCRM dashboard, the home screen after you finish installing"
 [install_cost_title]
 other = "The software is free. Hosting is separate."
 [install_cost_note]
-other = "ChurchCRM has no license fee and no subscription. You still need somewhere to run it, so you may pay a hosting provider for the server, domain name, and backups. Cost and effort depend on the approach you choose below."
+other = "ChurchCRM has no license fee or subscription. You may pay a hosting provider for the server, domain name and backups. Cost and effort depend on your choice of hosting."
 
 [install_hosting_cta]
 other = "See where to host ChurchCRM"
@@ -587,26 +587,23 @@ other = "See where to host ChurchCRM"
 [install_approaches_title]
 other = "Choose an installation approach"
 
-[install_lane_cpanel]
-other = "cPanel"
+[install_lane_automatic]
+other = "No database setup in the wizard"
 
-[install_lane_cpanel_who]
-other = "Best for most churches. If your church website already runs on hosting with cPanel, this is the shortest path."
+[install_lane_automatic_who]
+other = "These routes connect the database before you open ChurchCRM."
 
-[install_lane_docker]
-other = "Docker"
-
-[install_lane_docker_who]
-other = "Best for churches with a VPS or a volunteer comfortable with containers, and for anyone who wants hosting handled for them."
+[install_pikapods_cta]
+other = "Visit PikaPods"
 
 [install_lane_manual]
-other = "Fully manual"
+other = "Manual database setup"
 
 [install_lane_manual_who]
-other = "Best for churches with IT help who manage a server directly and want full control, with no panel and no containers in between."
+other = "These routes require you to create a database and connect it in the setup wizard."
 
 [install_pikapods_disclosure]
-other = "In the interest of openness: PikaPods shares a portion of what its ChurchCRM customers pay with the ChurchCRM project, at no extra cost to you. It is one of several good ways to run ChurchCRM, and every approach on this page ends at the same software."
+other = "PikaPods shares part of its ChurchCRM hosting revenue with the project at no extra cost to you."
 
 [install_method_softaculous]
 other = "Softaculous one-click"
@@ -617,7 +614,7 @@ other = "Best if your church has no technical staff."
 [install_method_pikapods]
 other = "PikaPods one-click"
 [install_method_pikapods_desc]
-other = "PikaPods runs ChurchCRM for you on their managed platform. Your copy is ready in about a minute, and updates are handled for you. Nightly backups run to storage you control, once you set them up."
+other = "PikaPods runs ChurchCRM for you, with updates included. Hosting starts at {{ .pikapods_price }} per month. Set up nightly backups to storage you control."
 [install_approach_pikapods_who]
 other = "Best if your church wants hosting with no server to look after."
 
@@ -631,7 +628,7 @@ other = "Best if you have cPanel hosting without Softaculous."
 [install_method_direct]
 other = "Self-hosted server"
 [install_method_direct_desc]
-other = "Install on your own VPS or Linux server for full control over configuration, updates, and backups."
+other = "Set up ChurchCRM on your own server. Create a database, upload the files and follow the setup wizard."
 [install_approach_direct_who]
 other = "Best if you have a system administrator or manage your own server."
 
@@ -645,19 +642,16 @@ other = "ChurchCRM setup wizard walkthrough"
 other = "Docker"
 
 [install_approach_docker_who]
-other = "Best if you use a VPS or managed container host."
+other = "For churches with someone who can look after their server."
 
 [install_method_docker_desc]
-other = "Run the official ChurchCRM image with the production Compose stack."
-
-[install_wizard_note]
-other = "Every approach ends the same way: you open your new ChurchCRM address in a browser and a setup wizard walks you through connecting the database and creating your admin account."
+other = "Use the official Docker image ({{ .docker_image }}) and the current Docker Compose guide. It connects the database and skips the setup wizard."
 
 [install_requirements]
 other = "System Requirements"
 
 [install_req_intro]
-other = "Check the documentation for PHP, database, storage and web server requirements."
+other = "Choose a host with PHP {{ .php }} or newer and supported MySQL {{ .mysql }}+ or MariaDB {{ .mariadb }}+. See the guide for the full requirements."
 
 [install_req_full_docs]
 other = "Current system requirements"
@@ -1227,10 +1221,10 @@ other = "04: Localisation"
 other = "01: Sample data"
 
 [install_eyebrow_cost]
-other = "01: What it costs"
+other = "02: What it costs"
 
 [install_eyebrow_approaches]
-other = "02 — Approaches"
+other = "01: Installation options"
 
 [install_eyebrow_support]
 other = "04: Support"

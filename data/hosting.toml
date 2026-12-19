@@ -1,0 +1,7 @@
+# Verified 2026-12-18 against docs.churchcrm.io/installation/system-requirements
+# and www.pikapods.com/apps/churchcrm. Update when the provider or requirements change.
+php = "8.4"
+mysql = "8.4"
+mariadb = "10.11"
+pikapods_price = "US$2"
+docker_image = "churchcrm/crm"

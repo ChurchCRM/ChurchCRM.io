@@ -2,6 +2,7 @@
 {{- $demo := "demo.html" | relLangURL -}}
 {{- $home := "/" | relLangURL -}}
 {{- $hosting := "hosting.html" | relURL -}}
+{{- $hostingFacts := hugo.Data.hosting -}}
 {{- $docs := "https://docs.churchcrm.io/installation" -}}
 
 <!-- ============ HERO ============ -->
@@ -13,37 +14,30 @@
         <p class="ed-lead">{{ i18n "install_page_subtitle" }}</p>
     </div>
     <section id="approaches">
+        <p class="ed-eyebrow">{{ i18n "install_eyebrow_approaches" }}</p>
         <h2 class="ed-h2">{{ i18n "install_approaches_title" }}</h2>
         <div class="ed-lane">
-            <h3 class="ed-h3">{{ i18n "install_lane_cpanel" }}</h3>
-            <p class="ed-body" style="margin-top:8px">{{ i18n "install_lane_cpanel_who" }}</p>
-            <div class="ed-decisions">
-            <a href="https://docs.churchcrm.io/installation/softaculous" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
-                <p class="ed-eyebrow">{{ i18n "install_method_softaculous" }}</p>
-                <h3>{{ i18n "install_approach_softaculous_who" }}</h3>
-                <p>{{ i18n "install_method_softaculous_desc" }}</p>
-            </a>
-            <a href="https://docs.churchcrm.io/installation/cpanel-shared-hosting" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
-                <p class="ed-eyebrow">{{ i18n "install_method_cpanel" }}</p>
-                <h3>{{ i18n "install_approach_cpanel_who" }}</h3>
-                <p>{{ i18n "install_method_cpanel_desc" }}</p>
-            </a>
-            </div>
-        </div>
-        <div class="ed-lane" style="margin-top:clamp(32px,4vw,48px)">
-            <h3 class="ed-h3">{{ i18n "install_lane_docker" }}</h3>
-            <p class="ed-body" style="margin-top:8px">{{ i18n "install_lane_docker_who" }}</p>
-            <div class="ed-decisions">
-            <a href="https://www.pikapods.com/apps/churchcrm" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
-                <p class="ed-eyebrow">{{ i18n "install_method_pikapods" }}</p>
-                <h3>{{ i18n "install_approach_pikapods_who" }}</h3>
-                <p>{{ i18n "install_method_pikapods_desc" }}</p>
-            </a>
-            <a href="https://docs.churchcrm.io/installation/docker" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
-                <p class="ed-eyebrow">{{ i18n "install_method_docker" }}</p>
-                <h3>{{ i18n "install_approach_docker_who" }}</h3>
-                <p>{{ i18n "install_method_docker_desc" }}</p>
-            </a>
+            <h3 class="ed-h3">{{ i18n "install_lane_automatic" }}</h3>
+            <p class="ed-body" style="margin-top:8px">{{ i18n "install_lane_automatic_who" }}</p>
+            <div class="ed-decisions ed-decisions--three">
+                <a href="https://docs.churchcrm.io/installation/softaculous" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
+                    <h4>{{ i18n "install_method_softaculous" }}</h4>
+                    <p class="ed-decision-audience">{{ i18n "install_approach_softaculous_who" }}</p>
+                    <p>{{ i18n "install_method_softaculous_desc" }}</p>
+                    <span class="ed-textlink">{{ i18n "install_approach_docs" }} &rarr;</span>
+                </a>
+                <a href="https://www.pikapods.com/apps/churchcrm" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
+                    <h4>{{ i18n "install_method_pikapods" }}</h4>
+                    <p class="ed-decision-audience">{{ i18n "install_approach_pikapods_who" }}</p>
+                    <p>{{ i18n "install_method_pikapods_desc" $hostingFacts }}</p>
+                    <span class="ed-textlink">{{ i18n "install_pikapods_cta" }} &rarr;</span>
+                </a>
+                <a href="https://docs.churchcrm.io/installation/docker" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
+                    <h4>{{ i18n "install_method_docker" }}</h4>
+                    <p class="ed-decision-audience">{{ i18n "install_approach_docker_who" }}</p>
+                    <p>{{ i18n "install_method_docker_desc" $hostingFacts }}</p>
+                    <span class="ed-textlink">{{ i18n "install_approach_docs" }} &rarr;</span>
+                </a>
             </div>
             <p class="ed-meta" style="margin-top:16px">{{ i18n "install_pikapods_disclosure" }}</p>
         </div>
@@ -51,14 +45,20 @@
             <h3 class="ed-h3">{{ i18n "install_lane_manual" }}</h3>
             <p class="ed-body" style="margin-top:8px">{{ i18n "install_lane_manual_who" }}</p>
             <div class="ed-decisions">
-            <a href="https://docs.churchcrm.io/installation/self-hosted" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
-                <p class="ed-eyebrow">{{ i18n "install_method_direct" }}</p>
-                <h3>{{ i18n "install_approach_direct_who" }}</h3>
-                <p>{{ i18n "install_method_direct_desc" }}</p>
-            </a>
+                <a href="https://docs.churchcrm.io/installation/cpanel-shared-hosting" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
+                    <h4>{{ i18n "install_method_cpanel" }}</h4>
+                    <p class="ed-decision-audience">{{ i18n "install_approach_cpanel_who" }}</p>
+                    <p>{{ i18n "install_method_cpanel_desc" }}</p>
+                    <span class="ed-textlink">{{ i18n "install_approach_docs" }} &rarr;</span>
+                </a>
+                <a href="https://docs.churchcrm.io/installation/self-hosted" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
+                    <h4>{{ i18n "install_method_direct" }}</h4>
+                    <p class="ed-decision-audience">{{ i18n "install_approach_direct_who" }}</p>
+                    <p>{{ i18n "install_method_direct_desc" }}</p>
+                    <span class="ed-textlink">{{ i18n "install_approach_docs" }} &rarr;</span>
+                </a>
             </div>
         </div>
-        <p class="ed-meta" style="margin-top:24px">{{ i18n "install_wizard_note" }}</p>
     </section>
 </section>
 
@@ -96,7 +96,7 @@
             <div>
                 <p class="ed-eyebrow">03: {{ i18n "install_requirements" }}</p>
                 <h2 class="ed-h2">{{ i18n "install_requirements" }}</h2>
-                <p class="ed-body" style="margin-top:24px;max-width:460px">{{ i18n "install_req_intro" }}</p>
+                <p class="ed-body" style="margin-top:24px;max-width:460px">{{ i18n "install_req_intro" $hostingFacts }}</p>
                 <a href="https://docs.churchcrm.io/installation/system-requirements" target="_blank" rel="noopener noreferrer" class="ed-textlink">{{ i18n "install_req_full_docs" }}</a>
             </div>
         </div>
