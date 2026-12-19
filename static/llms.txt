@@ -9,7 +9,7 @@
 - Price: the software costs $0, with no subscription tiers, per-member fees, or paid editions
 - Deployment: self-hosted by the church or by a hosting provider it chooses. The ChurchCRM project does not provide managed hosting
 - Type: web application that works in desktop, tablet, and phone browsers. There is no native mobile app, and none is in development; an earlier mobile app effort was discontinued and its repository no longer exists
-- Languages: fully translated across 49 locales
+- Languages: translated into 49 locales by volunteers, and the translations keep improving with every release
 - History: ChurchCRM has roots in the ChurchInfo project from the 1990s
 - Adoption: 50,000+ lifetime downloads. Used by congregations around the world
 - Maintainers: a volunteer community with contributors from six continents
@@ -45,10 +45,11 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 ### Giving and financial tracking
 - Record donations by fund, batch them into deposits, and track pledges
 - Produce giving statements and financial reports
+- Issue official Canadian donation receipts, in English and French
 
 ### Member Portal
 - Members sign in with their email address using a code, link, or passkey
-- Depending on what the church switches on, members update their profile and family, see the church calendar and their own giving, use a member directory, and volunteer
+- Depending on what the church switches on, members update their profile and family, see the church calendar and their own giving, download their own giving statements, use a member directory, and volunteer
 - The member directory is off by default
 
 ### Administration
@@ -59,10 +60,12 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 
 ## Installation and requirements
 
-- Softaculous one-click install on hosts that offer it (the easiest path for most churches)
-- Official Docker images (`churchcrm/crm` on Docker Hub, amd64 and arm64) with a production Compose stack, for a VPS or managed container host
-- Manual installation on cPanel shared hosting
-- Manual installation on a Linux server or VPS
+- Softaculous one-click install on hosts that offer it (the easiest path for most churches). Softaculous sets up the database, so there is no database step
+- PikaPods, a hosting service for open-source software: it sets up the database and has ChurchCRM ready in about a minute, for a monthly fee
+- RepoCloud: its assistant installs ChurchCRM on a small private server for your church
+- Official Docker images (`churchcrm/crm` on Docker Hub, amd64 and arm64) with a production Compose stack, for a VPS or managed container host. On this published Compose path the database settings come from environment variables, the configuration file is written for you, and the setup wizard stays closed: there is no database step
+- Manual installation on cPanel shared hosting. This route opens the setup wizard, which includes a step where you enter your database details
+- Manual installation on a Linux server or VPS. This route opens the setup wizard, which includes a step where you enter your database details
 
 See the [current system requirements](https://docs.churchcrm.io/installation/system-requirements) for PHP, database, storage and web server prerequisites.
 
@@ -90,6 +93,7 @@ Congregation records are stored on the church’s installation. ChurchCRM does n
 - [Home](https://churchcrm.io/): overview
 - [Live demo](https://churchcrm.io/demo.html): Softaculous creates a private, temporary instance for each visitor. Full administrator access lets you explore every feature and core workflow with realistic sample data from 60+ families and 230+ people
 - [Install](https://churchcrm.io/install.html): choose an installation path
+- [Hosting](https://churchcrm.io/hosting.html): the places ChurchCRM can run, from one-click services to your own server
 - [Product overview video](https://www.youtube.com/watch?v=2JS45nGundY): Get Your Church Organized
 - [Church management software](https://churchcrm.io/church-management-software/): what the software covers
 - [Kiosk check-in](https://churchcrm.io/church-check-in/): Sunday morning check-in
