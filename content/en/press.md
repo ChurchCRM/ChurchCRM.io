@@ -103,6 +103,46 @@ Current screenshots, dashboards first. Click any image for the full-size file.
 
 [![Fundraiser dashboard](https://cdn.churchcrm.io/screenshots/en/desktop/dashboard-fundraiser.png)](https://cdn.churchcrm.io/screenshots/en/desktop/dashboard-fundraiser.png)
 
+## Volunteers and self-service
+
+Two things churches ask about most: keeping Sunday volunteers scheduled without a spreadsheet, and letting members do things for themselves instead of calling the office. These captures show both stories, first the coordinator's side, then what members and guests see.
+
+### Ministry dashboard
+
+[![Ministry dashboard](https://cdn.churchcrm.io/screenshots/en/desktop/volunteer-ministry-dashboard.png)](https://cdn.churchcrm.io/screenshots/en/desktop/volunteer-ministry-dashboard.png)
+
+The Ministry Dashboard shows a coordinator which roles still need filling in the coming weeks, and which assignments are still waiting for a reply.
+
+### One Sunday, staffed at a glance
+
+[![Sunday staffing at a glance](https://cdn.churchcrm.io/screenshots/en/desktop/volunteer-occurrence-staffing.png)](https://cdn.churchcrm.io/screenshots/en/desktop/volunteer-occurrence-staffing.png)
+
+Every role for one Sunday in one view: the Barista team is full, Setup Crew is covered, and Cleanup Crew still needs two more.
+
+### Assign a volunteer
+
+[![Assign a volunteer](https://cdn.churchcrm.io/screenshots/en/desktop/volunteer-assign-picker.png)](https://cdn.churchcrm.io/screenshots/en/desktop/volunteer-assign-picker.png)
+
+Filling an open role: the picker lists the volunteer pool and flags who has not served yet, and who is already serving somewhere else that day.
+
+### A volunteer's own schedule
+
+[![A volunteer's own schedule](https://cdn.churchcrm.io/screenshots/en/desktop/volunteer-portal-schedule.png)](https://cdn.churchcrm.io/screenshots/en/desktop/volunteer-portal-schedule.png)
+
+What the volunteer sees in the Member Portal: their own upcoming assignments, where they can confirm they will be there, say they cannot make it, or find a substitute.
+
+### Member Portal home
+
+[![Member Portal home](https://cdn.churchcrm.io/screenshots/en/desktop/portal-member-home.png)](https://cdn.churchcrm.io/screenshots/en/desktop/portal-member-home.png)
+
+Self-service for members: the Member Portal home page brings together the church calendar, their volunteering, giving, family details, and profile, signed in with an emailed code or a passkey instead of a password.
+
+### Check-in kiosk
+
+[![Check-in kiosk](https://cdn.churchcrm.io/screenshots/en/desktop/kiosk-guest-checked-in.png)](https://cdn.churchcrm.io/screenshots/en/desktop/kiosk-guest-checked-in.png)
+
+Sunday morning check-in on a kiosk: children waiting to check in, who is already here, and a walk-in guest registered and checked in on the spot.
+
 ## Logo
 
 - Square logo, PNG (460 by 460): **[logo-square.png](/press/logo-square.png)**
