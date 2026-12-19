@@ -31,7 +31,7 @@ O ChurchCRM é um projeto mantido por uma comunidade global de desenvolvedores, 
 
 ## Uma comunidade global
 
-O ChurchCRM já teve mais de 25 mil downloads e é usado por congregações de todo o mundo. O software tem tradução completa para 49 variantes de idioma e região.
+O ChurchCRM já teve mais de 50 mil downloads e é usado por congregações de todo o mundo. O software tem tradução completa para 49 variantes de idioma e região.
 
 A comunidade reúne:
 

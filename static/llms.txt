@@ -11,7 +11,7 @@
 - Type: web application that works in desktop, tablet, and phone browsers. There is no native mobile app, and none is in development; an earlier mobile app effort was discontinued and its repository no longer exists
 - Languages: fully translated across 49 locales
 - History: ChurchCRM has roots in the ChurchInfo project from the 1990s
-- Adoption: 25,000+ lifetime downloads. Used by congregations around the world
+- Adoption: 50,000+ lifetime downloads. Used by congregations around the world
 - Maintainers: a volunteer community with contributors from six continents
 
 ## Who it is for

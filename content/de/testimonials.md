@@ -8,7 +8,7 @@ keywords: "Erfahrungsberichte von Gemeinden, Anwenderberichte, Bewertungen von K
 
 ## Erfahrungen aus dem Gemeindealltag
 
-ChurchCRM wurde insgesamt mehr als 25.000 Mal heruntergeladen und wird von Gemeinden auf der ganzen Welt eingesetzt. Lesen Sie, wie Gemeinden das Programm im Alltag nutzen.
+ChurchCRM wurde insgesamt mehr als 50.000 Mal heruntergeladen und wird von Gemeinden auf der ganzen Welt eingesetzt. Lesen Sie, wie Gemeinden das Programm im Alltag nutzen.
 
 ---
 

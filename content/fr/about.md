@@ -31,7 +31,7 @@ ChurchCRM est un projet communautaire entretenu par des bénévoles du monde ent
 
 ## Une communauté internationale
 
-ChurchCRM a été téléchargé plus de 25 000 fois depuis son lancement et des communautés du monde entier l’utilisent. Il est entièrement traduit pour 49 variantes linguistiques et régionales.
+ChurchCRM a été téléchargé plus de 50 000 fois depuis son lancement et des communautés du monde entier l’utilisent. Il est entièrement traduit pour 49 variantes linguistiques et régionales.
 
 La communauté réunit :
 

@@ -8,7 +8,7 @@ keywords: "témoignages d’Églises, récits d’utilisateurs, avis sur les log
 
 ## L’expérience d’Églises sur le terrain
 
-ChurchCRM a été téléchargé plus de 25 000 fois depuis son lancement et des communautés l’utilisent dans le monde entier. Découvrez comment elles s’en servent au quotidien.
+ChurchCRM a été téléchargé plus de 50 000 fois depuis son lancement et des communautés l’utilisent dans le monde entier. Découvrez comment elles s’en servent au quotidien.
 
 ---
 
