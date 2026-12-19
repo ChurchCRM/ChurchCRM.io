@@ -1,54 +1,54 @@
 ---
 title: "Where to Host ChurchCRM"
-description: "The ways to run ChurchCRM: try the demo, install in one click with Softaculous, deploy on PikaPods or RepoCloud, use free nonprofit hosting, or run it on your own server."
+description: "The places that can run ChurchCRM, in plain words: try the demo, install in one click, have a service set it up for you, free hosting for nonprofit churches, or run your own server."
 date: "2026-12-06"
-lastmod: "2026-12-16"
+lastmod: "2026-12-19"
 keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, PikaPods, RepoCloud, free nonprofit hosting, Docker"
 ---
 
-ChurchCRM is free software. The software itself costs nothing, in 49 languages, with people, families, groups, events, attendance, and giving and financial tracking. What a church needs is a place to run it. Hosting usually costs a few dollars a month, and there are several good routes, from the quickest one-click install to running your own server. This page walks through them in that order.
+ChurchCRM is free, open-source software (MIT license). It costs nothing to download or use, in 49 languages, for your people, families, groups, events, attendance, and giving and financial tracking. What your church needs is a place for it to run. That place usually costs a few dollars a month. This page lists the choices, easiest first.
 
 ---
 
 ## Start with the demo
 
-Before choosing a host, try the **[live demo](/demo.html)**. It creates a private, temporary ChurchCRM instance just for you, so you can click around with fictional data and see how the software fits your church. Nothing to install and nothing to pay for.
+Before choosing a host, try the **[live demo](/demo.html)**. It makes a private, temporary copy of ChurchCRM just for you, filled with made-up information, so you can click around and see how the software fits your church. Nothing to install and nothing to pay for.
 
 ---
 
-## One-click install on hosting you already have
+## The easy way: one click
 
-If your church already has shared web hosting, check whether it includes **Softaculous**, the one-click app installer found in many hosting control panels. Softaculous carries the current ChurchCRM release, so installing is a short form instead of a manual upload: choose ChurchCRM, say where it should live, and the installer sets up the files and the database. The [Softaculous install guide](https://docs.churchcrm.io/installation/softaculous) walks through it step by step.
+These services have ChurchCRM running for you with almost no work. There is no setup wizard and no database step to worry about.
 
----
+**Softaculous.** If your church already pays for web hosting, check whether its control panel includes **Softaculous**, a one-click installer found in many hosting accounts. Softaculous carries the current ChurchCRM release. You fill in a short form, and it sets up the files and the database (the place where ChurchCRM keeps your church's information) for you. The [Softaculous install guide](https://docs.churchcrm.io/installation/softaculous) walks through it step by step.
 
-## Deploy on a managed app platform
-
-ChurchCRM is listed on **[RepoCloud](https://repocloud.io/details/churchcrm/)**, a platform that runs open-source apps for you. You pick ChurchCRM from their catalog and deploy it there, and RepoCloud looks after the server side: the machine, the web address, and HTTPS. It suits a church that wants its own running copy without administering a server itself.
-
-ChurchCRM is also on **[PikaPods](https://www.pikapods.com/apps/churchcrm)**, a platform built for running open-source apps in one click. PikaPods sets ChurchCRM up for you, ready in about a minute, and looks after the running of it: updates are tested by the platform before they reach your copy, nightly backups go to storage you control once you set them up, and you can use your own domain name with a free security certificate. It suits a church that wants ChurchCRM running right away, with no server to administer at all.
+**[PikaPods](https://www.pikapods.com/apps/churchcrm).** PikaPods is a hosting service built for open-source software like ChurchCRM. It starts at $2.35 a month, and your copy is ready in about a minute. PikaPods looks after the running of it: updates are tested before they reach your copy, and nightly backups can go to storage you control once you turn them on. You can use your own domain name with a free security certificate. It suits a church that wants ChurchCRM running right away, with no server to look after at all.
 
 ---
 
-## Free hosting for churches
+## Have it set up on a server of your own
 
-**[InterServer](https://www.interserver.net/webhosting/non-profit-hosting.html)** offers its standard web hosting free to verified 501(c)(3) nonprofit organizations, and a church that qualifies can run ChurchCRM on it. The free offer covers the hosting account; a domain name is separate if your church does not already own one. Be ready to verify your church's nonprofit status with InterServer, and check the server meets the requirements below before you install.
+**[RepoCloud](https://repocloud.io/details/churchcrm/)** gives your church its own small private server. RepoCloud's assistant installs ChurchCRM on that server following our own installation guide, and RepoCloud looks after the server side for you. It suits a church that wants its own copy running on its own server, without looking after the server itself.
 
----
-
-## Run it yourself with Docker or a VPS
-
-Comfortable running a server? ChurchCRM publishes an official Docker image, `churchcrm/crm`, and the [Docker guide](https://docs.churchcrm.io/installation/docker) covers the setup. One honest note: Docker is not the route we recommend for a production church system. Most churches are better served by one of the options above, where looking after the server is simpler. A VPS with a standard web stack works too, following the [self-hosted installation guide](https://docs.churchcrm.io/installation/self-hosted). Once it is running, the [Securing Your Installation](https://docs.churchcrm.io/installation/securing-your-installation) guide covers how to put it on the internet safely.
+**[InterServer](https://www.interserver.net/webhosting/non-profit-hosting.html)** offers its standard web hosting free to churches in the United States that are verified nonprofit organizations (501(c)(3)). The free offer covers the hosting account. A domain name is separate if your church does not already own one. Be ready to show proof of your church's nonprofit status, and check the needs below before you install.
 
 ---
 
-## What every route needs
+## Run it on your own server
 
-Whichever route you pick, the server needs:
+**Docker.** ChurchCRM publishes an official Docker package, and the setup we document is a supported way to run ChurchCRM for a real church. You provide a few settings, and ChurchCRM writes its own settings file from them, so there is no database step in a setup wizard. The [Docker guide](https://docs.churchcrm.io/installation/docker) covers the setup.
+
+**Your own server.** You can also rent a small private server (often called a VPS) and follow the [self-hosted installation guide](https://docs.churchcrm.io/installation/self-hosted). Once it is running, the [Securing Your Installation](https://docs.churchcrm.io/installation/securing-your-installation) guide covers how to put it on the internet safely.
+
+---
+
+## What every choice needs
+
+Whichever way you pick, the place ChurchCRM runs needs:
 
 - PHP 8.4 or newer
 - MySQL 8.4 or newer, or MariaDB 10.11 or newer
 
-The full list is on the [system requirements](https://docs.churchcrm.io/installation/system-requirements) page. If you are asking a host before signing up, those two version numbers are the questions to ask.
+The full list is on the [system requirements](https://docs.churchcrm.io/installation/system-requirements) page. If you are asking a hosting company before signing up, those two lines are the questions to ask.
 
 Ready to install? The **[install page](/install.html)** walks through each method, and the **[support page](/support.html)** explains how to get help along the way.

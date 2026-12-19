@@ -571,7 +571,7 @@ other = "Install Your Own"
 other = "Install ChurchCRM"
 
 [install_page_subtitle]
-other = "ChurchCRM is free, open-source software that you host yourself. Pick the approach that matches your hosting, then follow the full steps in the documentation."
+other = "ChurchCRM is free. There is no license fee and no subscription. Choose the way that fits your church below, and follow the step-by-step guide for it."
 
 [install_hero_image_alt]
 other = "The ChurchCRM dashboard, the home screen after you finish installing"
@@ -579,28 +579,28 @@ other = "The ChurchCRM dashboard, the home screen after you finish installing"
 [install_cost_title]
 other = "The software is free. Hosting is separate."
 [install_cost_note]
-other = "ChurchCRM has no license fee or subscription. You may pay a hosting provider for the server, domain name and backups. Cost and effort depend on your choice of hosting."
+other = "ChurchCRM itself is free. There is no license fee and no subscription. You may pay a company for the place ChurchCRM runs, your web address, and backups. What you pay depends on the choice you make."
 
 [install_hosting_cta]
 other = "See where to host ChurchCRM"
 
 [install_approaches_title]
-other = "Choose an installation approach"
+other = "Choose how to install"
 
 [install_lane_automatic]
-other = "No database setup in the wizard"
+other = "The easy way: set up for you"
 
 [install_lane_automatic_who]
-other = "These routes connect the database before you open ChurchCRM."
+other = "With these choices, the technical parts are connected before you start. You will not see a setup screen asking you to connect a database."
 
 [install_pikapods_cta]
 other = "Visit PikaPods"
 
 [install_lane_manual]
-other = "Manual database setup"
+other = "Set it up yourself, step by step"
 
 [install_lane_manual_who]
-other = "These routes require you to create a database and connect it in the setup wizard."
+other = "With these choices, you create a database yourself. A database is the place where ChurchCRM keeps your church's people, groups, and giving records, and you connect it using the setup screens."
 
 [install_pikapods_disclosure]
 other = "PikaPods shares part of its ChurchCRM hosting revenue with the project at no extra cost to you."
@@ -608,27 +608,27 @@ other = "PikaPods shares part of its ChurchCRM hosting revenue with the project 
 [install_method_softaculous]
 other = "Softaculous one-click"
 [install_method_softaculous_desc]
-other = "If your host offers cPanel with Softaculous, ChurchCRM installs in a few clicks with no manual file upload or database setup."
+other = "If your church's hosting includes Softaculous, you install ChurchCRM with a few clicks. There are no files to upload and no database to set up."
 [install_approach_softaculous_who]
 other = "Best if your church has no technical staff."
 [install_method_pikapods]
 other = "PikaPods one-click"
 [install_method_pikapods_desc]
-other = "PikaPods runs ChurchCRM for you, with updates included. Hosting starts at {{ .pikapods_price }} per month. Set up nightly backups to storage you control."
+other = "PikaPods runs ChurchCRM for you and keeps it up to date. Hosting starts at {{ .pikapods_price }} a month. Set up nightly backups to storage you control, so your church's information stays in your hands."
 [install_approach_pikapods_who]
 other = "Best if your church wants hosting with no server to look after."
 
 [install_method_cpanel]
 other = "Manual cPanel install"
 [install_method_cpanel_desc]
-other = "Create a database, upload the files with cPanel's File Manager, then open your site to run the setup wizard."
+other = "Create a database, upload the files with the File Manager in cPanel, then open your site and follow the setup screens."
 [install_approach_cpanel_who]
 other = "Best if you have cPanel hosting without Softaculous."
 
 [install_method_direct]
 other = "Self-hosted server"
 [install_method_direct_desc]
-other = "Set up ChurchCRM on your own server. Create a database, upload the files and follow the setup wizard."
+other = "Put ChurchCRM on your own server. Create a database, upload the files, and follow the setup screens."
 [install_approach_direct_who]
 other = "Best if you have a system administrator or manage your own server."
 
@@ -636,7 +636,7 @@ other = "Best if you have a system administrator or manage your own server."
 other = "See the full guide"
 
 [install_wizard_video_alt]
-other = "ChurchCRM setup wizard walkthrough"
+other = "A walkthrough of setting up ChurchCRM"
 
 [install_method_docker]
 other = "Docker"
@@ -645,13 +645,13 @@ other = "Docker"
 other = "For churches with someone who can look after their server."
 
 [install_method_docker_desc]
-other = "Use the official Docker image ({{ .docker_image }}) and the current Docker Compose guide. It connects the database and skips the setup wizard."
+other = "Use the official Docker package ({{ .docker_image }}) and the current step-by-step guide. You provide a few settings and ChurchCRM writes its own settings file, so there is no database step and no setup wizard."
 
 [install_requirements]
-other = "System Requirements"
+other = "What ChurchCRM needs to run"
 
 [install_req_intro]
-other = "Choose a host with PHP {{ .php }} or newer and supported MySQL {{ .mysql }}+ or MariaDB {{ .mariadb }}+. See the guide for the full requirements."
+other = "Every choice needs a few technical things in place. If you are asking a hosting company before you sign up, ask for these: PHP {{ .php }} or newer, and MySQL {{ .mysql }} or newer, or MariaDB {{ .mariadb }} or newer. The guide has the full list."
 
 [install_req_full_docs]
 other = "Current system requirements"
