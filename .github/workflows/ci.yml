@@ -53,6 +53,9 @@ jobs:
       - name: Validate canonical URLs, hreflang, sitemap, and redirects
         run: node scripts/check-url-normalization.mjs
 
+      - name: Parse sitemap index and locale XML
+        run: python3 scripts/check-sitemaps.py
+
       - name: Validate titles, descriptions, social metadata, and JSON-LD
         run: node scripts/check-metadata.mjs
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>{{ .Params.redirect_target | absURL }}</title>
-<link rel="canonical" href="{{ .Params.redirect_target | absURL }}">
+<link rel="canonical" href="{{ (urls.Parse .Params.redirect_target).Path | absURL }}">
 <meta name="robots" content="noindex">
 <meta http-equiv="refresh" content="0; url={{ .Params.redirect_target | absURL }}">
 <script>window.location.replace({{ .Params.redirect_target | absURL | jsonify | safeJS }});</script>
