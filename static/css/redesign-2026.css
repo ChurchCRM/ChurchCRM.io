@@ -725,3 +725,5 @@ body[data-shot-device="tablet"] .ed-shot-cat:not(:has([data-item-type="screensho
 body[data-shot-device="mobile"] .ed-shot-cat:not(:has([data-item-type="screenshot"])) { display: none; }
 .ed-shot-top { position: fixed; right: 22px; bottom: 84px; z-index: 1030; width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--primary-2026); color: var(--paper); font-size: 22px; cursor: pointer; }
 .ed-shot-top[hidden] { display: none; }
+/* Smooth scrolling over this long page stops short of the section, so jump. */
+:root:has(.ed-shot-bar) { scroll-behavior: auto; }

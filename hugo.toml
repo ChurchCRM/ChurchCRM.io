@@ -9,6 +9,10 @@ enableRobotsTXT = true
 cleanDestinationDir = true
 disableKinds = []
 
+# No /page/1/ redirect stub: its canonical ends in index.html.
+[pagination]
+  disableAliases = true
+
 [taxonomies]
   tag = "tags"
 
