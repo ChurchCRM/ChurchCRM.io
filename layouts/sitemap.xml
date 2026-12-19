@@ -1,5 +1,5 @@
-{{- $pages := .Data.Pages -}}
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+{{- $pages := where .Data.Pages "Sitemap.Disable" "ne" true -}}
+{{ "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   {{- range $pages }}
@@ -17,6 +17,8 @@
     <priority>{{ $page.Sitemap.Priority }}</priority>
     {{- end }}
     {{- if $page.IsTranslated }}
+    {{- $xDefault := $loc }}
+    {{- range $page.AllTranslations }}{{ if eq .Language.Lang "en" }}{{ $xDefault = strings.TrimSuffix "index.html" .Permalink }}{{ end }}{{ end }}
     {{- range $page.Translations }}
     <xhtml:link
                 rel="alternate"
@@ -32,7 +34,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="x-default"
-                href="{{ .Site.BaseURL }}"
+                href="{{ $xDefault }}"
                 />
     {{- end }}
   </url>
