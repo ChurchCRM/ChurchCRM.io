@@ -1521,3 +1521,92 @@ other = "Configuración"
 
 [support_security_desc]
 other = "Informa de vulnerabilidades en privado mediante GitHub Security Advisories"
+
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_people]
+other = "Tus personas y familias"
+
+[shots_group_sunday]
+other = "El domingo por la mañana"
+
+[shots_group_money]
+other = "Dinero y donaciones"
+
+[shots_group_home]
+other = "Los miembros en casa"
+
+[shots_archive_summary]
+other = "Ver todas las capturas"
+
+[shots_archive_intro]
+other = "Todas las capturas de la versión actual, agrupadas por área. El recorrido de arriba es la forma rápida de ver ChurchCRM; este es el conjunto completo."
+
+[shots_demo_repeat_text]
+other = "Leer sobre el programa solo llega hasta cierto punto. La demostración en vivo crea una copia privada de ChurchCRM solo para ti, con familias de ejemplo ya cargadas."
+
+[shots_cap_dashboard_people]
+other = "Ve a toda tu iglesia de un vistazo: personas nuevas, cumpleaños y quién necesita una visita."
+
+[shots_cap_people_directory_list]
+other = "Encuentra a cualquier persona en segundos e imprime un directorio o etiquetas de correo."
+
+[shots_cap_people_family_overview]
+other = "Toda una familia en una sola página: datos de contacto, donaciones e historial juntos."
+
+[shots_cap_people_photo_gallery]
+other = "Un directorio con fotos que ayuda a todos a poner nombre a cada rostro."
+
+[shots_cap_people_map_find_neighbors]
+other = "Ve a las familias en un mapa y encuentra a las que viven cerca unas de otras."
+
+[shots_cap_dashboard_sundayschool]
+other = "Clases de escuela dominical, maestros y asistencia en un solo lugar."
+
+[shots_cap_events_attendance_overview]
+other = "Registra la entrada y salida de los niños de forma segura y ve quién estuvo presente."
+
+[shots_cap_kiosk_guest_form]
+other = "Los invitados que llegan sin aviso pueden registrarse ellos mismos en el quiosco."
+
+[shots_cap_dashboard_events]
+other = "Todos los eventos en un solo calendario, desde los cultos del domingo hasta los grupos pequeños."
+
+[shots_cap_dashboard_finance]
+other = "Totales y tendencias de donaciones, sin hojas de cálculo."
+
+[shots_cap_finance_deposit_reports]
+other = "Revisa cada depósito antes de que el dinero vaya al banco."
+
+[shots_cap_finance_pledge_report]
+other = "Promesas y fondos lado a lado, para saber siempre cómo van las cosas."
+
+[shots_cap_portal_sign_in]
+other = "Los miembros inician sesión desde casa con un código enviado a su correo electrónico."
+
+[shots_cap_portal_sign_in_code]
+other = "Un código corto por correo mantiene el inicio de sesión de los miembros simple y seguro."
+
+[shots_cap_portal_member_add_family_member]
+other = "Los miembros pueden agregar un nuevo integrante de su familia desde casa."
+
+[shots_cap_people_self_register_portal_member]
+other = "Las familias nuevas pueden registrarse ellas mismas, y el personal revisa cada registro primero."
+
+[shots_cap_vid_family_profile_tour]
+other = "Mira cómo se arma la página de una familia, detalle a detalle."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "Ve cómo se registra la entrada y salida de un niño en el quiosco."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "Ve cómo se organiza el equipo de un culto dominical, paso a paso."
+
+[shots_cap_vid_find_person_by_name]
+other = "Encuentra a una persona por su nombre en segundos."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "Registra un lote de donaciones rápidamente, una tras otra."
+
+[shots_cap_vid_group_message_from_cart]
+other = "Envía un mensaje a todo un grupo a la vez."

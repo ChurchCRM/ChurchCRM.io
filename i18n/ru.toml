@@ -1521,3 +1521,92 @@ other = "Установка"
 
 [support_security_desc]
 other = "Сообщайте об уязвимостях конфиденциально через GitHub Security Advisories"
+
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_people]
+other = "Ваши люди и семьи"
+
+[shots_group_sunday]
+other = "Воскресное утро"
+
+[shots_group_money]
+other = "Деньги и пожертвования"
+
+[shots_group_home]
+other = "Члены церкви дома"
+
+[shots_archive_summary]
+other = "Смотреть все скриншоты"
+
+[shots_archive_intro]
+other = "Все снимки текущей версии, сгруппированные по областям. Обзор выше — быстрый способ увидеть ChurchCRM; здесь полный набор."
+
+[shots_demo_repeat_text]
+other = "Читать описание можно лишь до определённого предела. Живая демонстрация создаёт личную копию ChurchCRM только для вас, с уже внесёнными примерами семей."
+
+[shots_cap_dashboard_people]
+other = "Вся ваша церковь одним взглядом: новые люди, дни рождения и кто ждёт посещения."
+
+[shots_cap_people_directory_list]
+other = "Найдите любого человека за секунды, а затем распечатайте справочник или почтовые наклейки."
+
+[shots_cap_people_family_overview]
+other = "Вся семья на одной странице: контакты, пожертвования и история вместе."
+
+[shots_cap_people_photo_gallery]
+other = "Фотосправочник, который помогает всем сопоставить имена и лица."
+
+[shots_cap_people_map_find_neighbors]
+other = "Смотрите семьи на карте и находите тех, кто живёт рядом друг с другом."
+
+[shots_cap_dashboard_sundayschool]
+other = "Классы воскресной школы, учителя и посещаемость в одном месте."
+
+[shots_cap_events_attendance_overview]
+other = "Безопасно отмечайте приход и уход детей и смотрите, кто был."
+
+[shots_cap_kiosk_guest_form]
+other = "Гости без регистрации могут зарегистрироваться сами на киоске."
+
+[shots_cap_dashboard_events]
+other = "Все события в одном календаре, от воскресных богослужений до малых групп."
+
+[shots_cap_dashboard_finance]
+other = "Итоги и тенденции пожертвований, без электронных таблиц."
+
+[shots_cap_finance_deposit_reports]
+other = "Проверяйте каждый депозит, прежде чем деньги уйдут в банк."
+
+[shots_cap_finance_pledge_report]
+other = "Обещания и фонды рядом, чтобы вы всегда знали положение дел."
+
+[shots_cap_portal_sign_in]
+other = "Члены церкви входят из дома по коду, отправленному на их электронную почту."
+
+[shots_cap_portal_sign_in_code]
+other = "Короткий код по почте делает вход для членов церкви простым и безопасным."
+
+[shots_cap_portal_member_add_family_member]
+other = "Члены церкви могут добавить нового члена семьи из дома."
+
+[shots_cap_people_self_register_portal_member]
+other = "Новые семьи могут зарегистрироваться сами, а сотрудники сначала проверяют каждую регистрацию."
+
+[shots_cap_vid_family_profile_tour]
+other = "Посмотрите, как собирается страница семьи, деталь за деталью."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "Посмотрите, как ребёнка отмечают на входе и выходе на киоске."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "Посмотрите, как шаг за шагом собирается команда воскресного богослужения."
+
+[shots_cap_vid_find_person_by_name]
+other = "Найдите человека по имени за секунды."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "Быстро введите партию пожертвований, одно за другим."
+
+[shots_cap_vid_group_message_from_cart]
+other = "Отправьте сообщение всей группе сразу."

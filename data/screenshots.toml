@@ -1,0 +1,116 @@
+# Curated screenshots page (issue #251, layer 5).
+#
+# The page shows this short, visitor-facing set, grouped by the job the
+# visitor came to do. Captions live in i18n/*.toml under the key named
+# here, written for church visitors. They are stored apart from the
+# capture pipeline on purpose: the manifest's own titles and purposes are
+# instructions for whoever runs the captures and must never reach the
+# page. The full manifest still appears on the page, behind the
+# "Browse all screenshots" disclosure at the foot.
+#
+# "name" is the capture name in the CDN manifest. A capture is shown in
+# every locale the manifest has it for; locales without that capture
+# simply skip the card.
+
+[[groups]]
+key = "people"
+
+[[groups.items]]
+name = "dashboard-people"
+caption = "shots_cap_dashboard_people"
+
+[[groups.items]]
+name = "people-directory-list"
+caption = "shots_cap_people_directory_list"
+
+[[groups.items]]
+name = "people-family-overview"
+caption = "shots_cap_people_family_overview"
+
+[[groups.items]]
+name = "people-photo-gallery"
+caption = "shots_cap_people_photo_gallery"
+
+[[groups.items]]
+name = "people-map-find-neighbors"
+caption = "shots_cap_people_map_find_neighbors"
+
+[[groups]]
+key = "sunday"
+
+[[groups.items]]
+name = "dashboard-sundayschool"
+caption = "shots_cap_dashboard_sundayschool"
+
+[[groups.items]]
+name = "events-attendance-overview"
+caption = "shots_cap_events_attendance_overview"
+
+[[groups.items]]
+name = "kiosk-guest-form"
+caption = "shots_cap_kiosk_guest_form"
+
+[[groups.items]]
+name = "dashboard-events"
+caption = "shots_cap_dashboard_events"
+
+[[groups]]
+key = "money"
+
+[[groups.items]]
+name = "dashboard-finance"
+caption = "shots_cap_dashboard_finance"
+
+[[groups.items]]
+name = "finance-deposit-reports"
+caption = "shots_cap_finance_deposit_reports"
+
+[[groups.items]]
+name = "finance-pledge-report"
+caption = "shots_cap_finance_pledge_report"
+
+[[groups]]
+key = "home"
+
+[[groups.items]]
+name = "portal-sign-in"
+caption = "shots_cap_portal_sign_in"
+
+[[groups.items]]
+name = "portal-sign-in-code"
+caption = "shots_cap_portal_sign_in_code"
+
+[[groups.items]]
+name = "portal-member-add-family-member"
+caption = "shots_cap_portal_member_add_family_member"
+
+[[groups.items]]
+name = "people-self-register-portal-member"
+caption = "shots_cap_people_self_register_portal_member"
+
+# Videos get their own section, never mixed into the device controls.
+# A handful of the best; the rest stay in the full archive below.
+
+[[videos]]
+name = "family-profile-tour"
+caption = "shots_cap_vid_family_profile_tour"
+
+[[videos]]
+name = "kiosk-child-checkin-checkout"
+caption = "shots_cap_vid_kiosk_child_checkin_checkout"
+
+[[videos]]
+name = "volunteer-staff-sunday"
+caption = "shots_cap_vid_volunteer_staff_sunday"
+
+[[videos]]
+name = "find-person-by-name"
+caption = "shots_cap_vid_find_person_by_name"
+
+[[videos]]
+name = "finance-payment-ctrl-enter"
+caption = "shots_cap_vid_finance_payment_ctrl_enter"
+
+[[videos]]
+name = "group-message-from-cart"
+caption = "shots_cap_vid_group_message_from_cart"

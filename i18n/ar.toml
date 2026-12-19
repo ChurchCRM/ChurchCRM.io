@@ -1521,3 +1521,92 @@ other = "الإعداد"
 
 [support_security_desc]
 other = "أبلغ عن الثغرات بشكل خاص عبر GitHub Security Advisories"
+
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_people]
+other = "أشخاصك وعائلاتك"
+
+[shots_group_sunday]
+other = "صباح الأحد"
+
+[shots_group_money]
+other = "المال والعطاء"
+
+[shots_group_home]
+other = "الأعضاء في المنزل"
+
+[shots_archive_summary]
+other = "تصفح كل لقطات الشاشة"
+
+[shots_archive_intro]
+other = "كل لقطات الإصدار الحالي، مجمعة حسب المجال. الجولة أعلاه هي الطريقة السريعة لرؤية ChurchCRM؛ وهذه هي المجموعة الكاملة."
+
+[shots_demo_repeat_text]
+other = "القراءة عن البرنامج لها حدود. العرض التجريبي المباشر ينشئ نسخة خاصة من ChurchCRM لك وحدك، وفيها عائلات نموذجية جاهزة."
+
+[shots_cap_dashboard_people]
+other = "ترى كنيستك كلها في لمحة واحدة: الأشخاص الجدد، وأعياد الميلاد، ومن يحتاج إلى زيارة."
+
+[shots_cap_people_directory_list]
+other = "ابحث عن أي شخص في ثوانٍ، ثم اطبع دليلًا أو ملصقات بريدية."
+
+[shots_cap_people_family_overview]
+other = "عائلة كاملة في صفحة واحدة: بيانات الاتصال والعطاء والسجل معًا."
+
+[shots_cap_people_photo_gallery]
+other = "دليل بالصور يساعد الجميع على ربط الأسماء بالوجوه."
+
+[shots_cap_people_map_find_neighbors]
+other = "شاهد العائلات على خريطة وابحث عن العائلات التي تسكن قرب بعضها."
+
+[shots_cap_dashboard_sundayschool]
+other = "فصول مدارس الأحد والمعلمون والحضور في مكان واحد."
+
+[shots_cap_events_attendance_overview]
+other = "سجّل دخول الأطفال وخروجهم بأمان واعرف من كان حاضرًا."
+
+[shots_cap_kiosk_guest_form]
+other = "يمكن للضيوف الذين يصلون دون تسجيل أن يسجلوا أنفسهم عند الكشك."
+
+[shots_cap_dashboard_events]
+other = "كل الفعاليات في تقويم واحد، من خدمات الأحد إلى المجموعات الصغيرة."
+
+[shots_cap_dashboard_finance]
+other = "مجاميع العطاء واتجاهاته، دون جداول بيانات."
+
+[shots_cap_finance_deposit_reports]
+other = "راجع كل إيداع قبل أن يذهب المال إلى البنك."
+
+[shots_cap_finance_pledge_report]
+other = "التعهدات والصناديق جنبًا إلى جنب، لتعرف دائمًا أين تقف الأمور."
+
+[shots_cap_portal_sign_in]
+other = "يسجل الأعضاء الدخول من المنزل برمز يُرسل إلى بريدهم الإلكتروني."
+
+[shots_cap_portal_sign_in_code]
+other = "رمز قصير عبر البريد الإلكتروني يجعل تسجيل دخول الأعضاء بسيطًا وآمنًا."
+
+[shots_cap_portal_member_add_family_member]
+other = "يمكن للأعضاء إضافة فرد جديد إلى العائلة من المنزل."
+
+[shots_cap_people_self_register_portal_member]
+other = "يمكن للعائلات الجديدة تسجيل نفسها، ويراجع الفريق كل تسجيل أولًا."
+
+[shots_cap_vid_family_profile_tour]
+other = "شاهد صفحة عائلة تتجمع، تفصيلًا بعد تفصيل."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "شاهد تسجيل دخول طفل وخروجه عند الكشك."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "شاهد كيف يُبنى فريق خدمة الأحد، خطوة بخطوة."
+
+[shots_cap_vid_find_person_by_name]
+other = "ابحث عن شخص بالاسم في ثوانٍ."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "أدخل دفعة من العطاءات بسرعة، واحدة تلو الأخرى."
+
+[shots_cap_vid_group_message_from_cart]
+other = "أرسل رسالة إلى مجموعة كاملة دفعة واحدة."

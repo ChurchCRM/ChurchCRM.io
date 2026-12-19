@@ -1524,3 +1524,92 @@ other = "Einrichtung"
 
 [support_security_desc]
 other = "Sicherheitslücken vertraulich über GitHub Security Advisories melden"
+
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_people]
+other = "Ihre Menschen und Familien"
+
+[shots_group_sunday]
+other = "Am Sonntagmorgen"
+
+[shots_group_money]
+other = "Geld und Spenden"
+
+[shots_group_home]
+other = "Mitglieder zu Hause"
+
+[shots_archive_summary]
+other = "Alle Screenshots ansehen"
+
+[shots_archive_intro]
+other = "Jede Aufnahme der aktuellen Version, nach Bereich gruppiert. Die Tour oben ist der schnelle Weg, ChurchCRM zu sehen; dies ist der vollständige Satz."
+
+[shots_demo_repeat_text]
+other = "Darüber zu lesen geht nur so weit. Die Live-Demo erstellt eine private Kopie von ChurchCRM nur für Sie, mit Beispielfamilien, die schon eingetragen sind."
+
+[shots_cap_dashboard_people]
+other = "Ihre ganze Gemeinde auf einen Blick: neue Menschen, Geburtstage und wer einen Besuch braucht."
+
+[shots_cap_people_directory_list]
+other = "Finden Sie jede Person in Sekunden und drucken Sie ein Verzeichnis oder Adressetiketten."
+
+[shots_cap_people_family_overview]
+other = "Eine ganze Familie auf einer Seite: Kontaktdaten, Spenden und Verlauf zusammen."
+
+[shots_cap_people_photo_gallery]
+other = "Ein Fotoverzeichnis, das allen hilft, Namen und Gesichter zu verbinden."
+
+[shots_cap_people_map_find_neighbors]
+other = "Sehen Sie Familien auf einer Karte und finden Sie die, die nahe beieinander wohnen."
+
+[shots_cap_dashboard_sundayschool]
+other = "Sonntagsschulklassen, Lehrkräfte und Anwesenheit an einem Ort."
+
+[shots_cap_events_attendance_overview]
+other = "Checken Sie Kinder sicher ein und aus und sehen Sie, wer da war."
+
+[shots_cap_kiosk_guest_form]
+other = "Gäste ohne Anmeldung können sich selbst am Kiosk registrieren."
+
+[shots_cap_dashboard_events]
+other = "Jede Veranstaltung in einem Kalender, vom Sonntagsgottesdienst bis zu Kleingruppen."
+
+[shots_cap_dashboard_finance]
+other = "Spendensummen und Trends, ganz ohne Tabelle."
+
+[shots_cap_finance_deposit_reports]
+other = "Prüfen Sie jede Einzahlung, bevor das Geld zur Bank geht."
+
+[shots_cap_finance_pledge_report]
+other = "Zusagen und Fonds Seite an Seite, damit Sie immer wissen, wo Sie stehen."
+
+[shots_cap_portal_sign_in]
+other = "Mitglieder melden sich von zu Hause mit einem Code an, der an ihre E-Mail gesendet wird."
+
+[shots_cap_portal_sign_in_code]
+other = "Ein kurzer Code per E-Mail hält die Anmeldung der Mitglieder einfach und sicher."
+
+[shots_cap_portal_member_add_family_member]
+other = "Mitglieder können von zu Hause ein neues Familienmitglied hinzufügen."
+
+[shots_cap_people_self_register_portal_member]
+other = "Neue Familien können sich selbst registrieren, und das Team prüft jede Registrierung zuerst."
+
+[shots_cap_vid_family_profile_tour]
+other = "Sehen Sie zu, wie eine Familienseite entsteht, Detail für Detail."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "Sehen Sie, wie ein Kind am Kiosk ein- und ausgecheckt wird."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "Sehen Sie, wie ein Sonntagsgottesdienst Schritt für Schritt besetzt wird."
+
+[shots_cap_vid_find_person_by_name]
+other = "Finden Sie eine Person in Sekunden über ihren Namen."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "Geben Sie eine Reihe von Gaben schnell ein, eine nach der anderen."
+
+[shots_cap_vid_group_message_from_cart]
+other = "Senden Sie eine Nachricht an eine ganze Gruppe auf einmal."

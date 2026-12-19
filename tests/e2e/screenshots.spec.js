@@ -114,9 +114,11 @@ test.describe('/screenshots/ (English)', () => {
     expect([mobile.w, mobile.h]).toEqual(['430', '932']);
   });
 
-  test('videos play from the CDN', { tag: '@responsive' }, async ({ page }) => {
+  test('videos play from the CDN, in their own section', { tag: '@responsive' }, async ({ page }) => {
+    // Videos are no longer a device toggle (#251 layer 5): they sit in
+    // their own section, plus the full archive disclosure.
     await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
-    await page.click('[data-device="videos"]');
+    expect(await page.locator('[data-device="videos"]').count()).toBe(0);
     const sources = await page.$$eval('.ed-shot-card[data-item-type="video"] source', (s) => s.map((x) => x.getAttribute('src')));
     expect(sources.length).toBeGreaterThan(0);
     for (const s of sources) expect(s).toMatch(/^https:\/\/cdn\.churchcrm\.io\/videos\/.+\.webm$/);

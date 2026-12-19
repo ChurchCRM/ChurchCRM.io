@@ -1787,3 +1787,92 @@ other = "Prefer watching the work to browsing the screens?"
 
 [shots_workflows_link]
 other = "Watch the workflows"
+
+# Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
+
+[shots_group_people]
+other = "Your people and families"
+
+[shots_group_sunday]
+other = "Sunday morning"
+
+[shots_group_money]
+other = "Money and giving"
+
+[shots_group_home]
+other = "Members at home"
+
+[shots_archive_summary]
+other = "Browse all screenshots"
+
+[shots_archive_intro]
+other = "Every capture from the current release, grouped by area. The tour above is the quick way to see ChurchCRM; this is the full set."
+
+[shots_demo_repeat_text]
+other = "Reading about it only goes so far. The live demo makes a private copy of ChurchCRM just for you, with sample families already in it."
+
+[shots_cap_dashboard_people]
+other = "See your whole church at a glance: new people, birthdays, and who needs a visit."
+
+[shots_cap_people_directory_list]
+other = "Find anyone in seconds, then print a directory or mailing labels."
+
+[shots_cap_people_family_overview]
+other = "A whole family on one page: contact details, giving, and history together."
+
+[shots_cap_people_photo_gallery]
+other = "A photo directory that helps everyone put names to faces."
+
+[shots_cap_people_map_find_neighbors]
+other = "See families on a map, and find the ones who live close to each other."
+
+[shots_cap_dashboard_sundayschool]
+other = "Sunday School classes, teachers, and attendance in one place."
+
+[shots_cap_events_attendance_overview]
+other = "Check children in and out safely, and see who was there."
+
+[shots_cap_kiosk_guest_form]
+other = "Walk-in guests can register themselves at the kiosk."
+
+[shots_cap_dashboard_events]
+other = "Every event on one calendar, from Sunday services to small groups."
+
+[shots_cap_dashboard_finance]
+other = "Giving totals and trends, without a spreadsheet."
+
+[shots_cap_finance_deposit_reports]
+other = "Review each deposit before the money goes to the bank."
+
+[shots_cap_finance_pledge_report]
+other = "Pledges and funds side by side, so you always know where things stand."
+
+[shots_cap_portal_sign_in]
+other = "Members sign in from home with a code sent to their email."
+
+[shots_cap_portal_sign_in_code]
+other = "A short code by email keeps member sign-in simple and safe."
+
+[shots_cap_portal_member_add_family_member]
+other = "Members can add a new family member from home."
+
+[shots_cap_people_self_register_portal_member]
+other = "New families can register themselves, and staff review each one first."
+
+[shots_cap_vid_family_profile_tour]
+other = "Watch a family page come together, one detail at a time."
+
+[shots_cap_vid_kiosk_child_checkin_checkout]
+other = "See a child checked in and out at the kiosk."
+
+[shots_cap_vid_volunteer_staff_sunday]
+other = "See a Sunday service staffed, step by step."
+
+[shots_cap_vid_find_person_by_name]
+other = "Find a person by name in seconds."
+
+[shots_cap_vid_finance_payment_ctrl_enter]
+other = "Enter a batch of gifts quickly, one after another."
+
+[shots_cap_vid_group_message_from_cart]
+other = "Send a message to a whole group at once."
