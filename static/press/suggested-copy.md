@@ -2,13 +2,17 @@
 
 Free to use, edit, or ignore. Written to stay accurate without frequent updates: no version numbers, release references, or counts that date quickly.
 
+## Tagline (77 characters, for capped fields)
+
+Free, open-source church management software built by churches and volunteers
+
 ## One line
 
-Free, open-source church management software built by churches and volunteers.
+Free, open-source church management software, built by a community of churches and volunteers, in 49 languages.
 
 ## Short description
 
-ChurchCRM is free, open-source church management software for people and families, groups, events and attendance, giving and financial tracking, volunteers, and reports. Churches run it on their own hosting, so their data stays theirs, and one-click and managed install routes mean setup no longer takes a technical volunteer. It runs in 49 languages and has a live browser demo with no install and no signup.
+ChurchCRM is free, open-source church management software, built by a community of churches and volunteers. It keeps people and families, groups, events and attendance, giving and financial tracking, volunteers, and reports in one place, so church leaders spend more time with people and less time managing the church. It runs on your own hosting in 49 languages, and the software itself costs nothing. Try the live demo in your browser, no signup and nothing to install.
 
 ## Longer description
 
@@ -23,9 +27,18 @@ ChurchCRM is responsive on phones and tablets, runs in 49 languages, and is read
 ## Quick fields
 
 - Pricing: Free (open source, MIT). No per-member fees. Hosting is the church's own small cost.
+- Free trial: Yes. The live demo is the free trial: https://churchcrm.io/demo.html
 - Deployment: Self-hosted, with one-click and managed install options
+- System requirements: A web server with PHP and MySQL or MariaDB (MariaDB 10.11 or MySQL 8.4 and above fully supported). Docker available.
 - Languages: 49
 - Founded: 2014
+- Category: Church Management
+- License: MIT
+- Company size: Volunteer-run, no employees
+- Headquarters: A volunteer project built by churches around the world, with no office
+- Support: Documentation, community forum and Discord, GitHub issues. No phone or live chat.
+- Training: Documentation and video tutorials
+- Overview video: https://www.youtube.com/watch?v=2JS45nGundY
 - Demo: https://churchcrm.io/demo.html
 - Install: https://churchcrm.io/install.html
 - Website: https://churchcrm.io
