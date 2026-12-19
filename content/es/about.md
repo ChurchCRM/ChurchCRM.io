@@ -31,7 +31,7 @@ ChurchCRM es un proyecto comunitario. Lo mantienen desarrolladores, pastores, ad
 
 ## Una comunidad internacional
 
-ChurchCRM acumula más de 50.000 descargas y se usa en congregaciones de todo el mundo. Está traducido por completo a 49 variantes lingüísticas y regionales.
+ChurchCRM acumula más de 50.000 descargas y se usa en congregaciones de todo el mundo. Está traducido a 49 variantes lingüísticas y regionales por voluntarios, y las traducciones mejoran con cada versión.
 
 En la comunidad participan:
 
@@ -69,7 +69,7 @@ ChurchCRM es un sistema integral de gestión de iglesias (ChMS) que permite a la
 - **Coordinar el ministerio** organizando grupos y haciendo seguimiento de las inscripciones a actividades de voluntariado
 - **Dar acceso a los miembros** mediante un portal donde pueden actualizar sus propios datos
 - **Generar informes** sobre tendencias de asistencia y donaciones, recibir recordatorios de cumpleaños y exportar datos
-- **Usar ChurchCRM en tu idioma**, con traducciones completas para 49 variantes lingüísticas y regionales
+- **Usar ChurchCRM en tu idioma**, con traducciones de voluntarios para 49 variantes lingüísticas y regionales, que mejoran con cada versión
 
 ---
 

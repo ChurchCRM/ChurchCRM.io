@@ -61,7 +61,7 @@ Word spread. A church in one state heard about it. Then another. Then another. C
 
 Then something unexpected happened: people started translating it. Volunteers from other countries saw the project and thought, *"My church needs this in Spanish."* Or German. Or Tagalog. Or Swahili. Instead of the software being trapped in English, it began to serve a global Church.
 
-Today, ChurchCRM is fully translated across 49 locales.
+Today, ChurchCRM is translated into 49 locales by volunteers, and the translations keep improving with every release.
 
 ---
 

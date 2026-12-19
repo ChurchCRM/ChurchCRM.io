@@ -31,7 +31,7 @@ ChurchCRM isn't a product made by a company. It's a project maintained by a glob
 
 ## A Global Community
 
-ChurchCRM has 50,000+ lifetime downloads and is used by congregations around the world. It is fully translated across 49 locales.
+ChurchCRM has 50,000+ lifetime downloads and is used by congregations around the world. It is translated into 49 locales by volunteers, and the translations keep improving with every release.
 
 The community includes:
 
@@ -69,7 +69,7 @@ ChurchCRM is a comprehensive church management system (ChMS) that helps congrega
 - **Coordinate ministry** — Organize ministry groups and track volunteer opportunity sign-ups
 - **Member access** — A self-service portal where members update their own information
 - **Generate reports** — Attendance trends, giving patterns, birthday reminders, and exports
-- **Use ChurchCRM in your language** — Fully translated across 49 locales
+- **Use ChurchCRM in your language** — Translated into 49 locales by volunteers, and the translations keep improving with every release
 
 ---
 

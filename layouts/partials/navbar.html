@@ -139,6 +139,10 @@
             {{- $currentLang := .Language.Lang -}}
             {{- $langLabels := dict "en" "English" "es" "Español" "pt" "Português" "zh" "中文" "fr" "Français" "ru" "Русский" "de" "Deutsch" "ar" "العربية" -}}
             {{- $transMap := dict $currentLang .RelPermalink -}}
+            {{- /* Pages that exist only in English say so in the menu: without
+                   a translation the entry lands on that language's home page,
+                   and the note keeps that from being a silent change of page. */ -}}
+            {{- $englishOnly := dict "en" "(English only)" "es" "(solo en inglés)" "pt" "(somente em inglês)" "zh" "（仅英文）" "fr" "(en anglais seulement)" "ru" "(только на английском)" "de" "(nur auf Englisch)" "ar" "(بالإنجليزية فقط)" -}}
             {{- range .Translations -}}{{- $transMap = merge $transMap (dict .Language.Lang .RelPermalink) -}}{{- end -}}
             <ul class="navbar-nav ms-lg-4">
                 <li class="nav-item dropdown">
@@ -157,7 +161,7 @@
                             <a class="dropdown-item {{ if eq $lang $currentLang }}active fw-semibold{{ end }}"
                                href="{{ $href }}"
                                hreflang="{{ $lang }}"
-                               {{ if eq $lang "ar" }}dir="rtl"{{ end }}>{{ index $langLabels $lang | default ($lang | upper) }}</a>
+                               {{ if eq $lang "ar" }}dir="rtl"{{ end }}>{{ index $langLabels $lang | default ($lang | upper) }}{{ if and (ne $lang $currentLang) (not (index $transMap $lang)) }} <span class="ed-lang-note">{{ index $englishOnly $lang }}</span>{{ end }}</a>
                         </li>
                         {{ end }}
                     </ul>
