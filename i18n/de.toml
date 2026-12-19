@@ -450,7 +450,7 @@ other = "Organisieren Sie Gemeindegruppen und verfolgen Sie Anmeldungen für fre
 other = "Globale Sprachunterstützung"
 
 [demo_lang_subtitle]
-other = "ChurchCRM ist für 49 Sprach- und Regionaleinstellungen vollständig übersetzt."
+other = "ChurchCRM wird von Freiwilligen in 49 Sprach- und Regionaleinstellungen übersetzt, und die Übersetzungen werden mit jeder Version besser."
 
 [demo_lang_missing]
 other = "Ihre Sprache fehlt?"
@@ -1613,3 +1613,14 @@ other = "Geben Sie eine Reihe von Gaben schnell ein, eine nach der anderen."
 
 [shots_cap_vid_group_message_from_cart]
 other = "Senden Sie eine Nachricht an eine ganze Gruppe auf einmal."
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "Nach Thema stöbern"
+
+[blog_newer]
+other = "Neuere Beiträge"
+
+[blog_older]
+other = "Ältere Beiträge"

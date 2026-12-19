@@ -1,7 +1,7 @@
 ---
 title: "A Fresh Look for ChurchCRM: How Our Interface Has Grown With You"
 date: "2026-04-05"
-lastmod: "2026-11-28"
+lastmod: "2026-12-19"
 author: "George Dawoud"
 description: "ChurchCRM version 7.1.0 brings a clean, modern interface built for church admins and staff on tablets and desktops. Here's how far we've come."
 summary: "ChurchCRM 7.1.0 ships the most significant visual redesign in the project's history — here's how the interface has evolved over the past decade."
@@ -37,7 +37,7 @@ Released on Easter Sunday 2026, the new design is built around how church staff 
 
 ## What's Coming Next
 
-The team is working on dedicated mobile apps for pastors on hospital visits and volunteers handling check-in.
+More of the same work: the remaining screens get the same cleanup, one module at a time. ChurchCRM runs in the browser on phones and tablets today, and that is where the work stays focused.
 
 ## Try the New Interface
 

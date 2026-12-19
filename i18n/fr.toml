@@ -446,7 +446,7 @@ other = "Organisez les groupes de ministère et suivez les inscriptions aux acti
 other = "Support Linguistique Mondial"
 
 [demo_lang_subtitle]
-other = "ChurchCRM est intégralement traduit dans 49 variantes linguistiques et régionales."
+other = "ChurchCRM est traduit en 49 langues et variantes régionales par des bénévoles, et les traductions s’améliorent à chaque version."
 
 [demo_lang_missing]
 other = "Votre langue manque ?"
@@ -1610,3 +1610,14 @@ other = "Saisissez un lot de dons rapidement, l'un après l'autre."
 
 [shots_cap_vid_group_message_from_cart]
 other = "Envoyez un message à tout un groupe en une fois."
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "Parcourir par sujet"
+
+[blog_newer]
+other = "Articles plus récents"
+
+[blog_older]
+other = "Articles plus anciens"

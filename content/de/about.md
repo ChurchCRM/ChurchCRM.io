@@ -31,7 +31,7 @@ ChurchCRM ist ein Projekt, das Freiwillige aus aller Welt betreuen. Dazu gehöre
 
 ## Eine weltweite Gemeinschaft
 
-ChurchCRM wurde insgesamt mehr als 50.000 Mal heruntergeladen und wird von Gemeinden auf der ganzen Welt eingesetzt. Die Software ist vollständig in 49 Sprach- und Regionalvarianten übersetzt.
+ChurchCRM wurde insgesamt mehr als 50.000 Mal heruntergeladen und wird von Gemeinden auf der ganzen Welt eingesetzt. Die Software wird von Freiwilligen in 49 Sprach- und Regionalvarianten übersetzt, und die Übersetzungen werden mit jeder Version besser.
 
 Zur Gemeinschaft gehören:
 
@@ -69,7 +69,7 @@ ChurchCRM ist ein umfassendes System zur Gemeindeverwaltung (ChMS). Gemeinden k�
 - **Gemeindearbeit koordinieren**, Gruppen organisieren und Anmeldungen für ehrenamtliche Aufgaben verfolgen
 - **Mitgliedern Zugang geben**, damit sie ihre Daten in einem eigenen Portal aktualisieren können
 - **Berichte erstellen**, Entwicklungen bei Anwesenheit und Spenden auswerten, an Geburtstage erinnern und Daten exportieren
-- **ChurchCRM in der eigenen Sprache nutzen**, mit vollständigen Übersetzungen für 49 Sprach- und Regionalvarianten
+- **ChurchCRM in der eigenen Sprache nutzen**, mit Übersetzungen von Freiwilligen für 49 Sprach- und Regionalvarianten, die mit jeder Version besser werden
 
 ---
 

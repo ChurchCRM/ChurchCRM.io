@@ -446,7 +446,7 @@ other = "组织事工小组并跟踪志愿服务报名。"
 other = "全球语言支持"
 
 [demo_lang_subtitle]
-other = "ChurchCRM 已完整翻译为 49 种语言及地区版本。"
+other = "ChurchCRM 由志愿者翻译为 49 种语言及地区版本，翻译质量随每个版本不断改进。"
 
 [demo_lang_missing]
 other = "没有您的语言？"
@@ -1610,3 +1610,14 @@ other = "快速录入一批奉献，一笔接一笔。"
 
 [shots_cap_vid_group_message_from_cart]
 other = "一次向整个小组发送消息。"
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "按主题浏览"
+
+[blog_newer]
+other = "较新的文章"
+
+[blog_older]
+other = "较早的文章"

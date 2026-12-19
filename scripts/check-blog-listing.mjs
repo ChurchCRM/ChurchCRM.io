@@ -66,8 +66,19 @@ for (const lang of readdirSync(contentDir)) {
   if (!existsSync(blogDir)) continue;
 
   const prefix = lang === defaultLanguage ? "" : `/${lang}`;
-  const indexFile = path.join(publicDir, prefix, "blog", "index.html");
-  const indexHtml = existsSync(indexFile) ? readFileSync(indexFile, "utf8") : "";
+  const blogOutDir = path.join(publicDir, prefix, "blog");
+  // The index is paginated (#251 layer 6): a post counts as listed when it
+  // is linked from the first page or any /blog/page/N/ page.
+  let indexHtml = "";
+  const indexFile = path.join(blogOutDir, "index.html");
+  if (existsSync(indexFile)) indexHtml += readFileSync(indexFile, "utf8");
+  const pageDir = path.join(blogOutDir, "page");
+  if (existsSync(pageDir)) {
+    for (const n of readdirSync(pageDir)) {
+      const f = path.join(pageDir, n, "index.html");
+      if (existsSync(f)) indexHtml += readFileSync(f, "utf8");
+    }
+  }
 
   for (const entry of readdirSync(blogDir)) {
     if (!entry.endsWith(".md") || entry.startsWith("_")) continue;

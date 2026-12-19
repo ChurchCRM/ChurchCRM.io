@@ -446,7 +446,7 @@ other = "نظّم مجموعات الخدمة وتابع التسجيل في ف�
 other = "دعم لغات عالمي"
 
 [demo_lang_subtitle]
-other = "ChurchCRM مترجم بالكامل إلى 49 لغة وصيغة محلية."
+other = "يُترجم ChurchCRM إلى 49 لغة وصيغة محلية بفضل متطوعين، وتتحسن الترجمات مع كل إصدار."
 
 [demo_lang_missing]
 other = "هل لغتك غير موجودة؟"
@@ -1610,3 +1610,14 @@ other = "أدخل دفعة من العطاءات بسرعة، واحدة تلو 
 
 [shots_cap_vid_group_message_from_cart]
 other = "أرسل رسالة إلى مجموعة كاملة دفعة واحدة."
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "تصفح حسب الموضوع"
+
+[blog_newer]
+other = "المقالات الأحدث"
+
+[blog_older]
+other = "المقالات الأقدم"

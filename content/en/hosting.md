@@ -18,7 +18,7 @@ If your church has no technical staff, start with PikaPods or, if you already pa
 | --- | --- | --- | --- |
 | Softaculous | Churches that already pay for web hosting | Included with your hosting | Your hosting company |
 | PikaPods | Running right away, with no server to look after | From US$2.35 a month | PikaPods |
-| RepoCloud | Your own server, without administering it yourself | See RepoCloud for current pricing | RepoCloud |
+| RepoCloud | Your own server, with the install done for you | See RepoCloud for current pricing | You |
 | InterServer | Verified nonprofit churches in the United States | Free hosting account; a domain name is separate | InterServer |
 | Docker | Churches with someone who can look after a server | The cost of your server | You |
 | Your own server (VPS) | Full control over the setup | The cost of your server | You |
@@ -45,6 +45,12 @@ Softaculous carries the current ChurchCRM release. You fill in a short form, and
 
 **[PikaPods](https://www.pikapods.com/apps/churchcrm)** is a hosting service built for open-source software like ChurchCRM. It starts at US$2.35 a month, and your copy is ready in about a minute.
 
+<div style="border:1px solid rgba(21,25,30,0.15);border-radius:12px;padding:20px 24px;margin:16px 0 8px;max-width:560px">
+<p style="margin:0 0 4px"><strong>PikaPods</strong></p>
+<p style="margin:0 0 14px">From US$2.35 a month. Your copy of ChurchCRM is ready in about a minute, and PikaPods looks after the server for you.</p>
+<a class="btn-ed" href="https://www.pikapods.com/apps/churchcrm">Open ChurchCRM on PikaPods</a>
+</div>
+
 PikaPods looks after the running of it: updates are tested before they reach your copy, and nightly backups can go to storage you control once you turn them on. You can use your own domain name with a free security certificate.
 
 It suits a church that wants ChurchCRM running right away, with no server to look after at all.
@@ -55,9 +61,9 @@ It suits a church that wants ChurchCRM running right away, with no server to loo
 
 ### RepoCloud
 
-**[RepoCloud](https://repocloud.io/details/churchcrm/)** gives your church its own small private server. RepoCloud's assistant installs ChurchCRM on that server following our own installation guide, and RepoCloud looks after the server side for you.
+**[RepoCloud](https://repocloud.io/details/churchcrm/)** gives your church its own small private server, with full access to it (root SSH). RepoCloud's assistant installs ChurchCRM on that server for you, following our own installation guide.
 
-It suits a church that wants its own copy running on its own server, without looking after the server itself.
+After the install, looking after the server is up to you. It suits a church that wants its own server and has someone comfortable looking after one, but would rather not do the install itself.
 
 ### InterServer
 

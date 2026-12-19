@@ -462,7 +462,7 @@ other = "Organize ministry groups and track volunteer opportunity sign-ups."
 other = "Global Language Support"
 
 [demo_lang_subtitle]
-other = "ChurchCRM is fully translated across 49 locales."
+other = "ChurchCRM is translated into 49 locales by volunteers, and the translations keep improving with every release."
 
 [demo_lang_missing]
 other = "Missing your language?"
@@ -1876,3 +1876,14 @@ other = "Enter a batch of gifts quickly, one after another."
 
 [shots_cap_vid_group_message_from_cart]
 other = "Send a message to a whole group at once."
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "Browse by topic"
+
+[blog_newer]
+other = "Newer posts"
+
+[blog_older]
+other = "Older posts"
