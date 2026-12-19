@@ -114,9 +114,17 @@ test.describe('/screenshots/ (English)', () => {
     expect([mobile.w, mobile.h]).toEqual(['430', '932']);
   });
 
-  test('videos play from the CDN, in their own section', { tag: '@responsive' }, async ({ page }) => {
-    // Videos are no longer a device toggle (#251 layer 5): they sit in
-    // their own section, plus the full archive disclosure.
+  test('every visitor link has a section, and clicking a capture enlarges it in place', async ({ page }) => {
+    await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
+    for (const a of await page.locator('.ed-shot-nav a').all()) {
+      await expect(page.locator(`section${await a.getAttribute('href')}`)).toHaveCount(1);
+    }
+    await page.locator('.ed-shot-link').first().click();
+    await expect(page.locator('dialog.ed-shot-dialog')).toBeVisible();
+  });
+
+  test('videos play from the CDN', { tag: '@responsive' }, async ({ page }) => {
+    // Videos are not a device toggle: they sit with the visitor they help.
     await page.goto('/screenshots/', { waitUntil: 'domcontentloaded' });
     expect(await page.locator('[data-device="videos"]').count()).toBe(0);
     const sources = await page.$$eval('.ed-shot-card[data-item-type="video"] source', (s) => s.map((x) => x.getAttribute('src')));

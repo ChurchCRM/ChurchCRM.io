@@ -1,46 +1,75 @@
-# Curated screenshots page (issue #251, layer 5).
-#
-# The page shows this short, visitor-facing set, grouped by the job the
-# visitor came to do. Captions live in i18n/*.toml under the key named
-# here, written for church visitors. They are stored apart from the
-# capture pipeline on purpose: the manifest's own titles and purposes are
-# instructions for whoever runs the captures and must never reach the
-# page. The full manifest still appears on the page, behind the
-# "Browse all screenshots" disclosure at the foot.
-#
-# "name" is the capture name in the CDN manifest. A capture is shown in
-# every locale the manifest has it for; locales without that capture
-# simply skip the card.
+# Screenshots page: one group per kind of visitor. The first item is shown large.
+# "name" is the capture name in the CDN manifest; captions live in i18n/*.toml.
+# Captures not listed here appear under "more screens" at the foot.
 
 [[groups]]
-key = "people"
+key = "pastor"
 
 [[groups.items]]
 name = "dashboard-people"
 caption = "shots_cap_dashboard_people"
 
 [[groups.items]]
-name = "people-directory-list"
-caption = "shots_cap_people_directory_list"
-
-[[groups.items]]
 name = "people-family-overview"
 caption = "shots_cap_people_family_overview"
+
+[[groups.items]]
+name = "people-map-find-neighbors"
+caption = "shots_cap_people_map_find_neighbors"
+
+[[groups.items]]
+name = "person-confession-fields-in-editor"
+caption = "shots_cap_person_confession_fields_in_editor"
+
+[[groups.items]]
+name = "person-inactive-profile"
+caption = "shots_cap_person_inactive_profile"
+
+[[groups.videos]]
+name = "family-profile-tour"
+caption = "shots_cap_vid_family_profile_tour"
+
+[[groups.videos]]
+name = "find-neighbors-search"
+caption = "shots_cap_vid_find_neighbors_search"
+
+[[groups.videos]]
+name = "register-first-time-visitor"
+caption = "shots_cap_vid_register_first_time_visitor"
+
+[[groups]]
+key = "office"
+
+[[groups.items]]
+name = "people-directory-list"
+caption = "shots_cap_people_directory_list"
 
 [[groups.items]]
 name = "people-photo-gallery"
 caption = "shots_cap_people_photo_gallery"
 
 [[groups.items]]
-name = "people-map-find-neighbors"
-caption = "shots_cap_people_map_find_neighbors"
+name = "email-composer-form"
+caption = "shots_cap_email_composer_form"
+
+[[groups.items]]
+name = "events-calendar-overview"
+caption = "shots_cap_events_calendar_overview"
+
+[[groups.items]]
+name = "people-self-register-portal-member"
+caption = "shots_cap_people_self_register_portal_member"
+
+[[groups.videos]]
+name = "find-person-by-name"
+caption = "shots_cap_vid_find_person_by_name"
+
+[[groups.videos]]
+name = "group-message-from-cart"
+caption = "shots_cap_vid_group_message_from_cart"
 
 [[groups]]
 key = "sunday"
-
-[[groups.items]]
-name = "dashboard-sundayschool"
-caption = "shots_cap_dashboard_sundayschool"
 
 [[groups.items]]
 name = "events-attendance-overview"
@@ -51,8 +80,24 @@ name = "kiosk-guest-form"
 caption = "shots_cap_kiosk_guest_form"
 
 [[groups.items]]
+name = "dashboard-sundayschool"
+caption = "shots_cap_dashboard_sundayschool"
+
+[[groups.items]]
+name = "volunteer-occurrence-staffing"
+caption = "shots_cap_volunteer_occurrence_staffing"
+
+[[groups.items]]
 name = "dashboard-events"
 caption = "shots_cap_dashboard_events"
+
+[[groups.videos]]
+name = "kiosk-child-checkin-checkout"
+caption = "shots_cap_vid_kiosk_child_checkin_checkout"
+
+[[groups.videos]]
+name = "volunteer-staff-sunday"
+caption = "shots_cap_vid_volunteer_staff_sunday"
 
 [[groups]]
 key = "money"
@@ -62,15 +107,31 @@ name = "dashboard-finance"
 caption = "shots_cap_dashboard_finance"
 
 [[groups.items]]
-name = "finance-deposit-reports"
-caption = "shots_cap_finance_deposit_reports"
+name = "finance-deposit-entry"
+caption = "shots_cap_finance_deposit_entry"
 
 [[groups.items]]
 name = "finance-pledge-report"
 caption = "shots_cap_finance_pledge_report"
 
+[[groups.items]]
+name = "finance-deposit-reports"
+caption = "shots_cap_finance_deposit_reports"
+
+[[groups.videos]]
+name = "finance-payment-ctrl-enter"
+caption = "shots_cap_vid_finance_payment_ctrl_enter"
+
 [[groups]]
-key = "home"
+key = "members"
+
+[[groups.items]]
+name = "portal-member-home"
+caption = "shots_cap_portal_member_home"
+
+[[groups.items]]
+name = "portal-member-family"
+caption = "shots_cap_portal_member_family"
 
 [[groups.items]]
 name = "portal-sign-in"
@@ -85,32 +146,13 @@ name = "portal-member-add-family-member"
 caption = "shots_cap_portal_member_add_family_member"
 
 [[groups.items]]
-name = "people-self-register-portal-member"
-caption = "shots_cap_people_self_register_portal_member"
+name = "volunteer-portal-schedule"
+caption = "shots_cap_volunteer_portal_schedule"
 
-# Videos get their own section, never mixed into the device controls.
-# A handful of the best; the rest stay in the full archive below.
+[[groups.items]]
+name = "portal-member-calendar"
+caption = "shots_cap_portal_member_calendar"
 
-[[videos]]
-name = "family-profile-tour"
-caption = "shots_cap_vid_family_profile_tour"
-
-[[videos]]
-name = "kiosk-child-checkin-checkout"
-caption = "shots_cap_vid_kiosk_child_checkin_checkout"
-
-[[videos]]
-name = "volunteer-staff-sunday"
-caption = "shots_cap_vid_volunteer_staff_sunday"
-
-[[videos]]
-name = "find-person-by-name"
-caption = "shots_cap_vid_find_person_by_name"
-
-[[videos]]
-name = "finance-payment-ctrl-enter"
-caption = "shots_cap_vid_finance_payment_ctrl_enter"
-
-[[videos]]
-name = "group-message-from-cart"
-caption = "shots_cap_vid_group_message_from_cart"
+[[groups.videos]]
+name = "portal-member-update-address"
+caption = "shots_cap_vid_portal_member_update_address"

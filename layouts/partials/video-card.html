@@ -1,0 +1,11 @@
+<figure class="ed-shot-card" data-item-type="video">
+    <div class="ed-shot">
+        <video class="ed-shot-video" width="100%" height="auto" controls preload="metadata">
+            <source src="{{ .cdn }}/{{ .entry.relativePath }}" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    <figcaption class="ed-meta" style="margin-top:12px">
+        <span class="ed-list-label" style="display:block">{{ .caption }}</span>
+    </figcaption>
+</figure>

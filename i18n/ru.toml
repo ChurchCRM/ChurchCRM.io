@@ -1442,7 +1442,7 @@ other = "Чего церкви добиваются с ChurchCRM"
 other = "ChurchCRM на любом экране"
 
 [shots_lead]
-other = "Реальные скриншоты работающей установки ChurchCRM с демонстрационными данными — это не макеты. Переключайтесь между компьютером, планшетом, телефоном и видео, чтобы увидеть, как каждый экран адаптируется и как работают функции."
+other = "Выберите свою роль и посмотрите нужные экраны: компьютер, планшет или телефон. Данные вымышленные."
 
 [shots_device_desktop]
 other = "Компьютер"
@@ -1524,23 +1524,17 @@ other = "Сообщайте об уязвимостях конфиденциал
 
 # Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
 
-[shots_group_people]
-other = "Ваши люди и семьи"
-
 [shots_group_sunday]
-other = "Воскресное утро"
+other = "Помощники по воскресеньям"
 
 [shots_group_money]
-other = "Деньги и пожертвования"
-
-[shots_group_home]
-other = "Члены церкви дома"
+other = "Казначеи"
 
 [shots_archive_summary]
-other = "Смотреть все скриншоты"
+other = "Другие экраны"
 
 [shots_archive_intro]
-other = "Все снимки текущей версии, сгруппированные по областям. Обзор выше — быстрый способ увидеть ChurchCRM; здесь полный набор."
+other = "Остальные экраны текущей версии по разделам."
 
 [shots_demo_repeat_text]
 other = "Читать описание можно лишь до определённого предела. Живая демонстрация создаёт личную копию ChurchCRM только для вас, с уже внесёнными примерами семей."
@@ -1621,3 +1615,66 @@ other = "Более новые записи"
 
 [blog_older]
 other = "Более ранние записи"
+
+[shots_group_pastor]
+other = "Пасторы и священники"
+
+[shots_group_office]
+other = "Церковный офис"
+
+[shots_group_members]
+other = "Прихожане"
+
+[shots_group_pastor_lead]
+other = "Знайте своих людей: кто новый, кто перестал приходить и кого навестить."
+
+[shots_group_office_lead]
+other = "Справочники, сообщения и календарь без бумажной волокиты."
+
+[shots_group_sunday_lead]
+other = "Отмечайте детей, встречайте гостей и смотрите, кто служит."
+
+[shots_group_money_lead]
+other = "Вносите пожертвования один раз и получайте отчёты по фондам и обещаниям."
+
+[shots_group_members_lead]
+other = "Семьи входят из дома и сами обновляют свои данные."
+
+[shots_cap_person_confession_fields_in_editor]
+other = "Добавляйте поля своей традиции, например дату последней исповеди."
+
+[shots_cap_person_inactive_profile]
+other = "Сохраняйте историю тех, кто переехал или перестал приходить."
+
+[shots_cap_email_composer_form]
+other = "Пишите семье или целой группе с одного экрана."
+
+[shots_cap_events_calendar_overview]
+other = "Богослужения, встречи и группы в одном календаре."
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "Сразу видно, какие воскресные служения ещё не заняты."
+
+[shots_cap_finance_deposit_entry]
+other = "Быстро вносите пожертвования, по одному депозиту."
+
+[shots_cap_portal_member_home]
+other = "Простая главная страница для прихожан на любом телефоне."
+
+[shots_cap_portal_member_family]
+other = "Прихожане сами проверяют данные своей семьи."
+
+[shots_cap_volunteer_portal_schedule]
+other = "Волонтёры видят, когда они служат."
+
+[shots_cap_portal_member_calendar]
+other = "Церковный календарь для прихожан."
+
+[shots_cap_vid_find_neighbors_search]
+other = "Планируйте посещения семей, живущих рядом."
+
+[shots_cap_vid_register_first_time_visitor]
+other = "Встретьте гостя, пришедшего впервые."
+
+[shots_cap_vid_portal_member_update_address]
+other = "Прихожанин обновляет адрес семьи."

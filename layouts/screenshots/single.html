@@ -5,13 +5,12 @@
 {{/*
     Screenshots page (rebuilt for issue #251, layer 5).
 
-    The page leads with a short curated set from data/screenshots.toml,
-    grouped by the visitor's job, with visitor captions from the i18n
+    The page has one section per kind of visitor, from
+    data/screenshots.toml, with visitor captions from the i18n
     files. Captions live apart from the capture pipeline on purpose: the
     manifest's purposes are instructions for whoever runs the captures
-    and never reach this page. Videos sit in their own section. The full
-    manifest archive is still here, behind the disclosure at the foot,
-    so nothing is lost; its cards carry titles only.
+    and never reach this page. Everything not featured is listed, open,
+    at the foot; those cards carry titles only.
 
     Captures come from the manifest published at <cdnBase>/manifest.json.
     Cards are built from the desktop entries; the tablet and mobile
@@ -86,33 +85,56 @@
     </div>
 </section>
 
-<!-- ============ CONTROLS: device and language ============ -->
-<section class="ed-container" style="padding-bottom:clamp(24px,3vw,32px);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-    <div class="ed-device-toggle" role="group" aria-label="{{ i18n "shots_device_aria" }}">
-        <button type="button" class="ed-device-toggle-btn active" data-device="desktop">{{ i18n "shots_device_desktop" }}</button>
-        <button type="button" class="ed-device-toggle-btn" data-device="tablet">{{ i18n "shots_device_tablet" }}</button>
-        <button type="button" class="ed-device-toggle-btn" data-device="mobile">{{ i18n "shots_device_mobile" }}</button>
-        {{- if gt (len $ordered) 1 }}
-        <select id="locale-selector" class="ed-device-toggle-btn" style="padding:6px 12px;background:transparent;border:1px solid rgba(21,25,30,0.2);border-radius:6px;cursor:pointer;font-size:14px" aria-label="{{ i18n "shots_language_aria" }}">
-            {{- range $ordered }}
-            <option value="{{ . }}" {{- if eq . $currentLang }} selected{{- end }}>{{ index $langNames . | default (upper .) }}</option>
-            {{- end }}
-        </select>
-        {{- end }}
-    </div>
-</section>
+{{- /* Every published file, so no card points at a capture that does not exist */ -}}
+{{- $files := dict -}}
+{{- range $manifest }}{{ $files = merge $files (dict .relativePath true) }}{{ end -}}
+{{- $featured := dict -}}
+{{- $featuredVideos := dict -}}
+{{- range site.Data.screenshots.groups -}}
+  {{- range .items }}{{ $featured = merge $featured (dict .name true) }}{{ end -}}
+  {{- range .videos }}{{ $featuredVideos = merge $featuredVideos (dict .name true) }}{{ end -}}
+{{- end -}}
 
-<!-- ============ CURATED TOUR, GROUPED BY THE VISITOR'S JOB ============ -->
+<!-- ============ STICKY BAR: who you are, device, language ============ -->
+<div class="ed-shot-bar">
+    <div class="ed-container ed-shot-bar-inner">
+        <nav class="ed-shot-nav" aria-label="{{ i18n "shots_area_aria" }}">
+            {{- range site.Data.screenshots.groups }}
+            <a href="#{{ .key }}">{{ i18n (printf "shots_group_%s" .key) }}</a>
+            {{- end }}
+        </nav>
+        <div class="ed-device-toggle" role="group" aria-label="{{ i18n "shots_device_aria" }}">
+            <button type="button" class="ed-device-toggle-btn active" data-device="desktop">{{ i18n "shots_device_desktop" }}</button>
+            <button type="button" class="ed-device-toggle-btn" data-device="tablet">{{ i18n "shots_device_tablet" }}</button>
+            <button type="button" class="ed-device-toggle-btn" data-device="mobile">{{ i18n "shots_device_mobile" }}</button>
+            {{- if gt (len $ordered) 1 }}
+            <select id="locale-selector" class="ed-device-toggle-btn" aria-label="{{ i18n "shots_language_aria" }}">
+                {{- range $ordered }}
+                <option value="{{ . }}" {{- if eq . $currentLang }} selected{{- end }}>{{ index $langNames . | default (upper .) }}</option>
+                {{- end }}
+            </select>
+            {{- end }}
+        </div>
+    </div>
+</div>
+
+<!-- ============ ONE SECTION PER KIND OF VISITOR ============ -->
 {{- range $gi, $group := site.Data.screenshots.groups }}
-<section class="ed-container ed-section ed-section--flush-top">
-    <h2 class="ed-h3" style="margin-bottom:24px">{{ i18n (printf "shots_group_%s" $group.key) }}</h2>
+<section id="{{ $group.key }}" class="ed-container ed-section ed-shot-section">
+    <h2 class="ed-h2">{{ i18n (printf "shots_group_%s" $group.key) }}</h2>
+    <p class="ed-body" style="margin-block:12px 28px;max-width:640px">{{ i18n (printf "shots_group_%s_lead" $group.key) }}</p>
     <div class="ed-shot-grid">
-        {{- range $group.items }}
-        {{- $item := . -}}
+        {{- range $i, $item := $group.items }}
         {{- range $ordered }}
         {{- with index $shotsByKey (printf "%s|%s" $item.name .) }}
-        {{- partial "shot-card.html" (dict "entry" . "cdn" $cdn "currentLang" $currentLang "caption" (i18n $item.caption)) }}
+        {{- partial "shot-card.html" (dict "entry" . "cdn" $cdn "files" $files "currentLang" $currentLang "caption" (i18n $item.caption) "lead" (eq $i 0)) }}
         {{- end }}
+        {{- end }}
+        {{- end }}
+        {{- range $group.videos }}
+        {{- $item := . -}}
+        {{- with index $videosByName $item.name }}
+        {{- partial "video-card.html" (dict "entry" . "cdn" $cdn "caption" (i18n $item.caption)) }}
         {{- end }}
         {{- end }}
     </div>
@@ -128,78 +150,43 @@
 {{- end }}
 {{- end }}
 
-<!-- ============ VIDEOS, IN THEIR OWN SECTION ============ -->
-<section class="ed-container ed-section ed-section--flush-top">
-    <h2 class="ed-h3" style="margin-bottom:24px">{{ i18n "shots_recordings_heading" }}</h2>
-    <div class="ed-shot-grid">
-        {{- range site.Data.screenshots.videos }}
-        {{- $item := . -}}
-        {{- with index $videosByName $item.name }}
-        <figure class="ed-shot-card" data-item-type="video">
-            <div class="ed-shot">
-                <video class="ed-shot-video" width="100%" height="auto" controls preload="none">
-                    <source src="{{ printf "%s/%s" $cdn .relativePath }}" type="video/webm">
-                    Your browser does not support the video tag.
-                </video>
-            </div>
-            <figcaption class="ed-meta" style="margin-top:12px">
-                <span class="ed-list-label" style="display:block">{{ i18n $item.caption }}</span>
-            </figcaption>
-        </figure>
-        {{- end }}
-        {{- end }}
+<!-- ============ EVERYTHING ELSE, IN THE OPEN ============ -->
+<section class="ed-container ed-section">
+    <h2 class="ed-h2">{{ i18n "shots_archive_summary" }}</h2>
+    <p class="ed-body" style="margin-top:12px;max-width:640px">{{ i18n "shots_archive_intro" }}</p>
+    {{- $extraCats := slice -}}
+    {{- range $manifest -}}
+      {{- if and .category (not (in $categoryOrder .category)) (not (in $extraCats .category)) -}}
+        {{- $extraCats = $extraCats | append .category -}}
+      {{- end -}}
+    {{- end -}}
+    {{- range ($categoryOrder | append $extraCats) }}
+    {{- $category := . }}
+    {{- $shots := slice -}}
+    {{- $vids := slice -}}
+    {{- range $manifest -}}
+      {{- if eq .category $category -}}
+        {{- if and (eq .type "screenshot") (eq .device "desktop") (not (index $featured .name)) }}{{ $shots = $shots | append . }}{{ end -}}
+        {{- if and (eq .type "video") (not (index $featuredVideos .name)) }}{{ $vids = $vids | append . }}{{ end -}}
+      {{- end -}}
+    {{- end }}
+    {{- if or $shots $vids }}
+    <div style="margin-top:36px">
+        <h3 style="margin-bottom:20px">{{ with index $catKeys $category }}{{ i18n . }}{{ else }}{{ $category }}{{ end }}</h3>
+        <div class="ed-shot-grid ed-shot-grid--compact">
+            {{- range sort $shots "title" }}
+            {{- partial "shot-card.html" (dict "entry" . "cdn" $cdn "files" $files "currentLang" $currentLang) }}
+            {{- end }}
+            {{- range sort $vids "title" }}
+            {{- partial "video-card.html" (dict "entry" . "cdn" $cdn "caption" .title) }}
+            {{- end }}
+        </div>
     </div>
+    {{- end }}
+    {{- end }}
 </section>
 
-<!-- ============ FULL ARCHIVE, BEHIND A DISCLOSURE ============ -->
-<section class="ed-container ed-section ed-section--flush-top">
-    <details>
-        <summary class="ed-h3" style="cursor:pointer">{{ i18n "shots_archive_summary" }}</summary>
-        <p class="ed-body" style="margin-top:16px;max-width:640px">{{ i18n "shots_archive_intro" }}</p>
-        {{- $curatedVideoNames := slice -}}
-        {{- range site.Data.screenshots.videos }}{{ $curatedVideoNames = $curatedVideoNames | append .name }}{{ end -}}
-        {{- $extraCats := slice -}}
-        {{- range $manifest -}}
-          {{- if and .category (not (in $categoryOrder .category)) (not (in $extraCats .category)) -}}
-            {{- $extraCats = $extraCats | append .category -}}
-          {{- end -}}
-        {{- end -}}
-        {{- range ($categoryOrder | append $extraCats) }}
-        {{- $category := . }}
-        {{- $shots := slice -}}
-        {{- $vids := slice -}}
-        {{- range $manifest -}}
-          {{- if eq .category $category -}}
-            {{- if and (eq .type "screenshot") (eq .device "desktop") }}{{ $shots = $shots | append . }}{{ end -}}
-            {{- if and (eq .type "video") (not (in $curatedVideoNames .name)) }}{{ $vids = $vids | append . }}{{ end -}}
-          {{- end -}}
-        {{- end }}
-        {{- if or $shots $vids }}
-        <div style="margin-top:36px">
-            <h3 style="margin-bottom:20px">{{ with index $catKeys $category }}{{ i18n . }}{{ else }}{{ $category }}{{ end }}</h3>
-            <div class="ed-shot-grid">
-                {{- range sort $shots "title" }}
-                {{- partial "shot-card.html" (dict "entry" . "cdn" $cdn "currentLang" $currentLang) }}
-                {{- end }}
-                {{- range sort $vids "title" }}
-                <figure class="ed-shot-card" data-item-type="video">
-                    <div class="ed-shot">
-                        <video class="ed-shot-video" width="100%" height="auto" controls preload="none">
-                            <source src="{{ printf "%s/%s" $cdn .relativePath }}" type="video/webm">
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
-                    <figcaption class="ed-meta" style="margin-top:12px">
-                        <span class="ed-list-label" style="display:block">{{ .title }}</span>
-                    </figcaption>
-                </figure>
-                {{- end }}
-            </div>
-        </div>
-        {{- end }}
-        {{- end }}
-    </details>
-</section>
+<dialog class="ed-shot-dialog"><img alt=""></dialog>
 
 <!-- ============ CTA ============ -->
 <section class="ed-container ed-section">
@@ -251,7 +238,7 @@
             var themeBtn = shot ? shot.querySelector('.ed-shot-theme-btn') : null;
             var dark = themeBtn && themeBtn.getAttribute('data-theme') === 'dark';
             var attr = dark ? 'data-' + currentDevice + '-dark' : 'data-' + currentDevice;
-            var next = img.getAttribute(attr) || img.getAttribute('data-' + currentDevice);
+            var next = img.getAttribute(attr) || img.getAttribute('data-' + currentDevice) || img.getAttribute('data-desktop');
             if (next) {
                 img.src = next;
                 img.width = sizes[currentDevice][0];
@@ -279,6 +266,19 @@
         });
     }
     applyState();
+
+    var dialog = document.querySelector('.ed-shot-dialog');
+    var big = dialog.querySelector('img');
+    document.querySelectorAll('.ed-shot-link').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+            if (e.metaKey || e.ctrlKey || e.shiftKey) { return; }
+            e.preventDefault();
+            big.src = link.href;
+            big.alt = link.querySelector('img').alt;
+            dialog.showModal();
+        });
+    });
+    dialog.addEventListener('click', function () { dialog.close(); });
 
     document.querySelectorAll('.ed-shot-theme-btn').forEach(function (btn) {
         btn.addEventListener('click', function () {

@@ -1442,7 +1442,7 @@ other = "教会用 ChurchCRM 完成的事情"
 other = "在每一种屏幕上查看 ChurchCRM"
 
 [shots_lead]
-other = "这些是加载了演示数据的真实 ChurchCRM 安装截图，而非设计稿。切换桌面、平板、手机或视频，了解每个页面如何自适应以及功能如何运作。"
+other = "选择您的身份，查看您会用到的界面：电脑、平板或手机。均为示例数据。"
 
 [shots_device_desktop]
 other = "桌面"
@@ -1524,23 +1524,17 @@ other = "通过 GitHub Security Advisories 私下报告漏洞"
 
 # Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
 
-[shots_group_people]
-other = "您的成员与家庭"
-
 [shots_group_sunday]
-other = "主日早晨"
+other = "主日同工"
 
 [shots_group_money]
-other = "财务与奉献"
-
-[shots_group_home]
-other = "成员在家使用"
+other = "财务同工"
 
 [shots_archive_summary]
-other = "浏览全部截图"
+other = "更多界面"
 
 [shots_archive_intro]
-other = "当前版本的全部截图，按区域分组。上面的导览是快速了解 ChurchCRM 的方式；这里是完整集合。"
+other = "当前版本的其他界面，按类别分组。"
 
 [shots_demo_repeat_text]
 other = "光看介绍还不够。在线演示会为您创建一份专属的 ChurchCRM 副本，里面已经有示例家庭。"
@@ -1621,3 +1615,66 @@ other = "较新的文章"
 
 [blog_older]
 other = "较早的文章"
+
+[shots_group_pastor]
+other = "牧师与神父"
+
+[shots_group_office]
+other = "教会办公室"
+
+[shots_group_members]
+other = "会友"
+
+[shots_group_pastor_lead]
+other = "了解您的会众：谁是新朋友、谁很久没来、该探访谁。"
+
+[shots_group_office_lead]
+other = "通讯录、消息和日历，告别纸质表格。"
+
+[shots_group_sunday_lead]
+other = "为儿童签到、接待来宾，查看今天谁在服事。"
+
+[shots_group_money_lead]
+other = "奉献只需录入一次，即可生成基金和认捐报告。"
+
+[shots_group_members_lead]
+other = "各家庭在家登录，自行更新资料。"
+
+[shots_cap_person_confession_fields_in_editor]
+other = "按您的传统添加字段，例如最近一次告解。"
+
+[shots_cap_person_inactive_profile]
+other = "搬走或不再聚会的人，记录依然保留。"
+
+[shots_cap_email_composer_form]
+other = "在同一个界面给一个家庭或整个小组写信。"
+
+[shots_cap_events_calendar_overview]
+other = "聚会、会议和小组都在一个日历上。"
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "一眼看出主日哪些岗位还缺人。"
+
+[shots_cap_finance_deposit_entry]
+other = "按存款单逐笔快速录入奉献。"
+
+[shots_cap_portal_member_home]
+other = "为会友准备的简洁首页，任何手机都能用。"
+
+[shots_cap_portal_member_family]
+other = "会友可以自己核对家庭资料。"
+
+[shots_cap_volunteer_portal_schedule]
+other = "义工可以查看自己的服事时间。"
+
+[shots_cap_portal_member_calendar]
+other = "会友随时查看教会日历。"
+
+[shots_cap_vid_find_neighbors_search]
+other = "为住得近的家庭安排探访。"
+
+[shots_cap_vid_register_first_time_visitor]
+other = "接待第一次来访的朋友。"
+
+[shots_cap_vid_portal_member_update_address]
+other = "会友更新家庭地址。"

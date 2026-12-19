@@ -689,3 +689,26 @@ body.ed .blog-content th { font-family: var(--font-ui); font-size: 15px; line-he
     margin-top: 0.5rem;
     font-size: 0.9rem;
 }
+
+/* Screenshots page: sticky "who are you" bar, large lead capture, in-page zoom */
+.ed-shot-bar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid rgba(21, 25, 30, 0.1); }
+.ed-shot-bar-inner { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding-block: 8px; }
+.ed-shot-nav { display: flex; gap: 20px; overflow-x: auto; white-space: nowrap; max-width: 100%; }
+body.ed .ed-shot-nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--ink); }
+.ed-shot-section { scroll-margin-top: 140px; }
+.ed-shot-card--lead { grid-column: 1 / -1; max-width: 960px; }
+.ed-shot-grid--compact { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.ed-shot-dialog { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 92vh; cursor: zoom-out; }
+.ed-shot-dialog img { display: block; max-width: 96vw; max-height: 92vh; }
+.ed-shot-dialog::backdrop { background: rgba(21, 25, 30, 0.85); }
+@media (max-width: 575px) {
+  .ed-shot-bar .ed-device-toggle { flex-wrap: nowrap; max-width: 100%; }
+  .ed-shot-bar .ed-device-toggle-btn { padding: 8px 10px; font-size: 14px; min-width: 0; }
+}
+/* Below the site header. On narrow screens the device row slides under the header and only the section links stay. */
+.ed-shot-bar { top: 68px; }
+@media (max-width: 991px) {
+  .ed-shot-bar { top: -5px; }
+  .ed-shot-bar-inner { flex-direction: column-reverse; align-items: flex-start; }
+  .ed-shot-section { scroll-margin-top: 130px; }
+}

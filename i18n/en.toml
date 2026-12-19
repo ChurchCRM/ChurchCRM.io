@@ -1482,7 +1482,7 @@ other = "Try the live demo with no signup, or install ChurchCRM on your own host
 other = "See ChurchCRM on every screen"
 
 [shots_lead]
-other = "Browse screenshots from ChurchCRM with sample data. Switch between desktop, tablet, phone, and video views."
+other = "Pick who you are to see the screens you would use, on desktop, tablet or phone. All sample data."
 
 [shots_device_desktop]
 other = "Desktop"
@@ -1790,23 +1790,17 @@ other = "Watch the workflows"
 
 # Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
 
-[shots_group_people]
-other = "Your people and families"
-
 [shots_group_sunday]
-other = "Sunday morning"
+other = "Sunday helpers"
 
 [shots_group_money]
-other = "Money and giving"
-
-[shots_group_home]
-other = "Members at home"
+other = "Treasurers"
 
 [shots_archive_summary]
-other = "Browse all screenshots"
+other = "More screens"
 
 [shots_archive_intro]
-other = "Every capture from the current release, grouped by area. The tour above is the quick way to see ChurchCRM; this is the full set."
+other = "The rest of the current release, grouped by area."
 
 [shots_demo_repeat_text]
 other = "Reading about it only goes so far. The live demo makes a private copy of ChurchCRM just for you, with sample families already in it."
@@ -1887,3 +1881,66 @@ other = "Newer posts"
 
 [blog_older]
 other = "Older posts"
+
+[shots_group_pastor]
+other = "Pastors and priests"
+
+[shots_group_office]
+other = "Church office"
+
+[shots_group_members]
+other = "Members"
+
+[shots_group_pastor_lead]
+other = "Know your people: who is new, who has gone quiet, and who to visit."
+
+[shots_group_office_lead]
+other = "Directories, messages and the calendar, without the paperwork."
+
+[shots_group_sunday_lead]
+other = "Check in children, welcome guests and see who is serving."
+
+[shots_group_money_lead]
+other = "Record gifts once, then report on funds and pledges."
+
+[shots_group_members_lead]
+other = "Families sign in from home to keep their own details up to date."
+
+[shots_cap_person_confession_fields_in_editor]
+other = "Add the fields your tradition needs, such as last confession."
+
+[shots_cap_person_inactive_profile]
+other = "Keep the history of someone who has moved away or stopped coming."
+
+[shots_cap_email_composer_form]
+other = "Write to a family or a whole group from one screen."
+
+[shots_cap_events_calendar_overview]
+other = "Services, meetings and groups on one calendar."
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "See at a glance which Sunday roles still need someone."
+
+[shots_cap_finance_deposit_entry]
+other = "Enter the offering quickly, one deposit at a time."
+
+[shots_cap_portal_member_home]
+other = "A simple home page for members, on any phone."
+
+[shots_cap_portal_member_family]
+other = "Members check their family’s details themselves."
+
+[shots_cap_volunteer_portal_schedule]
+other = "Volunteers see when they are serving."
+
+[shots_cap_portal_member_calendar]
+other = "The church calendar, ready for members."
+
+[shots_cap_vid_find_neighbors_search]
+other = "Plan visits to families who live near each other."
+
+[shots_cap_vid_register_first_time_visitor]
+other = "Welcome a first-time visitor."
+
+[shots_cap_vid_portal_member_update_address]
+other = "A member updates the family address."

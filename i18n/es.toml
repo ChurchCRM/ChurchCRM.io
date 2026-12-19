@@ -1442,7 +1442,7 @@ other = "Lo que las iglesias logran con ChurchCRM"
 other = "Mira ChurchCRM en cada pantalla"
 
 [shots_lead]
-other = "Capturas reales de una instalación de ChurchCRM con datos de demostración — no son maquetas. Cambia entre escritorio, tableta, teléfono o videos para ver cómo se adapta cada pantalla y cómo funcionan las funciones."
+other = "Elija quién es para ver las pantallas que usaría, en computadora, tableta o teléfono. Datos de ejemplo."
 
 [shots_device_desktop]
 other = "Escritorio"
@@ -1524,23 +1524,17 @@ other = "Informa de vulnerabilidades en privado mediante GitHub Security Advisor
 
 # Screenshots page rebuild (#251 layer 5): job groups, visitor captions, archive.
 
-[shots_group_people]
-other = "Tus personas y familias"
-
 [shots_group_sunday]
-other = "El domingo por la mañana"
+other = "Voluntarios del domingo"
 
 [shots_group_money]
-other = "Dinero y donaciones"
-
-[shots_group_home]
-other = "Los miembros en casa"
+other = "Tesoreros"
 
 [shots_archive_summary]
-other = "Ver todas las capturas"
+other = "Más pantallas"
 
 [shots_archive_intro]
-other = "Todas las capturas de la versión actual, agrupadas por área. El recorrido de arriba es la forma rápida de ver ChurchCRM; este es el conjunto completo."
+other = "El resto de la versión actual, agrupado por área."
 
 [shots_demo_repeat_text]
 other = "Leer sobre el programa solo llega hasta cierto punto. La demostración en vivo crea una copia privada de ChurchCRM solo para ti, con familias de ejemplo ya cargadas."
@@ -1621,3 +1615,66 @@ other = "Artículos más recientes"
 
 [blog_older]
 other = "Artículos anteriores"
+
+[shots_group_pastor]
+other = "Pastores y sacerdotes"
+
+[shots_group_office]
+other = "Oficina de la iglesia"
+
+[shots_group_members]
+other = "Miembros"
+
+[shots_group_pastor_lead]
+other = "Conozca a su gente: quién es nuevo, quién se ha alejado y a quién visitar."
+
+[shots_group_office_lead]
+other = "Directorios, mensajes y calendario, sin papeleo."
+
+[shots_group_sunday_lead]
+other = "Registre a los niños, reciba a las visitas y vea quién sirve."
+
+[shots_group_money_lead]
+other = "Registre las ofrendas una vez y genere informes de fondos y promesas."
+
+[shots_group_members_lead]
+other = "Las familias entran desde casa para mantener sus datos al día."
+
+[shots_cap_person_confession_fields_in_editor]
+other = "Añada los campos que su tradición necesita, como la última confesión."
+
+[shots_cap_person_inactive_profile]
+other = "Conserve el historial de quien se mudó o dejó de venir."
+
+[shots_cap_email_composer_form]
+other = "Escriba a una familia o a todo un grupo desde una sola pantalla."
+
+[shots_cap_events_calendar_overview]
+other = "Cultos, reuniones y grupos en un solo calendario."
+
+[shots_cap_volunteer_occurrence_staffing]
+other = "Vea de un vistazo qué puestos del domingo faltan por cubrir."
+
+[shots_cap_finance_deposit_entry]
+other = "Registre la ofrenda con rapidez, depósito por depósito."
+
+[shots_cap_portal_member_home]
+other = "Una página de inicio sencilla para los miembros, en cualquier teléfono."
+
+[shots_cap_portal_member_family]
+other = "Los miembros revisan los datos de su familia."
+
+[shots_cap_volunteer_portal_schedule]
+other = "Los voluntarios ven cuándo les toca servir."
+
+[shots_cap_portal_member_calendar]
+other = "El calendario de la iglesia, al alcance de los miembros."
+
+[shots_cap_vid_find_neighbors_search]
+other = "Planifique visitas a familias que viven cerca."
+
+[shots_cap_vid_register_first_time_visitor]
+other = "Dé la bienvenida a quien viene por primera vez."
+
+[shots_cap_vid_portal_member_update_address]
+other = "Un miembro actualiza la dirección familiar."
