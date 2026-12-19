@@ -2,6 +2,7 @@
     <div class="container-xl">
         {{- $faqPage := .Site.GetPage "/faq.md" -}}
         {{- $aboutPage := .Site.GetPage "/about.md" -}}
+        {{- $pressPage := .Site.GetPage "/press.md" -}}
         {{- $storyPage := .Site.GetPage "/story.md" -}}
         {{- $communityPage := .Site.GetPage "/community.md" -}}
         {{- $privacyPage := .Site.GetPage "/privacy.md" -}}
@@ -70,6 +71,9 @@
                 <ul class="list-unstyled">
                     {{ with $aboutPage }}
                     <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_about" }}</a></li>
+                    {{ end }}
+                    {{ with $pressPage }}
+                    <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "footer_press_kit" }}</a></li>
                     {{ end }}
                     {{ with $storyPage }}
                     <li class="py-1"><a href="{{ .RelPermalink }}" class="text-white text-opacity-50 text-opacity-100-hover text-decoration-none">{{ i18n "nav_our_story" }}</a></li>
