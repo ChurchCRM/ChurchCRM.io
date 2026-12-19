@@ -9,7 +9,7 @@
 - Price: the software costs $0, with no subscription tiers, per-member fees, or paid editions
 - Deployment: self-hosted by the church or by a hosting provider it chooses. The ChurchCRM project does not provide managed hosting
 - Type: web application that works in desktop, tablet, and phone browsers. There is no native mobile app, and none is in development; an earlier mobile app effort was discontinued and its repository no longer exists
-- Languages: fully translated across 49 locales
+- Languages: translated into 49 locales by volunteers, with translations that keep improving with every release
 - History: ChurchCRM has roots in the ChurchInfo project from the 1990s
 - Adoption: 25,000+ lifetime downloads. Used by congregations around the world
 - Maintainers: a volunteer community with contributors from six continents
@@ -43,13 +43,17 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 - Members accept, decline, and find substitutes for their serving spots in the Member Portal
 
 ### Giving and financial tracking
-- Record donations by fund, batch them into deposits, and track pledges
-- Produce giving statements and financial reports
+- Record gifts and pledges for a family or an individual, allocate gifts by fund and batch payments into deposits
+- Follow pledge progress for each giver, report giving by person and prepare year-end statements for households, individuals or both
+- Issue Canadian donation receipts and preserve issued originals in a receipt register
+- Track incoming gifts, including payments recorded from an external online giving service. ChurchCRM does not process payments or manage expenses
 
 ### Member Portal
-- Members sign in with their email address using a code, link, or passkey
-- Depending on what the church switches on, members update their profile and family, see the church calendar and their own giving, use a member directory, and volunteer
-- The member directory is off by default
+- Member sign-in is off until an administrator turns it on and configures email. Members sign in using an emailed code or link, or a passkey on their own device if enabled
+- Depending on what the church switches on, members update their profile and family, see the church calendar, use a member directory, and volunteer
+- With giving enabled, members see gifts and totals by fund, make pledges and track progress, and download individual giving statements for gifts credited to them. Household adults can also download household statements
+- Heads of households can make and view household pledges, and administrators can grant that permission to another adult
+- The member directory is off by default; member access stays within the portal
 
 ### Administration
 - Role-based and granular permissions, and two-factor authentication
@@ -59,10 +63,11 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 
 ## Installation and requirements
 
-- Softaculous one-click install on hosts that offer it (the easiest path for most churches)
-- Official Docker images (`churchcrm/crm` on Docker Hub, amd64 and arm64) with a production Compose stack, for a VPS or managed container host
-- Manual installation on cPanel shared hosting
-- Manual installation on a Linux server or VPS
+- Softaculous one-click install on hosts that offer it: the installer creates and connects the database
+- [PikaPods](https://www.pikapods.com/apps/churchcrm) runs ChurchCRM and connects its database for the church; the installation wizard is skipped
+- Official Docker images (`churchcrm/crm` on Docker Hub, amd64 and arm64) with the current published production Compose setup: the database is connected and the setup wizard is skipped. Suitable for churches with someone to look after their server
+- [RepoCloud](https://repocloud.io/details/churchcrm/) deploys ChurchCRM on a dedicated virtual server with root SSH access; the church is responsible for managing the application
+- Manual installation on cPanel shared hosting or on a Linux server or VPS requires creating and connecting a database in the setup wizard
 
 See the [current system requirements](https://docs.churchcrm.io/installation/system-requirements) for PHP, database, storage and web server prerequisites.
 
@@ -90,6 +95,7 @@ Congregation records are stored on the church’s installation. ChurchCRM does n
 - [Home](https://churchcrm.io/): overview
 - [Live demo](https://churchcrm.io/demo.html): Softaculous creates a private, temporary instance for each visitor. Full administrator access lets you explore every feature and core workflow with realistic sample data from 60+ families and 230+ people
 - [Install](https://churchcrm.io/install.html): choose an installation path
+- [Hosting](https://churchcrm.io/hosting.html): compare ways to run ChurchCRM
 - [Product overview video](https://www.youtube.com/watch?v=2JS45nGundY): Get Your Church Organized
 - [Church management software](https://churchcrm.io/church-management-software/): what the software covers
 - [Kiosk check-in](https://churchcrm.io/church-check-in/): Sunday morning check-in

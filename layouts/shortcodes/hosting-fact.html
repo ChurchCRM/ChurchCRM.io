@@ -1,0 +1,6 @@
+{{- $key := .Get 0 -}}
+{{- with index hugo.Data.hosting $key -}}
+  {{- . -}}
+{{- else -}}
+  {{- errorf "Unknown hosting fact %q at %s" $key .Position -}}
+{{- end -}}

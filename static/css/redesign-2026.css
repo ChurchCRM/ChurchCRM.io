@@ -684,3 +684,11 @@ body.ed .blog-content th { font-family: var(--font-ui); font-size: 15px; line-he
     margin-top: 0.5rem;
     font-size: 0.9rem;
 }
+
+/* Hosting option with its own action. */
+.hosting-option {
+    background: var(--tint);
+    border: 1px solid var(--rule);
+    padding: clamp(24px, 4vw, 40px);
+}
+.blog-content .hosting-option h2 { margin-top: 0; }

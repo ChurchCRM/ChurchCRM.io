@@ -2,11 +2,11 @@
 title: "Where to Host ChurchCRM"
 description: "The ways to run ChurchCRM: try the demo, install in one click with Softaculous, deploy on PikaPods or RepoCloud, use free nonprofit hosting, or run it on your own server."
 date: "2026-12-06"
-lastmod: "2026-12-16"
+lastmod: "2026-12-18"
 keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, PikaPods, RepoCloud, free nonprofit hosting, Docker"
 ---
 
-ChurchCRM is free software. The software itself costs nothing, in 49 languages, with people, families, groups, events, attendance, and giving and financial tracking. What a church needs is a place to run it. Hosting usually costs a few dollars a month, and there are several good routes, from the quickest one-click install to running your own server. This page walks through them in that order.
+ChurchCRM is free software. The software itself costs nothing. It helps you keep track of people, families, groups, events, attendance and giving. What a church needs is a place to run it. Hosting costs depend on the provider and plan. Choose a route that fits the help and hosting your church already has.
 
 ---
 
@@ -22,11 +22,21 @@ If your church already has shared web hosting, check whether it includes **Softa
 
 ---
 
-## Deploy on a managed app platform
+<section class="hosting-option">
 
-ChurchCRM is listed on **[RepoCloud](https://repocloud.io/details/churchcrm/)**, a platform that runs open-source apps for you. You pick ChurchCRM from their catalog and deploy it there, and RepoCloud looks after the server side: the machine, the web address, and HTTPS. It suits a church that wants its own running copy without administering a server itself.
+## Let PikaPods run ChurchCRM for you
 
-ChurchCRM is also on **[PikaPods](https://www.pikapods.com/apps/churchcrm)**, a platform built for running open-source apps in one click. PikaPods sets ChurchCRM up for you, ready in about a minute, and looks after the running of it: updates are tested by the platform before they reach your copy, nightly backups go to storage you control once you set them up, and you can use your own domain name with a free security certificate. It suits a church that wants ChurchCRM running right away, with no server to administer at all.
+PikaPods sets up ChurchCRM and connects the database for you. Hosting starts at {{< hosting-fact "pikapods_price" >}} per month. It includes tested updates, the option to use your own domain with HTTPS, and nightly backups to storage you control once you set them up. PikaPods shares part of its ChurchCRM hosting revenue with the project at no extra cost to you.
+
+<a class="btn-ed" href="https://www.pikapods.com/apps/churchcrm">Visit PikaPods</a>
+
+</section>
+
+---
+
+## Deploy ChurchCRM on RepoCloud
+
+ChurchCRM is also listed on [RepoCloud](https://repocloud.io/details/churchcrm/). RepoCloud provisions a dedicated virtual server with full administrator access over SSH. Your church controls the server and is responsible for looking after ChurchCRM, including updates and application backups. This suits a church with technical help.
 
 ---
 
@@ -38,17 +48,19 @@ ChurchCRM is also on **[PikaPods](https://www.pikapods.com/apps/churchcrm)**, a 
 
 ## Run it yourself with Docker or a VPS
 
-Comfortable running a server? ChurchCRM publishes an official Docker image, `churchcrm/crm`, and the [Docker guide](https://docs.churchcrm.io/installation/docker) covers the setup. One honest note: Docker is not the route we recommend for a production church system. Most churches are better served by one of the options above, where looking after the server is simpler. A VPS with a standard web stack works too, following the [self-hosted installation guide](https://docs.churchcrm.io/installation/self-hosted). Once it is running, the [Securing Your Installation](https://docs.churchcrm.io/installation/securing-your-installation) guide covers how to put it on the internet safely.
+If someone can look after your server, you can use the official Docker image (`{{< hosting-fact "docker_image" >}}`) and the current [Docker Compose guide](https://docs.churchcrm.io/installation/docker). It connects the database and skips the setup wizard.
+
+If you prefer to install the files yourself, follow the [manual cPanel guide](https://docs.churchcrm.io/installation/cpanel-shared-hosting) or the [self-hosted server guide](https://docs.churchcrm.io/installation/self-hosted). These routes require you to create a database and connect it in the setup wizard. The [Securing Your Installation](https://docs.churchcrm.io/installation/securing-your-installation) guide explains how to publish your installation securely.
 
 ---
 
 ## What every route needs
 
-Whichever route you pick, the server needs:
+Choose a host with:
 
-- PHP 8.4 or newer
-- MySQL 8.4 or newer, or MariaDB 10.11 or newer
+- PHP {{< hosting-fact "php" >}} or newer
+- Supported MySQL {{< hosting-fact "mysql" >}} or newer, or MariaDB {{< hosting-fact "mariadb" >}} or newer
 
-The full list is on the [system requirements](https://docs.churchcrm.io/installation/system-requirements) page. If you are asking a host before signing up, those two version numbers are the questions to ask.
+The full list is on the [system requirements](https://docs.churchcrm.io/installation/system-requirements) page. If you are asking a host before signing up, ask about these requirements.
 
 Ready to install? The **[install page](/install.html)** walks through each method, and the **[support page](/support.html)** explains how to get help along the way.
