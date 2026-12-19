@@ -1,7 +1,8 @@
-# Verified 2026-12-18 against docs.churchcrm.io/installation/system-requirements
-# and www.pikapods.com/apps/churchcrm. Update when the provider or requirements change.
+# Verified 2026-12-18 against docs.churchcrm.io/installation/system-requirements.
+# PikaPods starting price rechecked against www.pikapods.com/apps/churchcrm
+# (listed from $2.35/month). Update when the provider or requirements change.
 php = "8.4"
 mysql = "8.4"
 mariadb = "10.11"
-pikapods_price = "US$2"
+pikapods_price = "US$2.35"
 docker_image = "churchcrm/crm"
