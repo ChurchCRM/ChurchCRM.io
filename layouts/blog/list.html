@@ -3,14 +3,34 @@
     <p class="ed-eyebrow">{{ i18n "nav_blog" }}</p>
     <h1 class="ed-h2">{{ .Title }}</h1>
     {{ with .Description }}<p class="ed-lead">{{ . }}</p>{{ end }}
+
+    {{/* Topic navigation: the index stays short (newest posts, paginated)
+         and topics are the way into the archive. (#251 layer 6) */}}
+    {{ with .Site.Taxonomies.tags }}
+    <nav aria-label="{{ i18n "blog_topics_heading" }}" style="margin-top:24px">
+        <p class="ed-list-label" style="margin-bottom:10px">{{ i18n "blog_topics_heading" }}</p>
+        <p style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
+            {{ range .ByCount }}
+            <a href="{{ .Page.RelPermalink }}" class="ed-device-toggle-btn" style="text-decoration:none">{{ .Page.Title }} ({{ .Count }})</a>
+            {{ end }}
+        </p>
+    </nav>
+    {{ end }}
     <p style="margin-top:20px">
         <a href="{{ "tags/" | relLangURL }}" class="ed-textlink" style="margin-top:0">{{ i18n "blog_browse_tags" }} &rarr;</a>
     </p>
 
     {{ if .Pages }}
+    {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
     <ul style="list-style:none;padding:0;margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--rule)">
-        {{ range .Pages.ByDate.Reverse }}{{ partial "blog-post-row.html" . }}{{ end }}
+        {{ range $paginator.Pages }}{{ partial "blog-post-row.html" . }}{{ end }}
     </ul>
+    {{ if gt $paginator.TotalPages 1 }}
+    <nav aria-label="Blog" style="display:flex;justify-content:space-between;gap:16px;margin-top:32px">
+        <span>{{ if $paginator.HasPrev }}<a href="{{ $paginator.Prev.URL }}" class="ed-textlink">&larr; {{ i18n "blog_newer" }}</a>{{ end }}</span>
+        <span>{{ if $paginator.HasNext }}<a href="{{ $paginator.Next.URL }}" class="ed-textlink">{{ i18n "blog_older" }} &rarr;</a>{{ end }}</span>
+    </nav>
+    {{ end }}
     {{ else }}
     <p class="ed-body" style="margin-top:32px">{{ i18n "blog_no_posts" }}</p>
     {{ end }}

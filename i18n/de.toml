@@ -1524,3 +1524,14 @@ other = "Einrichtung"
 
 [support_security_desc]
 other = "Sicherheitslücken vertraulich über GitHub Security Advisories melden"
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "Nach Thema stöbern"
+
+[blog_newer]
+other = "Neuere Beiträge"
+
+[blog_older]
+other = "Ältere Beiträge"

@@ -1,7 +1,7 @@
 ---
 title: "Easter Fills the Pews. But Who Was There?"
 date: "2026-04-04"
-lastmod: "2026-11-28"
+lastmod: "2026-12-19"
 author: "George Dawoud"
 description: "Easter Sunday is the most attended day of the year. But do you know who walked through your doors—and whether anyone followed up? Here's how ChurchCRM helps churches turn first-time visitors into lifelong members."
 summary: "How ChurchCRM helps churches turn Easter visitors into lifelong members—with attendance tracking, visitor follow-up tools, and 49 language support."
@@ -105,4 +105,4 @@ Easter is a miracle every year. People who haven't thought about church in twelv
 
 Choose a tool that helps volunteers and pastoral staff follow up with visitors after the service.
 
-ChurchCRM has been that tool for over 2,000 churches across more than 45 languages for more than a decade. It's free. It's open-source. And it starts with one Easter Sunday, one guest record, and one follow-up call that might change someone's life.
+ChurchCRM has been that tool for churches around the world, in 49 languages, for more than a decade. It's free. It's open-source. And it starts with one Easter Sunday, one guest record, and one follow-up call that might change someone's life.

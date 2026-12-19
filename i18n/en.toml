@@ -1787,3 +1787,14 @@ other = "Prefer watching the work to browsing the screens?"
 
 [shots_workflows_link]
 other = "Watch the workflows"
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "Browse by topic"
+
+[blog_newer]
+other = "Newer posts"
+
+[blog_older]
+other = "Older posts"

@@ -1521,3 +1521,14 @@ other = "Instalação"
 
 [support_security_desc]
 other = "Comunique vulnerabilidades em privado pelo GitHub Security Advisories"
+
+# Blog index pagination and topics (#251 layer 6).
+
+[blog_topics_heading]
+other = "Navegar por tema"
+
+[blog_newer]
+other = "Postagens mais recentes"
+
+[blog_older]
+other = "Postagens mais antigas"

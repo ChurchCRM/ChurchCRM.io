@@ -6,4 +6,6 @@ lastmod: "2026-10-10"
 layout: screenshots
 url: "/ar/screenshots/"
 appendSiteTitle: false
+social_image: "https://cdn.churchcrm.io/screenshots/ar/desktop/dashboard-people.png"
+social_image_alt: "لوحة الأشخاص في ChurchCRM، الأولى في جولة لقطات الشاشة"
 ---
