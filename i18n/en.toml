@@ -584,6 +584,12 @@ other = "ChurchCRM itself is free. There is no license fee and no subscription. 
 [install_hosting_cta]
 other = "See where to host ChurchCRM"
 
+[install_where_desc]
+other = "ChurchCRM needs a place on the internet to run. That place is called hosting. Use hosting your church already has, a one-click service that sets ChurchCRM up for you, or a server of your own."
+
+[install_where_title]
+other = "Where to install"
+
 [install_approaches_title]
 other = "Choose how to install"
 
@@ -645,7 +651,7 @@ other = "Docker"
 other = "For churches with someone who can look after their server."
 
 [install_method_docker_desc]
-other = "Use the official Docker package ({{ .docker_image }}) and the current step-by-step guide. You provide a few settings and ChurchCRM writes its own settings file, so there is no database step and no setup wizard."
+other = "Use the official Docker package ({{ .docker_image }}) and the current step-by-step guide. Docker creates the database for you. You only fill in a few settings, and there is no screen where you type in database details."
 
 [install_requirements]
 other = "What ChurchCRM needs to run"
@@ -657,12 +663,15 @@ other = "Every choice needs a few technical things in place. If you are asking a
 other = "Current system requirements"
 
 [install_not_sure_title]
-other = "Not sure yet?"
+other = "Try it before you install"
 [install_not_sure_desc]
 other = "Try the live demo first to see whether ChurchCRM fits how your church works, then come back to install."
 
 [install_need_help_title]
 other = "Need Help?"
+
+[install_need_help_intro]
+other = "Stuck while installing? Start here. You do not need ChurchCRM installed yet. These are the places to get help with the install itself, and with questions after it."
 
 [view_docs]
 other = "View Documentation"
@@ -833,13 +842,13 @@ other = "The documentation has the full step-by-step guide for every approach, a
 other = "Want to see it first? Try the live demo or explore features."
 
 [install_documentation_desc]
-other = "Comprehensive guides and troubleshooting"
+other = "Step-by-step guides for each way to install, and fixes for common problems"
 
 [install_community_desc]
-other = "Connect with other churches"
+other = "Ask other churches and the ChurchCRM team"
 
 [install_contact_desc]
-other = "Reach out for direct help"
+other = "Email us for direct help"
 
 [install_documentation_title]
 other = "Documentation"
@@ -1206,7 +1215,7 @@ other = "Code, translation, docs, testing."
 # Shared editorial section eyebrows / labels
 # ─────────────────────────────────────────────────────────────
 [ed_not_sure_yet]
-other = "Not sure yet?"
+other = "Try the demo"
 
 [demo_eyebrow_experience]
 other = "02: The demo"

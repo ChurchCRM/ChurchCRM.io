@@ -551,6 +551,12 @@ other = "El software es gratuito. El alojamiento es aparte."
 [install_cost_note]
 other = "ChurchCRM en sí es gratuito. No hay pago de licencia ni suscripción. Es posible que pague a una empresa por el lugar donde funciona ChurchCRM, su dirección web y las copias de seguridad. El importe depende de la opción que elija."
 
+[install_where_title]
+other = "Dónde instalarlo"
+
+[install_where_desc]
+other = "ChurchCRM necesita un lugar en internet para funcionar. Ese lugar se llama alojamiento (hosting). Use el alojamiento que su iglesia ya tiene, un servicio de un clic que instala ChurchCRM por usted, o un servidor propio."
+
 [install_approaches_title]
 other = "Elija cómo instalar"
 
@@ -600,7 +606,7 @@ other = "Docker"
 other = "Para iglesias que cuentan con alguien que pueda mantener su servidor."
 
 [install_method_docker_desc]
-other = "Use el paquete oficial de Docker ({{ .docker_image }}) y la guía paso a paso actual. Usted indica unos pocos ajustes y ChurchCRM escribe su propio archivo de configuración, así que no hay paso de base de datos ni asistente de instalación."
+other = "Use el paquete oficial de Docker ({{ .docker_image }}) y la guía actual paso a paso. Docker crea la base de datos por usted. Solo completa unos pocos ajustes y no hay ninguna pantalla donde escriba los datos de la base de datos."
 
 [install_req_intro]
 other = "Cada opción necesita algunas cosas técnicas. Si va a preguntar a una empresa de alojamiento antes de contratar, pida esto: PHP {{ .php }} o posterior, y MySQL {{ .mysql }} o posterior, o MariaDB {{ .mariadb }} o posterior. La guía tiene la lista completa."
@@ -609,7 +615,7 @@ other = "Cada opción necesita algunas cosas técnicas. Si va a preguntar a una 
 other = "Requisitos actuales del sistema"
 
 [install_not_sure_title]
-other = "¿Aún no está seguro?"
+other = "Pruébelo antes de instalarlo"
 
 [install_not_sure_desc]
 other = "Pruebe primero la demo en vivo para ver si ChurchCRM se ajusta a la forma de trabajar de su iglesia, y luego vuelva para instalarlo."
@@ -637,6 +643,9 @@ other = "Lo que ChurchCRM necesita para funcionar"
 
 [install_need_help_title]
 other = "¿Necesitas Ayuda?"
+
+[install_need_help_intro]
+other = "¿Se atascó durante la instalación? Empiece aquí. No necesita tener ChurchCRM instalado todavía. Estos son los lugares donde obtener ayuda con la instalación y con preguntas posteriores."
 
 [view_docs]
 other = "Ver Documentación"
@@ -711,13 +720,13 @@ other = "La documentación tiene la guía completa paso a paso para cada método
 other = "¿Quieres verlo primero? Prueba la demo en vivo o explora las funciones."
 
 [install_documentation_desc]
-other = "Guías completas y solución de problemas"
+other = "Guías paso a paso para cada forma de instalación y soluciones a problemas comunes"
 
 [install_community_desc]
-other = "Conecta con otras iglesias"
+other = "Pregunte a otras iglesias y al equipo de ChurchCRM"
 
 [install_contact_desc]
-other = "Comunícate para obtener ayuda directa"
+other = "Escríbanos para recibir ayuda directa"
 
 [install_documentation_title]
 other = "Documentación"
@@ -1025,7 +1034,7 @@ other = "04 — Localización"
 other = "01 — Datos de ejemplo"
 
 [ed_not_sure_yet]
-other = "¿Aún no estás seguro?"
+other = "Probar la demostración"
 
 [home_community_body]
 other = "Documentación escrita por quienes la usan, un lugar donde el personal de la iglesia y los colaboradores comparten espacio, y un rastreador de incidencias que cualquiera puede leer."

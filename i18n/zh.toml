@@ -551,6 +551,12 @@ other = "软件是免费的，托管费用另计。"
 [install_cost_note]
 other = "ChurchCRM 本身是免费的，没有许可费，也没有订阅费。您可能需要付费购买 ChurchCRM 运行的空间、您的网址和备份服务。费用取决于您选择的方式。"
 
+[install_where_title]
+other = "在哪里安装"
+
+[install_where_desc]
+other = "ChurchCRM 需要一个在互联网上运行的地方，这个地方叫托管。您可以使用教会已有的托管、为您安装 ChurchCRM 的一键服务，或者您自己的服务器。"
+
 [install_approaches_title]
 other = "选择安装方式"
 
@@ -600,7 +606,7 @@ other = "Docker"
 other = "适合有人员维护服务器的教会。"
 
 [install_method_docker_desc]
-other = "使用官方 Docker 软件包（{{ .docker_image }}）和最新的分步指南。您只需提供几项设置，ChurchCRM 会自动写好自己的设置文件，因此没有数据库步骤，也不需要安装向导。"
+other = "使用官方 Docker 软件包（{{ .docker_image }}）和最新的分步指南。Docker 会为您创建数据库。您只需填写几个设置，没有需要输入数据库信息的页面。"
 
 [install_req_intro]
 other = "每种方式都需要满足几项技术条件。如果您在注册前咨询托管公司，请确认这几项：PHP {{ .php }} 或更高版本，以及 MySQL {{ .mysql }} 或更高版本，或 MariaDB {{ .mariadb }} 或更高版本。完整清单请参阅指南。"
@@ -609,7 +615,7 @@ other = "每种方式都需要满足几项技术条件。如果您在注册前�
 other = "当前系统要求"
 
 [install_not_sure_title]
-other = "还不确定吗？"
+other = "安装前先试用"
 
 [install_not_sure_desc]
 other = "先试用在线演示，看看 ChurchCRM 是否适合您教会的工作方式，然后再回来安装。"
@@ -637,6 +643,9 @@ other = "ChurchCRM 运行所需的条件"
 
 [install_need_help_title]
 other = "需要帮助？"
+
+[install_need_help_intro]
+other = "安装时遇到问题？从这里开始。您还不需要先安装好 ChurchCRM。这里可以获得安装本身以及安装后问题的帮助。"
 
 [view_docs]
 other = "查看文档"
@@ -711,13 +720,13 @@ other = "文档中包含每种方式的完整分步指南，最新版本可在 G
 other = "想先看看？尝试实时演示或探索功能。"
 
 [install_documentation_desc]
-other = "全面的指南和故障排除"
+other = "每种安装方式的分步指南，以及常见问题的解决方法"
 
 [install_community_desc]
-other = "与其他教会联系"
+other = "向其他教会和 ChurchCRM 团队提问"
 
 [install_contact_desc]
-other = "联系我们寻求直接帮助"
+other = "给我们发电子邮件获取直接帮助"
 
 [install_documentation_title]
 other = "文档"
@@ -1025,7 +1034,7 @@ other = "04 — 本地化"
 other = "01 — 示例数据"
 
 [ed_not_sure_yet]
-other = "还不确定？"
+other = "试用演示"
 
 [home_community_body]
 other = "文档由实际使用者撰写，教会工作人员与贡献者在同一个空间协作，任何人都能查看问题追踪系统。"
