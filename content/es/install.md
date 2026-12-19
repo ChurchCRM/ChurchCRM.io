@@ -1,7 +1,7 @@
 ---
 title: "Guía de instalación - ChurchCRM"
-description: "Instala ChurchCRM con Softaculous, PikaPods, Docker, cPanel manualmente o tu propio servidor. Software libre sin licencia de pago ni suscripción."
+description: "Instale ChurchCRM de forma fácil con Softaculous o PikaPods, o paso a paso en su propio alojamiento. El software es gratuito, sin pago de licencia ni suscripción."
 date: "2026-03-16"
-lastmod: "2026-12-18"
+lastmod: "2026-12-19"
 layout: install
 ---

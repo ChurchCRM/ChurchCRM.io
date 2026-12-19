@@ -1,7 +1,7 @@
 ---
 title: "دليل التثبيت - ChurchCRM"
-description: "ثبّت ChurchCRM عبر Softaculous أو PikaPods أو Docker أو يدوياً عبر cPanel أو على خادمك الخاص. برنامج حر دون رسوم ترخيص أو اشتراك."
+description: "ثبّت ChurchCRM بالطريقة السهلة عبر Softaculous أو PikaPods، أو خطوة بخطوة على استضافتك الخاصة. البرنامج مجاني، دون رسوم ترخيص أو اشتراك."
 date: "2026-03-16"
-lastmod: "2026-12-18"
+lastmod: "2026-12-19"
 layout: install
 ---

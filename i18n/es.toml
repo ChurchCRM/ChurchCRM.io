@@ -540,7 +540,7 @@ other = "Instala el Tuyo"
 other = "Instalar ChurchCRM"
 
 [install_page_subtitle]
-other = "ChurchCRM es software gratuito y de código abierto que usted mismo aloja. Elija el método que se ajuste a su alojamiento y luego siga los pasos completos en la documentación."
+other = "ChurchCRM es gratuito. No hay pago de licencia ni suscripción. Elija abajo la forma que le conviene a su iglesia y siga la guía paso a paso correspondiente."
 
 [install_hero_image_alt]
 other = "El panel de ChurchCRM, la pantalla principal tras finalizar la instalación"
@@ -549,25 +549,25 @@ other = "El panel de ChurchCRM, la pantalla principal tras finalizar la instalac
 other = "El software es gratuito. El alojamiento es aparte."
 
 [install_cost_note]
-other = "ChurchCRM no tiene coste de licencia ni suscripción. Es posible que pagues a un proveedor por el servidor, el dominio y las copias de seguridad. El coste y el esfuerzo dependen del alojamiento que elijas."
+other = "ChurchCRM en sí es gratuito. No hay pago de licencia ni suscripción. Es posible que pague a una empresa por el lugar donde funciona ChurchCRM, su dirección web y las copias de seguridad. El importe depende de la opción que elija."
 
 [install_approaches_title]
-other = "Elija un método de instalación"
+other = "Elija cómo instalar"
 
 [install_lane_automatic]
-other = "Sin configurar la base de datos en el asistente"
+other = "La forma fácil: todo queda configurado por usted"
 
 [install_lane_automatic_who]
-other = "Estas opciones conectan la base de datos antes de abrir ChurchCRM."
+other = "Con estas opciones, las partes técnicas se conectan antes de que usted empiece. No verá ninguna pantalla de configuración pidiéndole conectar una base de datos."
 
 [install_pikapods_cta]
 other = "Visitar PikaPods"
 
 [install_lane_manual]
-other = "Configuración manual de la base de datos"
+other = "Configúrelo usted mismo, paso a paso"
 
 [install_lane_manual_who]
-other = "Estas opciones requieren crear una base de datos y conectarla en el asistente de instalación."
+other = "Con estas opciones, usted crea una base de datos. Una base de datos es el lugar donde ChurchCRM guarda las personas, los grupos y las donaciones de su iglesia, y usted la conecta mediante las pantallas de configuración."
 
 [install_pikapods_disclosure]
 other = "PikaPods comparte parte de los ingresos por alojar ChurchCRM con el proyecto, sin coste adicional para ti."
@@ -577,7 +577,7 @@ other = "Lo mejor si su iglesia no cuenta con personal técnico."
 [install_method_pikapods]
 other = "Instalación con un clic mediante PikaPods"
 [install_method_pikapods_desc]
-other = "PikaPods ejecuta ChurchCRM por ti e incluye las actualizaciones. El alojamiento cuesta desde {{ .pikapods_price }} al mes. Configura copias nocturnas en un almacenamiento que controles."
+other = "PikaPods ejecuta ChurchCRM por usted y lo mantiene actualizado. El alojamiento cuesta desde {{ .pikapods_price }} al mes. Configure copias de seguridad nocturnas en un almacenamiento que usted controle, para que la información de su iglesia quede en sus manos."
 [install_approach_pikapods_who]
 other = "Lo mejor si su iglesia quiere alojamiento sin tener que administrar un servidor."
 
@@ -591,7 +591,7 @@ other = "Lo mejor si cuenta con un administrador de sistemas o gestiona su propi
 other = "Ver la guía completa"
 
 [install_wizard_video_alt]
-other = "Recorrido por el asistente de configuración de ChurchCRM"
+other = "Recorrido por la configuración de ChurchCRM"
 
 [install_method_docker]
 other = "Docker"
@@ -600,10 +600,10 @@ other = "Docker"
 other = "Para iglesias que cuentan con alguien que pueda mantener su servidor."
 
 [install_method_docker_desc]
-other = "Usa la imagen oficial de Docker ({{ .docker_image }}) y la guía actual de Docker Compose. Así se conecta la base de datos y se omite el asistente de instalación."
+other = "Use el paquete oficial de Docker ({{ .docker_image }}) y la guía paso a paso actual. Usted indica unos pocos ajustes y ChurchCRM escribe su propio archivo de configuración, así que no hay paso de base de datos ni asistente de instalación."
 
 [install_req_intro]
-other = "Elige un alojamiento con PHP {{ .php }} o posterior y una versión compatible de MySQL {{ .mysql }}+ o MariaDB {{ .mariadb }}+. Consulta la guía para ver todos los requisitos."
+other = "Cada opción necesita algunas cosas técnicas. Si va a preguntar a una empresa de alojamiento antes de contratar, pida esto: PHP {{ .php }} o posterior, y MySQL {{ .mysql }} o posterior, o MariaDB {{ .mariadb }} o posterior. La guía tiene la lista completa."
 
 [install_req_full_docs]
 other = "Requisitos actuales del sistema"
@@ -618,22 +618,22 @@ other = "Pruebe primero la demo en vivo para ver si ChurchCRM se ajusta a la for
 other = "Instalación con un clic mediante Softaculous"
 
 [install_method_softaculous_desc]
-other = "Si su proveedor ofrece cPanel con Softaculous, ChurchCRM se instala en pocos clics, sin subir archivos manualmente ni configurar la base de datos."
+other = "Si el alojamiento de su iglesia incluye Softaculous, ChurchCRM se instala con unos pocos clics. No hay archivos que subir ni base de datos que configurar."
 
 [install_method_cpanel]
 other = "Instalación manual con cPanel"
 
 [install_method_cpanel_desc]
-other = "Cree una base de datos, suba los archivos con el Administrador de archivos de cPanel y luego abra su sitio para ejecutar el asistente de configuración."
+other = "Cree una base de datos, suba los archivos con el Administrador de archivos de cPanel y luego abra su sitio y siga las pantallas de configuración."
 
 [install_method_direct]
 other = "Servidor autoalojado"
 
 [install_method_direct_desc]
-other = "Instala ChurchCRM en tu propio servidor. Crea una base de datos, sube los archivos y sigue el asistente de instalación."
+other = "Instale ChurchCRM en su propio servidor. Cree una base de datos, suba los archivos y siga las pantallas de configuración."
 
 [install_requirements]
-other = "Requisitos del Sistema"
+other = "Lo que ChurchCRM necesita para funcionar"
 
 [install_need_help_title]
 other = "¿Necesitas Ayuda?"

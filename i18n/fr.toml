@@ -540,7 +540,7 @@ other = "Installer votre propre instance"
 other = "Installer ChurchCRM"
 
 [install_page_subtitle]
-other = "ChurchCRM est un logiciel gratuit et open source que vous hébergez vous-même. Choisissez l'approche adaptée à votre hébergement, puis suivez les étapes complètes dans la documentation."
+other = "ChurchCRM est gratuit. Il n’y a ni frais de licence ni abonnement. Choisissez ci-dessous la méthode qui convient à votre église, puis suivez le guide étape par étape correspondant."
 
 [install_hero_image_alt]
 other = "Le tableau de bord de ChurchCRM, l'écran d'accueil une fois l'installation terminée"
@@ -549,25 +549,25 @@ other = "Le tableau de bord de ChurchCRM, l'écran d'accueil une fois l'installa
 other = "Le logiciel est gratuit. L'hébergement est séparé."
 
 [install_cost_note]
-other = "ChurchCRM est sans frais de licence ou d’abonnement. Vous pouvez payer un hébergeur pour le serveur, le nom de domaine et les sauvegardes. Le coût et le travail dépendent de l’hébergement choisi."
+other = "ChurchCRM lui-même est gratuit. Il n’y a ni frais de licence ni abonnement. Vous pouvez payer une entreprise pour l’endroit où ChurchCRM fonctionne, votre adresse web et les sauvegardes. Le montant dépend de l’option choisie."
 
 [install_approaches_title]
-other = "Choisissez une approche d'installation"
+other = "Choisissez comment installer"
 
 [install_lane_automatic]
-other = "Sans configuration de la base de données dans l’assistant"
+other = "La façon simple : tout est configuré pour vous"
 
 [install_lane_automatic_who]
-other = "Ces options connectent la base de données avant d’ouvrir ChurchCRM."
+other = "Avec ces options, les parties techniques sont connectées avant que vous commenciez. Vous ne verrez aucun écran de configuration vous demandant de connecter une base de données."
 
 [install_pikapods_cta]
 other = "Visiter PikaPods"
 
 [install_lane_manual]
-other = "Configuration manuelle de la base de données"
+other = "À configurer vous-même, étape par étape"
 
 [install_lane_manual_who]
-other = "Ces options nécessitent de créer une base de données et de la connecter dans l’assistant d’installation."
+other = "Avec ces options, vous créez vous-même une base de données. Une base de données est l’endroit où ChurchCRM conserve les personnes, les groupes et les dons de votre église, et vous la connectez à l’aide des écrans de configuration."
 
 [install_pikapods_disclosure]
 other = "PikaPods reverse une partie de ses revenus d’hébergement ChurchCRM au projet, sans frais supplémentaires pour vous."
@@ -577,7 +577,7 @@ other = "Idéal si votre église n'a pas de personnel technique."
 [install_method_pikapods]
 other = "Installation en un clic via PikaPods"
 [install_method_pikapods_desc]
-other = "PikaPods héberge ChurchCRM pour vous et inclut les mises à jour. L’hébergement commence à {{ .pikapods_price }} par mois. Configurez les sauvegardes nocturnes sur un espace de stockage que vous contrôlez."
+other = "PikaPods fait fonctionner ChurchCRM pour vous et le maintient à jour. L’hébergement commence à {{ .pikapods_price }} par mois. Configurez des sauvegardes nocturnes sur un espace de stockage que vous contrôlez, pour que les informations de votre église restent entre vos mains."
 [install_approach_pikapods_who]
 other = "Idéal si votre église veut un hébergement sans serveur à gérer."
 
@@ -591,7 +591,7 @@ other = "Idéal si vous avez un administrateur système ou gérez votre propre s
 other = "Voir le guide complet"
 
 [install_wizard_video_alt]
-other = "Présentation de l'assistant de configuration de ChurchCRM"
+other = "Présentation de la configuration de ChurchCRM"
 
 [install_method_docker]
 other = "Docker"
@@ -600,10 +600,10 @@ other = "Docker"
 other = "Pour les églises qui disposent de quelqu’un pour gérer leur serveur."
 
 [install_method_docker_desc]
-other = "Utilisez l’image Docker officielle ({{ .docker_image }}) et le guide Docker Compose actuel. La base de données est connectée automatiquement et l’assistant d’installation est inutile."
+other = "Utilisez le paquet Docker officiel ({{ .docker_image }}) et le guide étape par étape actuel. Vous fournissez quelques réglages et ChurchCRM écrit lui-même son fichier de configuration, donc il n’y a ni étape de base de données ni assistant d’installation."
 
 [install_req_intro]
-other = "Choisissez un hébergeur avec PHP {{ .php }} ou ultérieur et une version prise en charge de MySQL {{ .mysql }}+ ou MariaDB {{ .mariadb }}+. Consultez le guide pour tous les prérequis."
+other = "Chaque option demande quelques conditions techniques. Si vous posez la question à un hébergeur avant de vous engager, demandez ceci : PHP {{ .php }} ou plus récent, et MySQL {{ .mysql }} ou plus récent, ou MariaDB {{ .mariadb }} ou plus récent. Le guide contient la liste complète."
 
 [install_req_full_docs]
 other = "Configuration requise actuelle"
@@ -618,22 +618,22 @@ other = "Essayez d'abord la démo en direct pour voir si ChurchCRM correspond au
 other = "Installation en un clic via Softaculous"
 
 [install_method_softaculous_desc]
-other = "Si votre hébergeur propose cPanel avec Softaculous, ChurchCRM s'installe en quelques clics, sans téléversement manuel de fichiers ni configuration de base de données."
+other = "Si l’hébergement de votre église inclut Softaculous, ChurchCRM s’installe en quelques clics. Aucun fichier à téléverser et aucune base de données à configurer."
 
 [install_method_cpanel]
 other = "Installation manuelle via cPanel"
 
 [install_method_cpanel_desc]
-other = "Créez une base de données, téléversez les fichiers avec le gestionnaire de fichiers de cPanel, puis ouvrez votre site pour lancer l'assistant de configuration."
+other = "Créez une base de données, téléversez les fichiers avec le gestionnaire de fichiers de cPanel, puis ouvrez votre site et suivez les écrans de configuration."
 
 [install_method_direct]
 other = "Serveur auto-hébergé"
 
 [install_method_direct_desc]
-other = "Installez ChurchCRM sur votre propre serveur. Créez une base de données, téléversez les fichiers et suivez l’assistant d’installation."
+other = "Installez ChurchCRM sur votre propre serveur. Créez une base de données, téléversez les fichiers et suivez les écrans de configuration."
 
 [install_requirements]
-other = "Configuration requise"
+other = "Ce qu’il faut pour faire fonctionner ChurchCRM"
 
 [install_need_help_title]
 other = "Besoin d'aide ?"
