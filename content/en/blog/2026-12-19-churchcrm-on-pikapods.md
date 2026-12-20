@@ -1,6 +1,6 @@
 ---
 title: "ChurchCRM in one click: a guide to running your church's software on PikaPods"
-date: 2026-12-21
+date: 2026-12-19
 draft: false
 description: "ChurchCRM on PikaPods: a one-click hosted home for your church's member records, giving, groups and check-ins, ready in under a minute, with updates handled and no server to look after."
 summary: "PikaPods runs ChurchCRM for you: start in under a minute, sign in, add your families, and let the platform handle updates while backups can run nightly to storage your church controls."
