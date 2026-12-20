@@ -10,9 +10,10 @@
  *
  * Hugo silently skips posts that are `draft: true`, dated in the future,
  * or past their `expiryDate` -- the build succeeds, the post just isn't
- * there. Because deploys only run on push to master, a future-dated post
- * stays missing until the next push after that date. This check turns
- * those cases into a visible failure instead of a missing post.
+ * there. Drafts and future-dated posts are intentional and skipped here:
+ * the deploy workflow rebuilds daily, so a future-dated post publishes
+ * on its date. An expired post, or a dated post missing from the built
+ * site, still fails visibly instead of going missing quietly.
  *
  * Usage:
  *   hugo --minify
@@ -100,9 +101,9 @@ for (const lang of readdirSync(contentDir)) {
       continue;
     }
     if (date > now) {
-      fail(
-        `${label} is dated ${date.toISOString()} (in the future), so Hugo will not publish it ` +
-          "and nothing rebuilds the site when that date arrives. Use today's date or earlier."
+      console.log(
+        `SKIP: ${label} is dated ${date.toISOString()} (in the future); Hugo publishes it ` +
+          "on the first build on or after that date (the deploy workflow rebuilds daily)."
       );
       continue;
     }
