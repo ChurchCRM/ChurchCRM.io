@@ -662,6 +662,119 @@ other = "For churches with someone who can look after their server."
 [install_method_docker_desc]
 other = "Use the official Docker package ({{ .docker_image }}) and the current step-by-step guide. Docker creates the database for you. You only fill in a few settings, and there is no screen where you type in database details."
 
+# Host picker (install page). English only for now; other locales fall back
+# to English, matching the other English-only install keys.
+[install_picker_eyebrow]
+other = "Not sure where to start?"
+
+[install_picker_title]
+other = "Help me pick a host"
+
+[install_picker_intro]
+other = "Answer two or three short questions and we will point you to the choice that fits your church. You can still compare every choice below."
+
+[install_picker_q1]
+other = "Who should look after the technical side, like updates, backups, and the server?"
+
+[install_picker_q1_managed]
+other = "Someone else, please"
+
+[install_picker_q1_managed_desc]
+other = "I do not want to look after a server."
+
+[install_picker_q1_havehost]
+other = "We already have a web host"
+
+[install_picker_q1_havehost_desc]
+other = "Our church already pays for web hosting."
+
+[install_picker_q1_self]
+other = "I can look after a server"
+
+[install_picker_q1_self_desc]
+other = "We have someone who is comfortable with servers."
+
+[install_picker_q2_docker]
+other = "Are you comfortable using Docker?"
+
+[install_picker_q2_yes]
+other = "Yes"
+
+[install_picker_q2_yes_desc]
+other = "We already use Docker, or we are happy to work with it."
+
+[install_picker_q2_no]
+other = "No"
+
+[install_picker_q2_no_desc]
+other = "I would rather not use Docker."
+
+[install_picker_q3_budget]
+other = "What monthly budget feels right for hosting?"
+
+[install_picker_q3_low]
+other = "As little as possible"
+
+[install_picker_q3_low_desc]
+other = "Keep the monthly cost as low as it can go."
+
+[install_picker_q3_fine]
+other = "A few dollars a month is fine"
+
+[install_picker_q3_fine_desc]
+other = "A small monthly bill is OK if it makes life easier."
+
+[install_picker_result_eyebrow]
+other = "Your match"
+
+[install_picker_result_pikapods_title]
+other = "Start with PikaPods"
+
+[install_picker_result_pikapods_why_low]
+other = "You asked for the lowest cost, with no server to look after. PikaPods is the lowest cost way to have it all handled for you. Hosting starts at {{ .pikapods_price }} a month, PikaPods looks after the server, and there is no setup screen asking you for database details."
+
+[install_picker_result_pikapods_why_fine]
+other = "You want the technical side handled, and a few dollars a month is fine. PikaPods looks after the server for you, and your copy of ChurchCRM is ready in about a minute."
+
+[install_picker_result_softaculous_title]
+other = "Use Softaculous on your current host"
+
+[install_picker_result_softaculous_why]
+other = "Your church already pays for hosting, so this may cost nothing extra. Open your hosting control panel and look for Softaculous. If it is there, it installs ChurchCRM in a few clicks and sets up the database for you. If your host does not offer it, PikaPods below is the easy fallback."
+
+[install_picker_result_softaculous_cta]
+other = "See the Softaculous guide"
+
+[install_picker_result_docker_title]
+other = "Run it yourself with Docker"
+
+[install_picker_result_docker_why]
+other = "You can look after a server, and you are comfortable with Docker. Use the official Docker package ({{ .docker_image }}) on any server you rent. Docker creates the database for you, so there is no screen where you type in database details."
+
+[install_picker_result_docker_cta]
+other = "See the Docker guide"
+
+[install_picker_result_weeny_title]
+other = "Deploy it in one click with Weeny Cloud"
+
+[install_picker_result_weeny_why_low]
+other = "You want a server of your own, without learning Docker, at the lowest cost you can. Weeny Cloud starts ChurchCRM on a small private server with one click, and a short setup wizard finishes the job."
+
+[install_picker_result_weeny_why_fine]
+other = "You want a server of your own, but not Docker. Weeny Cloud starts ChurchCRM on a small private server with one click, and a short setup wizard finishes the job."
+
+[install_picker_result_weeny_cta]
+other = "See the VPS and cloud guide"
+
+[install_picker_restart]
+other = "Start again"
+
+[install_picker_note]
+other = "Every choice runs the same ChurchCRM. Your church's information stays yours, and it can move with you if you change hosts later."
+
+[install_picker_noscript]
+other = "To use the picker, turn on JavaScript, or compare the choices below and on the hosting page."
+
 [install_requirements]
 other = "What ChurchCRM needs to run"
 
