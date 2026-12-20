@@ -3,7 +3,7 @@ title: "Où héberger ChurchCRM"
 description: "Les endroits où ChurchCRM peut fonctionner, en mots simples : essayez la démo, installez en un clic, laissez un service tout configurer pour vous, hébergement gratuit pour les églises à but non lucratif, ou votre propre serveur."
 date: "2026-12-06"
 lastmod: "2026-12-19"
-keywords: "hébergement ChurchCRM, installer ChurchCRM, Softaculous, PikaPods, RepoCloud, hébergement gratuit pour les associations, Docker"
+keywords: "hébergement ChurchCRM, installer ChurchCRM, Softaculous, PikaPods, RepoCloud, Weeny Cloud, hébergement gratuit pour les associations, Docker"
 ---
 
 ChurchCRM est un logiciel gratuit et open source (licence MIT). Il ne coûte rien à télécharger ni à utiliser, en 49 langues, pour vos personnes, familles, groupes, événements, présence, dons et suivi financier.
@@ -19,6 +19,7 @@ Si votre église n'a pas de personnel technique, commencez par PikaPods ou, si v
 | Softaculous | Les églises qui paient déjà un hébergement web | Inclus dans votre hébergement | Votre hébergeur |
 | PikaPods | Fonctionner tout de suite, sans serveur à surveiller | À partir de 2,35 $ US par mois | PikaPods |
 | RepoCloud | Votre propre serveur, avec l'installation faite pour vous | Voir les prix actuels chez RepoCloud | Vous |
+| Weeny Cloud | Un déploiement en un clic sur un petit serveur à vous, avec une courte configuration à terminer | 8 $ US par mois pour le forfait 4 Go | Vous |
 | InterServer | Les églises à but non lucratif vérifiées aux États-Unis | Compte d'hébergement gratuit ; un nom de domaine est à part | InterServer |
 | Docker | Les églises avec quelqu'un capable de s'occuper d'un serveur | Le coût de votre serveur | Vous |
 | Votre propre serveur (VPS) | Le contrôle total de la configuration | Le coût de votre serveur | Vous |
@@ -64,6 +65,12 @@ Il convient à une église qui veut ChurchCRM en route tout de suite, sans aucun
 **[RepoCloud](https://repocloud.io/details/churchcrm/)** donne à votre église son propre petit serveur privé, avec un accès complet à celui-ci (SSH root). L'assistant de RepoCloud installe ChurchCRM sur ce serveur pour vous, en suivant notre propre guide d'installation.
 
 Après l'installation, s'occuper du serveur vous revient. Il convient à une église qui veut son propre serveur et qui a quelqu'un à l'aise pour s'en occuper, mais qui préfère ne pas faire l'installation elle-même.
+
+### Weeny Cloud
+
+**[Weeny Cloud](https://weeny.cloud/deploy/churchcrm)** démarre ChurchCRM sur un petit serveur privé en un clic. Le forfait 4 Go coûte 8 $ US par mois, et les données, les réglages et les photos de votre église restent en place quand le serveur redémarre.
+
+Le déploiement installe aujourd'hui ChurchCRM 7.8.8, et la mise à jour vers la version actuelle depuis là est prise en charge. Cette voie utilise toujours l'assistant d'installation de ChurchCRM : la [recette Weeny Cloud](https://weeny.cloud/recipes/churchcrm) parcourt les écrans, y compris où trouver le mot de passe de la base de données que l'assistant demande. Notre [guide VPS et cloud](https://docs.churchcrm.io/installation/vps-cloud) couvre cette installation.
 
 ### InterServer
 

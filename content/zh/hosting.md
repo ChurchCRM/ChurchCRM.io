@@ -3,7 +3,7 @@ title: "在哪里托管 ChurchCRM"
 description: "用简单的话说明 ChurchCRM 可以运行的地方：试用演示、一键安装、让服务商为您设置、非营利教会的免费托管，或者您自己的服务器。"
 date: "2026-12-06"
 lastmod: "2026-12-19"
-keywords: "ChurchCRM 托管, 部署 ChurchCRM, Softaculous, PikaPods, RepoCloud, 非营利免费托管, Docker"
+keywords: "ChurchCRM 托管, 部署 ChurchCRM, Softaculous, PikaPods, RepoCloud, Weeny Cloud, 非营利免费托管, Docker"
 ---
 
 ChurchCRM 是免费的开源软件（MIT 许可证）。下载和使用都不花钱，提供 49 种语言，用于管理您的人员、家庭、小组、活动、出勤、奉献和财务。
@@ -19,6 +19,7 @@ ChurchCRM 是免费的开源软件（MIT 许可证）。下载和使用都不花
 | Softaculous | 已经在付费购买网站托管的教会 | 包含在您的托管中 | 您的托管公司 |
 | PikaPods | 立即运行，无需照看服务器 | 每月 US$2.35 起 | PikaPods |
 | RepoCloud | 您自己的服务器，安装由对方完成 | 请查看 RepoCloud 的当前价格 | 您 |
+| Weeny Cloud | 在您自己的一台小型服务器上一键部署，只需完成一小段设置 | 4 GB 套餐每月 US$8 | 您 |
 | InterServer | 美国经过验证的非营利教会 | 免费托管账户；域名另计 | InterServer |
 | Docker | 有能照看服务器的人的教会 | 您的服务器费用 | 您 |
 | 您自己的服务器（VPS） | 完全掌控设置 | 您的服务器费用 | 您 |
@@ -64,6 +65,12 @@ PikaPods 负责运行方面的事情：更新在到达您的副本之前会先�
 **[RepoCloud](https://repocloud.io/details/churchcrm/)** 为您的教会提供一台专属的小型私人服务器，您拥有对它的完全访问权限（root SSH）。RepoCloud 的助手会按照我们自己的安装指南，为您在那台服务器上安装 ChurchCRM。
 
 安装之后，照看服务器就由您负责。它适合想要自己的服务器、并且有人乐于照看服务器，但不想自己动手安装的教会。
+
+### Weeny Cloud
+
+**[Weeny Cloud](https://weeny.cloud/deploy/churchcrm)** 一键在小型私有服务器上启动 ChurchCRM。4 GB 套餐每月 US$8，服务器重启时，您教会的数据、设置和照片都保持原样。
+
+该部署目前安装的是 ChurchCRM 7.8.8，并支持从该版本升级到当前版本。这条路线仍会使用 ChurchCRM 的设置向导：[Weeny Cloud 配方](https://weeny.cloud/recipes/churchcrm) 会逐步介绍各个画面，包括在哪里找到向导所询问的数据库密码。我们的 [VPS 与云指南](https://docs.churchcrm.io/installation/vps-cloud) 介绍了这种设置。
 
 ### InterServer
 
