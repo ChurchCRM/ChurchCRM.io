@@ -578,6 +578,15 @@ other = "Com essas opções, você cria um banco de dados. Um banco de dados é 
 [install_pikapods_disclosure]
 other = "O PikaPods compartilha parte da receita de hospedagem do ChurchCRM com o projeto, sem custo adicional para você."
 
+[install_method_weeny]
+other = "Weeny Cloud com um clique"
+
+[install_approach_weeny_who]
+other = "Ideal se a sua igreja quer hospedagem sem servidor para cuidar."
+
+[install_method_weeny_desc]
+other = "Um clique na Weeny Cloud e o ChurchCRM está funcionando. Os dados, definições e fotos da sua igreja permanecem no lugar quando ele reinicia. O plano de 4 GB custa 8 US$ por mês."
+
 [install_approach_softaculous_who]
 other = "Melhor se sua igreja não tem equipe técnica."
 [install_method_pikapods]

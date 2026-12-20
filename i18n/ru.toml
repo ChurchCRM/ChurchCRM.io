@@ -578,6 +578,15 @@ other = "При этих способах вы сами создаёте баз�
 [install_pikapods_disclosure]
 other = "PikaPods передаёт часть дохода от хостинга ChurchCRM проекту без дополнительных расходов для вас."
 
+[install_method_weeny]
+other = "Weeny Cloud в один клик"
+
+[install_approach_weeny_who]
+other = "Подходит, если вашей церкви нужен хостинг без собственного сервера."
+
+[install_method_weeny_desc]
+other = "Один клик в Weeny Cloud, и ChurchCRM работает. Данные, настройки и фотографии вашей церкви сохраняются при перезапуске. План на 4 ГБ стоит 8 долларов США в месяц."
+
 [install_approach_softaculous_who]
 other = "Лучше всего, если в вашей церкви нет технического персонала."
 [install_method_pikapods]
