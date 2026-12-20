@@ -578,6 +578,15 @@ other = "مع هذه الخيارات، تنشئ قاعدة بيانات بنف�
 [install_pikapods_disclosure]
 other = "تشارك PikaPods جزءاً من إيرادات استضافة ChurchCRM مع المشروع دون أي تكلفة إضافية عليك."
 
+[install_method_weeny]
+other = "Weeny Cloud بنقرة واحدة"
+
+[install_approach_weeny_who]
+other = "الأفضل إذا أرادت كنيستك استضافة دون خادم تعتنون به."
+
+[install_method_weeny_desc]
+other = "نقرة واحدة على Weeny Cloud ويعمل ChurchCRM. تبقى بيانات كنيستك وإعداداتها وصورها في مكانها عند إعادة التشغيل. خطة 4 غيغابايت تكلف 8 دولارات أمريكية شهريًا."
+
 [install_approach_softaculous_who]
 other = "الأنسب إذا لم يكن لدى كنيستك طاقم تقني."
 [install_method_pikapods]

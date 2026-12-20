@@ -578,6 +578,15 @@ other = "Avec ces options, vous créez vous-même une base de données. Une base
 [install_pikapods_disclosure]
 other = "PikaPods reverse une partie de ses revenus d’hébergement ChurchCRM au projet, sans frais supplémentaires pour vous."
 
+[install_method_weeny]
+other = "Weeny Cloud en un clic"
+
+[install_approach_weeny_who]
+other = "Idéal si votre église veut un hébergement sans serveur à gérer."
+
+[install_method_weeny_desc]
+other = "Un clic sur Weeny Cloud et ChurchCRM fonctionne. Les données, réglages et photos de votre église restent en place lors d'un redémarrage. Le forfait 4 Go coûte 8 $ US par mois."
+
 [install_approach_softaculous_who]
 other = "Idéal si votre église n'a pas de personnel technique."
 [install_method_pikapods]

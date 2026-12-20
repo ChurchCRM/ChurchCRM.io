@@ -578,6 +578,15 @@ other = "选择这些方式，您需要自己创建数据库。数据库是 Chur
 [install_pikapods_disclosure]
 other = "PikaPods 将部分 ChurchCRM 托管收入分享给项目，您无需支付额外费用。"
 
+[install_method_weeny]
+other = "Weeny Cloud 一键安装"
+
+[install_approach_weeny_who]
+other = "如果您的教会想要无需维护服务器的托管服务，这个最合适。"
+
+[install_method_weeny_desc]
+other = "在 Weeny Cloud 上点击一次，ChurchCRM 即可运行。重启后，教会的数据、设置和照片都会保留。4 GB 套餐每月 8 美元。"
+
 [install_approach_softaculous_who]
 other = "适合教会没有技术人员的情况。"
 [install_method_pikapods]

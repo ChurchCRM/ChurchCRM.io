@@ -611,6 +611,15 @@ other = "With these choices, you create a database yourself. A database is the p
 [install_pikapods_disclosure]
 other = "PikaPods shares part of its ChurchCRM hosting revenue with the project at no extra cost to you."
 
+[install_method_weeny]
+other = "Weeny Cloud one-click"
+
+[install_approach_weeny_who]
+other = "Best if your church wants it hosted, with no server to look after."
+
+[install_method_weeny_desc]
+other = "One click on Weeny Cloud and ChurchCRM is running. Your church's data, settings, and photos stay in place when it restarts. The 4 GB plan is US$8 a month."
+
 [install_method_softaculous]
 other = "Softaculous one-click"
 [install_method_softaculous_desc]
