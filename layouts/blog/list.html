@@ -6,11 +6,27 @@
 
     {{/* Topic navigation: the index stays short (newest posts, paginated)
          and topics are the way into the archive. (#251 layer 6) */}}
-    {{ with .Site.Taxonomies.tags }}
+    {{/* Legacy translated posts live in the English content directory but
+         declare their actual language in front matter. Count only posts
+         matching this blog's language, including posts on later pages. */}}
+    {{ $lang := .Language.Lang }}
+    {{ $topics := slice }}
+    {{ range .Site.Taxonomies.tags.ByCount }}
+        {{ $count := 0 }}
+        {{ range .Pages }}
+            {{ if and (eq .Section "blog") (eq (.Params.language | default .Language.Lang) $lang) }}
+                {{ $count = add $count 1 }}
+            {{ end }}
+        {{ end }}
+        {{ if $count }}
+            {{ $topics = $topics | append (dict "Page" .Page "Count" $count) }}
+        {{ end }}
+    {{ end }}
+    {{ with $topics }}
     <nav aria-label="{{ i18n "blog_topics_heading" }}" style="margin-top:24px">
         <p class="ed-list-label" style="margin-bottom:10px">{{ i18n "blog_topics_heading" }}</p>
         <p style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
-            {{ range .ByCount }}
+            {{ range sort (sort . "Page.Title") "Count" "desc" }}
             <a href="{{ .Page.RelPermalink }}" class="ed-device-toggle-btn" style="text-decoration:none">{{ .Page.Title }} ({{ .Count }})</a>
             {{ end }}
         </p>
