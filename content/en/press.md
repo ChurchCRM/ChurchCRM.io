@@ -2,7 +2,7 @@
 title: "Press Kit"
 description: "Everything a reviewer or listing site needs for ChurchCRM: the facts, current screenshots, the logo, and suggested copy, free to use, edit, or ignore."
 date: "2026-12-19"
-lastmod: "2026-12-19"
+lastmod: "2026-12-20"
 keywords: "ChurchCRM press kit, ChurchCRM review, ChurchCRM screenshots, ChurchCRM logo, ChurchCRM fact sheet"
 ---
 
@@ -153,6 +153,19 @@ Sunday morning check-in on a kiosk: children waiting to check in, who is already
 - Wide wordmark, SVG, for light backgrounds: **[churchcrm-logo-ink-blue.svg](/media/brand/churchcrm-logo-ink-blue.svg)**
 - Wide wordmark, SVG, light version for dark backgrounds: **[churchcrm-logo-paper-blue.svg](/media/brand/churchcrm-logo-paper-blue.svg)**
 - Share and banner image, PNG (1200 by 630): **[churchcrm-default-social-1200x630.png](/press/churchcrm-default-social-1200x630.png)**
+
+## Social covers
+
+The cover art from our own profiles, here as plain file downloads if you run a ChurchCRM page or group and want the same look. The People dashboard cover is the one on our Facebook Page; the Finance dashboard cover is the alternate. The highlight covers are the set we use on our Instagram profile.
+
+- Facebook Page cover, PNG (851 by 315), People dashboard: **[facebook-cover-people.png](/press/facebook-cover-people.png)**
+- Facebook Page cover, PNG (851 by 315), Finance dashboard: **[facebook-cover-finance.png](/press/facebook-cover-finance.png)**
+- Instagram highlight cover, PNG, Demo: **[highlight-demo.png](/press/highlight-demo.png)**
+- Instagram highlight cover, PNG, Install: **[highlight-install.png](/press/highlight-install.png)**
+- Instagram highlight cover, PNG, Features: **[highlight-features.png](/press/highlight-features.png)**
+- Instagram highlight cover, PNG, Giving: **[highlight-giving.png](/press/highlight-giving.png)**
+- Instagram highlight cover, PNG, Volunteers: **[highlight-volunteers.png](/press/highlight-volunteers.png)**
+- Instagram highlight cover, PNG, Support: **[highlight-support.png](/press/highlight-support.png)**
 
 ## Support and community
 
