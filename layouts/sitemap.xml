@@ -1,10 +1,12 @@
 {{- $pages := where .Data.Pages "Sitemap.Disable" "ne" true -}}
+{{- $pages = where $pages "Kind" "ne" "taxonomy" -}}
 {{ "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   {{- range $pages }}
   {{- $page := . }}
   {{- $loc := $page.Permalink | strings.TrimSuffix "index.html" }}
+  {{- if or (ne $page.Kind "term") (eq $page.Data.Plural "categories") }}
   <url>
     <loc>{{ $loc }}</loc>
     {{- if not $page.Lastmod.IsZero }}
@@ -38,5 +40,6 @@
                 />
     {{- end }}
   </url>
+  {{- end }}
   {{- end }}
 </urlset>

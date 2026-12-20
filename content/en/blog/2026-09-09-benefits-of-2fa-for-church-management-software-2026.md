@@ -1,12 +1,16 @@
 ---
 title: "The Benefits of 2FA for Church Management Software in 2026"
 description: "Why Two-Factor Authentication (2FA) matters for churches and how to use ChurchCRM's TOTP-based 2FA to keep volunteer accounts and parishioner data safe."
-date: "2026-03-17"
+date: "2026-09-09"
+aliases:
+  - /blog/2026-03-17-benefits-of-2fa-for-church-management-software-2026.html
 lastmod: "2026-11-28"
 author: "George Dawoud"
 keywords: "church security, two-factor authentication, TOTP, data privacy"
 summary: "How 2FA protects volunteer accounts and parishioner data, and how to enable it in ChurchCRM."
-tags: ["2FA", "Security"]
+categories: ["Keeping data safe"]
+tags: ["Office admin & secretary", "Technical volunteer"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/2fa.png"
 featured_image_alt: "Two-factor authentication for church accounts"
 ---

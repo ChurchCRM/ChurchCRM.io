@@ -6,7 +6,9 @@ description: "How AI helps a small, part-time team ship ChurchCRM updates weekly
 summary: "AI has changed how fast we can serve churches: 51 releases in 12 months, new contributors from around the world, 49 locales and help around the clock."
 author: "George Dawoud"
 keywords: "AI church software, open source church management, ChurchCRM AI, free church software, church technology"
-tags: ["Community", "Open Source", "AI"]
+categories: ["Stories & community"]
+tags: ["Pastor", "Technical volunteer"]
+format: ["Story"]
 featured_image: "/images/blogs/how-ai-evolved-churchcrm.png"
 featured_image_alt: "ChurchCRM people dashboard"
 social_image: ""

@@ -1141,6 +1141,30 @@ other = "All Tags"
 [blog_browse_tags]
 other = "Browse by Tag"
 
+[blog_category]
+other = "Category"
+
+[blog_format]
+other = "Format"
+
+[blog_posts_filed]
+other = "posts filed under"
+
+[blog_find_by_task]
+other = "Find help by task"
+
+[blog_browse_by_role]
+other = "Browse by role"
+
+[blog_howto_guides]
+other = "How-to guides"
+
+[blog_hide_topics]
+other = "Hide topics"
+
+[blog_show_topics]
+other = "Show topics"
+
 [footer_privacy]
 other = "Privacy Policy"
 

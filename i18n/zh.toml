@@ -973,6 +973,30 @@ other = "所有标签"
 [blog_browse_tags]
 other = "按标签浏览"
 
+[blog_category]
+other = "分类"
+
+[blog_format]
+other = "形式"
+
+[blog_posts_filed]
+other = "篇文章位于"
+
+[blog_find_by_task]
+other = "按任务查找帮助"
+
+[blog_browse_by_role]
+other = "按角色浏览"
+
+[blog_howto_guides]
+other = "操作指南"
+
+[blog_hide_topics]
+other = "隐藏主题"
+
+[blog_show_topics]
+other = "显示主题"
+
 [trust_downloads]
 other = "下载次数"
 

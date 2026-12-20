@@ -1,0 +1,55 @@
+{{/* Blog browse sidebar: workflow categories ("Find help by task"),
+     persona tags ("Browse by role") and the how-to guides archive.
+     Plain links and native <details> only: every browse path works with
+     no JavaScript. On narrow screens the whole sidebar collapses behind
+     its summary (see redesign-2026.css and the script in blog/list.html).
+     Context: dict "Page" (the current page) and "Current" (RelPermalink
+     of the term being viewed, or "" on the blog index). */}}
+{{ $page := .Page }}
+{{ $current := .Current | default "" }}
+<details class="ed-blog-browse" open>
+    <summary class="ed-blog-browse__toggle">{{ i18n "blog_topics_heading" }}</summary>
+    <div class="ed-blog-browse__body">
+        <nav aria-label="{{ i18n "blog_topics_heading" }}">
+            {{ with $page.Site.Taxonomies.categories }}
+            <details class="ed-blog-group" open>
+                <summary><h2 class="ed-blog-group__title">{{ i18n "blog_find_by_task" }}</h2></summary>
+                <ul class="ed-blog-nav">
+                    {{ range .ByCount }}
+                    <li><a class="ed-blog-nav-link" href="{{ .Page.RelPermalink }}" data-count="{{ .Count }}"{{ if eq .Page.RelPermalink $current }} aria-current="page"{{ end }}>{{ .Page.Title }}{{ if ge .Count 3 }} <span class="ed-blog-nav-count">({{ .Count }})</span>{{ end }}</a></li>
+                    {{ end }}
+                </ul>
+            </details>
+            {{ end }}
+            {{ with $page.Site.Taxonomies.tags }}
+            <details class="ed-blog-group" open>
+                <summary><h2 class="ed-blog-group__title">{{ i18n "blog_browse_by_role" }}</h2></summary>
+                <ul class="ed-blog-nav">
+                    {{ range .ByCount }}
+                    <li><a class="ed-blog-nav-link" href="{{ .Page.RelPermalink }}" data-count="{{ .Count }}"{{ if eq .Page.RelPermalink $current }} aria-current="page"{{ end }}>{{ .Page.Title }}{{ if ge .Count 3 }} <span class="ed-blog-nav-count">({{ .Count }})</span>{{ end }}</a></li>
+                    {{ end }}
+                </ul>
+            </details>
+            {{ end }}
+            {{ with $page.Site.GetPage "/format/how-to-guide" }}
+            <p class="ed-blog-howto"><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $current }} aria-current="page"{{ end }}>{{ i18n "blog_howto_guides" }} &rarr;</a></p>
+            {{ end }}
+        </nav>
+    </div>
+</details>
+<script>
+(function () {
+    // Progressive enhancement only: without JavaScript the sidebar is
+    // open and every browse link works. On narrow screens it starts
+    // collapsed behind its summary; on wide screens it stays open.
+    var browse = document.querySelector(".ed-blog-browse");
+    if (!browse || !window.matchMedia) { return; }
+    var narrow = window.matchMedia("(max-width: 1023px)");
+    var apply = function () {
+        if (narrow.matches) { browse.removeAttribute("open"); }
+        else { browse.setAttribute("open", ""); }
+    };
+    apply();
+    if (narrow.addEventListener) { narrow.addEventListener("change", apply); }
+})();
+</script>

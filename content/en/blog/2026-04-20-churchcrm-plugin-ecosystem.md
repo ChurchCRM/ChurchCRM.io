@@ -6,7 +6,9 @@ author: "George Dawoud"
 description: "ChurchCRM 7.x introduces a plugin system that lets your church connect to MailChimp, OpenLP, Vonage SMS, and more — without modifying the core application."
 summary: "The ChurchCRM plugin system launched in 7.0.0 and expanded to a community registry in 7.3.0. Here's how to find, install, and manage plugins for your installation."
 keywords: "ChurchCRM plugins, church management software integrations, ChurchCRM MailChimp, ChurchCRM OpenLP, ChurchCRM Vonage, open source church software"
-tags: ["Plugins", "Integrations", "Release Notes"]
+categories: ["Releases & updates"]
+tags: ["Technical volunteer"]
+format: ["Release note"]
 featured_image: "/images/blogs/plugin-ecosystem.png"
 featured_image_alt: "ChurchCRM Plugin Management page listing core plugins with Enable and Disable controls"
 ---

@@ -1,0 +1,14 @@
+{{/* The newest blog post, rendered wide above the post list on page 1
+     of the blog index. Context: the post Page. */}}
+<article class="ed-blog-featured">
+    {{ with .Params.featured_image }}
+    <a href="{{ $.RelPermalink }}" class="ed-shot ed-blog-featured__media" aria-hidden="true" tabindex="-1">
+        {{ partial "responsive-image.html" (dict "path" . "alt" "" "loading" "eager" "defaultWidth" 1200 "widths" (slice 800 1200 1600) "sizes" "(max-width: 1023px) calc(100vw - 56px), (min-width: 1180px) 830px, 68vw") }}
+    </a>
+    {{ end }}
+    <p class="ed-eyebrow" style="margin:20px 0 10px">
+        {{ with (.GetTerms "categories") }}{{ range first 1 . }}<a href="{{ .RelPermalink }}" class="ed-post-row__cat">{{ .LinkTitle }}</a> · {{ end }}{{ end }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ with .Params.author }} · {{ . }}{{ end }}{{ with (.GetTerms "format") }}{{ range first 1 . }} <span class="ed-post-badge">{{ .LinkTitle }}</span>{{ end }}{{ end }}
+    </p>
+    <h2 class="ed-blog-featured__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p class="ed-meta" style="margin-top:10px;max-width:65ch">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | truncate 220 }}{{ end }}</p>
+</article>

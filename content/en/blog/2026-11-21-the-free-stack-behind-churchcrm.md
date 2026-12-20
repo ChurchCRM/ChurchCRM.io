@@ -1,12 +1,16 @@
 ---
 title: "The Free Stack Behind ChurchCRM"
-date: 2026-11-28
+date: 2026-11-21
+aliases:
+  - /blog/2026-11-28-the-free-stack-behind-churchcrm.html
 draft: false
 description: "ChurchCRM runs on free tiers from GitHub, Docker, CodeRabbit, and PostHog, with free tools for website analytics, social scheduling, design, community support, and one-click installs. Here is the stack that keeps a volunteer project free for every church."
 summary: "The free SaaS tools that let a volunteer-maintained ChurchCRM stay free for churches worldwide."
 author: "George Dawoud"
 keywords: "open source SaaS, free tiers for open source, ChurchCRM infrastructure, GitHub Actions, Docker Hub, CodeRabbit, PostHog, Google Analytics, Metricool, Canva, Discord, Softaculous"
-tags: ["Open Source", "Community", "Infrastructure"]
+categories: ["Stories & community"]
+tags: ["Technical volunteer"]
+format: ["Story"]
 featured_image: "/images/blogs/free-stack-social-1200x630.png"
 featured_image_alt: "Thank you to the free SaaS tools powering ChurchCRM"
 social_image: "/images/blogs/free-stack-social-1200x630.png"

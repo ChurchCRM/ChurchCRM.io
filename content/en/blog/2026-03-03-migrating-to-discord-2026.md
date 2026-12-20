@@ -1,12 +1,16 @@
 ---
 title: "Moving the Conversation: Why ChurchCRM is Migrating to Discord"
 description: "We moved our community from Gitter to Discord to give contributors and volunteers a more organized, media-friendly home for support and discussion."
-date: "2026-03-10"
+date: "2026-03-03"
+aliases:
+  - /blog/2026-03-10-migrating-to-discord-2026.html
 lastmod: "2026-03-10"
 author: "George Dawoud"
 keywords: "community support, chat, volunteer, Discord"
 summary: "Why we moved to Discord and how to join the ChurchCRM community for support and collaboration."
-tags: ["Chat", "Support", "Volunteer"]
+categories: ["Stories & community"]
+tags: ["Pastor"]
+format: ["Announcement"]
 featured_image: "/images/blogs/moving-discord.png"
 featured_image_alt: "Join ChurchCRM community on Discord"
 ---

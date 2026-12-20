@@ -1,54 +1,66 @@
 {{ define "main" }}
-<section class="ed-container ed-section ed-section--flush-top" style="max-width: 900px;">
+<section class="ed-container ed-section ed-section--flush-top" style="max-width: 1180px;">
     <p class="ed-eyebrow">{{ i18n "nav_blog" }}</p>
     <h1 class="ed-h2">{{ .Title }}</h1>
     {{ with .Description }}<p class="ed-lead">{{ . }}</p>{{ end }}
 
-    {{/* Topic navigation: the index stays short (newest posts, paginated)
-         and topics are the way into the archive. (#251 layer 6) */}}
-    {{/* Legacy translated posts live in the English content directory but
-         declare their actual language in front matter. Count only posts
-         matching this blog's language, including posts on later pages. */}}
-    {{ $lang := .Language.Lang }}
-    {{ $topics := slice }}
-    {{ range .Site.Taxonomies.tags.ByCount }}
-        {{ $count := 0 }}
-        {{ range .Pages }}
-            {{ if and (eq .Section "blog") (eq (.Params.language | default .Language.Lang) $lang) }}
-                {{ $count = add $count 1 }}
-            {{ end }}
-        {{ end }}
-        {{ if $count }}
-            {{ $topics = $topics | append (dict "Page" .Page "Count" $count) }}
-        {{ end }}
+    {{/* Narrow-screen fast path: the top workflow categories as a chip
+         row. The full browse lists live in the sidebar below. */}}
+    {{ with .Site.Taxonomies.categories }}
+    <p class="ed-blog-chips" aria-hidden="true">
+        {{ range first 5 .ByCount }}<a href="{{ .Page.RelPermalink }}" class="ed-device-toggle-btn" tabindex="-1" style="text-decoration:none">{{ .Page.Title }}</a>{{ end }}
+    </p>
     {{ end }}
-    {{ with $topics }}
-    <nav aria-label="{{ i18n "blog_topics_heading" }}" style="margin-top:24px">
-        <p class="ed-list-label" style="margin-bottom:10px">{{ i18n "blog_topics_heading" }}</p>
-        <p style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
-            {{ range sort (sort . "Page.Title") "Count" "desc" }}
-            <a href="{{ .Page.RelPermalink }}" class="ed-device-toggle-btn" style="text-decoration:none">{{ .Page.Title }} ({{ .Count }})</a>
-            {{ end }}
-        </p>
-    </nav>
-    {{ end }}
-    <p style="margin-top:20px">
-        <a href="{{ "tags/" | relLangURL }}" class="ed-textlink" style="margin-top:0">{{ i18n "blog_browse_tags" }} &rarr;</a>
+
+    <p class="ed-blog-hidewrap">
+        <button type="button" class="ed-blog-hide" hidden aria-expanded="true" data-hide="{{ i18n "blog_hide_topics" }}" data-show="{{ i18n "blog_show_topics" }}">{{ i18n "blog_hide_topics" }}</button>
     </p>
 
-    {{ if .Pages }}
-    {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
-    <ul style="list-style:none;padding:0;margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--rule)">
-        {{ range $paginator.Pages }}{{ partial "blog-post-row.html" . }}{{ end }}
-    </ul>
-    {{ if gt $paginator.TotalPages 1 }}
-    <nav aria-label="Blog" style="display:flex;justify-content:space-between;gap:16px;margin-top:32px">
-        <span>{{ if $paginator.HasPrev }}<a href="{{ $paginator.Prev.URL }}" class="ed-textlink">&larr; {{ i18n "blog_newer" }}</a>{{ end }}</span>
-        <span>{{ if $paginator.HasNext }}<a href="{{ $paginator.Next.URL }}" class="ed-textlink">{{ i18n "blog_older" }} &rarr;</a>{{ end }}</span>
-    </nav>
-    {{ end }}
-    {{ else }}
-    <p class="ed-body" style="margin-top:32px">{{ i18n "blog_no_posts" }}</p>
-    {{ end }}
+    <div class="ed-blog-layout">
+        <aside class="ed-blog-sidebar">
+            {{ partial "blog-sidebar.html" (dict "Page" . "Current" "") }}
+        </aside>
+        <div class="ed-blog-main">
+            {{ if .Pages }}
+            {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
+            {{ if eq $paginator.PageNumber 1 }}
+            {{ range first 1 $paginator.Pages }}{{ partial "blog-post-featured.html" . }}{{ end }}
+            {{ with after 1 $paginator.Pages }}
+            <ul class="ed-blog-list">
+                {{ range . }}{{ partial "blog-post-row.html" . }}{{ end }}
+            </ul>
+            {{ end }}
+            {{ else }}
+            <ul class="ed-blog-list">
+                {{ range $paginator.Pages }}{{ partial "blog-post-row.html" . }}{{ end }}
+            </ul>
+            {{ end }}
+            {{ if gt $paginator.TotalPages 1 }}
+            <nav aria-label="Blog" style="display:flex;justify-content:space-between;gap:16px;margin-top:32px">
+                <span>{{ if $paginator.HasPrev }}<a href="{{ $paginator.Prev.URL }}" class="ed-textlink">&larr; {{ i18n "blog_newer" }}</a>{{ end }}</span>
+                <span>{{ if $paginator.HasNext }}<a href="{{ $paginator.Next.URL }}" class="ed-textlink">{{ i18n "blog_older" }} &rarr;</a>{{ end }}</span>
+            </nav>
+            {{ end }}
+            {{ else }}
+            <p class="ed-body" style="margin-top:32px">{{ i18n "blog_no_posts" }}</p>
+            {{ end }}
+        </div>
+    </div>
 </section>
+<script>
+(function () {
+    // Progressive enhancement only: without JavaScript the sidebar is
+    // visible and every browse link works.
+    var btn = document.querySelector(".ed-blog-hide");
+    var layout = document.querySelector(".ed-blog-layout");
+    if (btn && layout) {
+        btn.hidden = false;
+        btn.addEventListener("click", function () {
+            var hidden = layout.classList.toggle("ed-blog-layout--nav-hidden");
+            btn.setAttribute("aria-expanded", hidden ? "false" : "true");
+            btn.textContent = hidden ? btn.getAttribute("data-show") : btn.getAttribute("data-hide");
+        });
+    }
+})();
+</script>
 {{ end }}

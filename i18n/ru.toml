@@ -973,6 +973,30 @@ other = "Все теги"
 [blog_browse_tags]
 other = "Просмотр по тегам"
 
+[blog_category]
+other = "Категория"
+
+[blog_format]
+other = "Формат"
+
+[blog_posts_filed]
+other = "статей в разделе"
+
+[blog_find_by_task]
+other = "Помощь по задачам"
+
+[blog_browse_by_role]
+other = "Обзор по ролям"
+
+[blog_howto_guides]
+other = "Пошаговые руководства"
+
+[blog_hide_topics]
+other = "Скрыть темы"
+
+[blog_show_topics]
+other = "Показать темы"
+
 [trust_downloads]
 other = "Загрузки"
 

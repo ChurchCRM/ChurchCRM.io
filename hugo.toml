@@ -14,7 +14,9 @@ disableKinds = []
   disableAliases = true
 
 [taxonomies]
+  category = "categories"
   tag = "tags"
+  format = "format"
 
 [params]
   googleAnalyticsID = "G-4F7K8Z3T5J"

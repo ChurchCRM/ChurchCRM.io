@@ -6,7 +6,9 @@ description: "The Member Portal is the side of ChurchCRM your congregation signs
 summary: "Members sign in with their email address, keep their own contact details current, download their year-end giving statement, follow the church calendar and answer volunteer requests, while the office stays in control of what appears."
 author: "George Dawoud"
 keywords: "ChurchCRM member portal, church member login, church member self service, ChurchCRM giving statement, online church directory"
-tags: ["Member Portal", "Features", "People"]
+categories: ["Member records & directory"]
+tags: ["Office admin & secretary", "Pastor"]
+format: ["Announcement"]
 featured_image: "/images/blogs/member-portal.png"
 featured_image_alt: "The Member Portal home page, with cards for the church calendar, volunteering, family and profile"
 social_image: "/images/blogs/member-portal.png"

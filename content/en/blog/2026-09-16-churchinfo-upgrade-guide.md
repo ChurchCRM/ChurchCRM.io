@@ -1,12 +1,16 @@
 ---
 title: "Moving from ChurchInfo to ChurchCRM"
-date: "2026-07-11"
+date: "2026-09-16"
+aliases:
+  - /blog/2026-07-11-churchinfo-upgrade-guide.html
 lastmod: "2026-11-28"
 author: "George Dawoud"
 description: "If your ChurchInfo installation broke after a PHP upgrade, here's why — and how to migrate to ChurchCRM, the actively maintained project with roots in ChurchInfo."
 summary: "How to prepare your ChurchInfo backup and migrate to ChurchCRM."
 keywords: "ChurchInfo to ChurchCRM migration, ChurchInfo PHP 8.4 broken, migrate from ChurchInfo, church management software upgrade"
-tags: ["Church Management", "Migration", "Self-Hosted"]
+categories: ["Moving to ChurchCRM"]
+tags: ["Technical volunteer", "New to ChurchCRM"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/churchinfo-upgrade-hero.jpg"
 featured_image_alt: "Church entrance portal — a fresh start with ChurchCRM"
 image_credit: "Entrance Portal, Fourth Presbyterian Church, Chicago — Wikimedia Commons (public domain)"

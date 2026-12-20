@@ -6,7 +6,9 @@ description: "A January cleanup routine for church records in ChurchCRM: merge d
 summary: "January is the month church offices tidy their records. Five plain passes through ChurchCRM, merging duplicates, refreshing addresses, retiring the records of people who moved away without deleting their history, checking rosters, and filling gaps, get your data ready for the year ahead."
 author: "ChurchCRM Team"
 keywords: "church records cleanup, merge duplicate people, church database tidy up, ChurchCRM people families, church admin January tasks"
-tags: ["People", "Families", "Church Management"]
+categories: ["Member records & directory"]
+tags: ["Office admin & secretary"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/january-cleanup.png"
 featured_image_alt: "The People dashboard in ChurchCRM, the starting point for a January cleanup of your church records."
 social_image: "/images/blogs/january-cleanup.png"

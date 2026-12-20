@@ -6,7 +6,9 @@ author: "George Dawoud"
 description: "Easter Sunday is the most attended day of the year. But do you know who walked through your doors—and whether anyone followed up? Here's how ChurchCRM helps churches turn first-time visitors into lifelong members."
 summary: "How ChurchCRM helps churches turn Easter visitors into lifelong members—with attendance tracking, visitor follow-up tools, and 49 language support."
 keywords: "easter visitors, church visitor follow-up, church crm, church management software, attendance tracking, open source church software"
-tags: ["Discipleship", "Visitor Tracking", "Localization"]
+categories: ["Welcoming visitors & follow-up", "Check-in & big days"]
+tags: ["Pastor", "Office admin & secretary"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/easter-2026.jpeg"
 featured_image_alt: "Easter Sunday church service with ChurchCRM visitor tracking"
 ---

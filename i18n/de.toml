@@ -976,6 +976,30 @@ other = "Alle Tags"
 [blog_browse_tags]
 other = "Nach Tags durchsuchen"
 
+[blog_category]
+other = "Kategorie"
+
+[blog_format]
+other = "Format"
+
+[blog_posts_filed]
+other = "Beiträge unter"
+
+[blog_find_by_task]
+other = "Hilfe nach Aufgabe finden"
+
+[blog_browse_by_role]
+other = "Nach Rolle stöbern"
+
+[blog_howto_guides]
+other = "Anleitungen"
+
+[blog_hide_topics]
+other = "Themen ausblenden"
+
+[blog_show_topics]
+other = "Themen einblenden"
+
 [trust_downloads]
 other = "Downloads"
 

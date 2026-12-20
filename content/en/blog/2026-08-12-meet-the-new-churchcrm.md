@@ -1,12 +1,16 @@
 ---
 title: "Meet the New ChurchCRM"
-date: 2026-09-26
+date: 2026-08-12
+aliases:
+  - /blog/2026-09-26-meet-the-new-churchcrm.html
 draft: false
 description: "ChurchCRM got a makeover—a new logo and visual identity that reflect what the project has become and what it has always stood for."
 summary: "Meet ChurchCRM's new look: faith and community, a warmer visual style, and the same open-source heart."
 author: "Lindsay Fahmi"
 keywords: "ChurchCRM logo, ChurchCRM brand, open source church management software, ChurchCRM community"
-tags: ["Community", "Open Source", "Brand"]
+categories: ["Stories & community"]
+tags: ["Pastor"]
+format: ["Announcement"]
 featured_image: "/images/blogs/churchcrm-glow-up-1200x500.png"
 featured_image_alt: "ChurchCRM got a glow-up: introducing the new ChurchCRM logo and visual identity"
 ---

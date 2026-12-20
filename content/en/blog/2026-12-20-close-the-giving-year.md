@@ -6,7 +6,9 @@ description: "Close the giving year in ChurchCRM: run year-end giving statements
 summary: "If the year's giving is recorded, the year-end run is mostly checking and printing: statements for every donor from one page, and official receipts for Canadian churches from the same place."
 author: "ChurchCRM Team"
 keywords: "ChurchCRM year-end giving statements, church donation statements, Canada official donation receipts, CRA receipts, church treasurer year end"
-tags: ["Finance", "Giving", "Church Management"]
+categories: ["Year-end giving & receipts"]
+tags: ["Treasurer & finance team"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/year-end-giving.png"
 featured_image_alt: "Close the giving year cleanly: year-end statements for every donor, and official receipts for Canadian churches."
 social_image: "/images/blogs/year-end-giving.png"
