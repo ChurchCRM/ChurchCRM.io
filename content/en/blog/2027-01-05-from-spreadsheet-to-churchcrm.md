@@ -1,6 +1,6 @@
 ---
 title: "From Spreadsheet to ChurchCRM: A January Switch That Sticks"
-date: 2026-12-19
+date: 2027-01-05
 draft: false
 description: "January is when churches finally move the member list out of the spreadsheet. Here is the whole switch: save your list as CSV, let ChurchCRM's import wizard match the columns and group households, check the result, and start your first week with a directory, groups, and a mailing."
 summary: "If your church list lives in a spreadsheet, January is a good month to move it. Save the list as a CSV file, run ChurchCRM's import wizard, check the result before it counts, and your people are ready for a directory, groups, and your first mailing."
