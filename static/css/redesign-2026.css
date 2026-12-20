@@ -663,6 +663,7 @@ body.ed .blog-content { font-family: var(--font-ui); }
 body.ed .blog-content h2 { font-family: var(--font-display); font-weight: 400; color: var(--ink); border-bottom-color: var(--rule); }
 body.ed .blog-content h3 { font-family: var(--font-display); font-weight: 400; color: var(--primary-2026); }
 body.ed .blog-content a { color: var(--primary-2026); text-decoration: underline; text-underline-offset: 0.15em; }
+body.ed .blog-content a.btn-ed { color: var(--paper); text-decoration: none; }
 body.ed .blog-content ul li::marker { color: var(--primary-2026); }
 body.ed .blog-content img { border: 1px solid var(--rule); box-shadow: 0 20px 50px -32px rgba(21,25,30,0.4); }
 body.ed .blog-content table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
