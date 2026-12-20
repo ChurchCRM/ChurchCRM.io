@@ -1,6 +1,6 @@
 ---
 title: "Close the Giving Year: Statements and Canada Receipts in ChurchCRM"
-date: 2026-12-22
+date: 2026-12-20
 draft: false
 description: "Close the giving year in ChurchCRM: run year-end giving statements for every donor, let members download their own from the Member Portal, and issue official donation receipts for Canada from the same page."
 summary: "If the year's giving is recorded, the year-end run is mostly checking and printing: statements for every donor from one page, and official receipts for Canadian churches from the same place."
