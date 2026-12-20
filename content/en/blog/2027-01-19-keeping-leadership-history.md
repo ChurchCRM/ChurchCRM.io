@@ -1,6 +1,6 @@
 ---
 title: "Keeping Your Church's Leadership History in ChurchCRM"
-date: 2026-12-19
+date: 2027-01-19
 draft: false
 description: "Keep your church's leadership history in ChurchCRM with groups and roles: one group for each leadership body, the roster as your current leadership page, and a past leaders group so nobody's service is lost when a term ends."
 summary: "Groups already hold your church's leadership story. Give each leadership body a group with its own roles, keep current leaders on the roster, and move people to a past leaders group when a term ends, so years of service stay on record."
