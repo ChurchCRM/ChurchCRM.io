@@ -1,6 +1,6 @@
 ---
 title: "New Year, Clean Data: A Church Admin's January Cleanup"
-date: 2026-12-19
+date: 2026-12-29
 draft: false
 description: "A January cleanup routine for church records in ChurchCRM: merge duplicate people instead of deleting them, update the address for families who moved, set people who moved away inactive so their history survives, check group rosters against who actually serves, and fill the gaps that break everyday work."
 summary: "January is the month church offices tidy their records. Five plain passes through ChurchCRM, merging duplicates, refreshing addresses, retiring the records of people who moved away without deleting their history, checking rosters, and filling gaps, get your data ready for the year ahead."
