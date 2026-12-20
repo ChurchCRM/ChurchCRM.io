@@ -79,7 +79,7 @@
                 <h3 class="ed-h3" data-result-title></h3>
                 <p class="ed-body" style="margin-top:12px" data-result-why></p>
                 <div class="ed-actions">
-                    <a href="#" class="btn-ed" target="_blank" rel="noopener noreferrer" data-result-link data-ga-location="host_picker"></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" data-result-link data-ga-location="host_picker"></a>
                     <button type="button" class="btn-ed-outline" data-result-restart style="font:inherit;cursor:pointer">{{ i18n "install_picker_restart" }}</button>
                 </div>
             </div>
@@ -144,11 +144,13 @@
                 var link = resultBox.querySelector("[data-result-link]");
                 link.textContent = r.cta;
                 link.setAttribute("href", r.url);
+                link.classList.add("btn-ed");
                 show(resultBox);
                 resultBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
             }
             function reset() {
                 context = null;
+                resultBox.querySelector("[data-result-link]").classList.remove("btn-ed");
                 show(steps.q1);
                 hide(steps.docker);
                 hide(steps.budget);
