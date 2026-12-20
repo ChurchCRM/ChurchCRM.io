@@ -1,6 +1,6 @@
 ---
 title: "How to host ChurchCRM for under $5 a month"
-date: 2026-12-19
+date: 2027-01-12
 draft: false
 description: "ChurchCRM is free. The only cost is hosting, and it can be a few dollars a month: one-click managed hosting on PikaPods from $2.35 a month, Docker on a small server of your own, or Softaculous on hosting your church already has."
 summary: "The software costs nothing. The place it runs can cost less than a coffee: managed hosting from $2.35 a month with updates handled, a small server you control with Docker, or the hosting account your church already pays for. Here is what each route asks of you."
