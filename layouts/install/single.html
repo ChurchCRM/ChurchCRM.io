@@ -20,6 +20,165 @@
             <a href="{{ $hosting }}" class="btn-ed">{{ i18n "install_hosting_cta" }}</a>
         </div>
     </div>
+
+    <!-- ============ HOST PICKER ============ -->
+    <section id="pick-a-host" style="margin-top:clamp(40px,5vw,64px)">
+        <p class="ed-eyebrow">{{ i18n "install_picker_eyebrow" }}</p>
+        <h2 class="ed-h2">{{ i18n "install_picker_title" }}</h2>
+        <p class="ed-body" style="margin-top:12px">{{ i18n "install_picker_intro" }}</p>
+
+        <div id="host-picker">
+            <div class="host-picker-step" data-step="q1">
+                <h3 class="ed-h3" style="margin-top:24px">{{ i18n "install_picker_q1" }}</h3>
+                <div class="ed-decisions" style="margin-top:16px">
+                    <button type="button" class="ed-decision" data-answer="managed" style="font:inherit;text-align:left;cursor:pointer;border:0;width:100%">
+                        <h4>{{ i18n "install_picker_q1_managed" }}</h4>
+                        <p>{{ i18n "install_picker_q1_managed_desc" }}</p>
+                    </button>
+                    <button type="button" class="ed-decision" data-answer="havehost" style="font:inherit;text-align:left;cursor:pointer;border:0;width:100%">
+                        <h4>{{ i18n "install_picker_q1_havehost" }}</h4>
+                        <p>{{ i18n "install_picker_q1_havehost_desc" }}</p>
+                    </button>
+                    <button type="button" class="ed-decision" data-answer="self" style="font:inherit;text-align:left;cursor:pointer;border:0;width:100%">
+                        <h4>{{ i18n "install_picker_q1_self" }}</h4>
+                        <p>{{ i18n "install_picker_q1_self_desc" }}</p>
+                    </button>
+                </div>
+            </div>
+
+            <div class="host-picker-step" data-step="docker" hidden>
+                <h3 class="ed-h3" style="margin-top:24px">{{ i18n "install_picker_q2_docker" }}</h3>
+                <div class="ed-decisions" style="margin-top:16px">
+                    <button type="button" class="ed-decision" data-answer="docker-yes" style="font:inherit;text-align:left;cursor:pointer;border:0;width:100%">
+                        <h4>{{ i18n "install_picker_q2_yes" }}</h4>
+                        <p>{{ i18n "install_picker_q2_yes_desc" }}</p>
+                    </button>
+                    <button type="button" class="ed-decision" data-answer="docker-no" style="font:inherit;text-align:left;cursor:pointer;border:0;width:100%">
+                        <h4>{{ i18n "install_picker_q2_no" }}</h4>
+                        <p>{{ i18n "install_picker_q2_no_desc" }}</p>
+                    </button>
+                </div>
+            </div>
+
+            <div class="host-picker-step" data-step="budget" hidden>
+                <h3 class="ed-h3" style="margin-top:24px">{{ i18n "install_picker_q3_budget" }}</h3>
+                <div class="ed-decisions" style="margin-top:16px">
+                    <button type="button" class="ed-decision" data-answer="budget-low" style="font:inherit;text-align:left;cursor:pointer;border:0;width:100%">
+                        <h4>{{ i18n "install_picker_q3_low" }}</h4>
+                        <p>{{ i18n "install_picker_q3_low_desc" }}</p>
+                    </button>
+                    <button type="button" class="ed-decision" data-answer="budget-fine" style="font:inherit;text-align:left;cursor:pointer;border:0;width:100%">
+                        <h4>{{ i18n "install_picker_q3_fine" }}</h4>
+                        <p>{{ i18n "install_picker_q3_fine_desc" }}</p>
+                    </button>
+                </div>
+            </div>
+
+            <div class="host-picker-result" hidden aria-live="polite" style="margin-top:24px;border:1px solid var(--rule);background:var(--tint);padding:clamp(24px,3vw,36px)">
+                <p class="ed-eyebrow">{{ i18n "install_picker_result_eyebrow" }}</p>
+                <h3 class="ed-h3" data-result-title></h3>
+                <p class="ed-body" style="margin-top:12px" data-result-why></p>
+                <div class="ed-actions">
+                    <a href="#" class="btn-ed" target="_blank" rel="noopener noreferrer" data-result-link data-ga-location="host_picker"></a>
+                    <button type="button" class="btn-ed-outline" data-result-restart style="font:inherit;cursor:pointer">{{ i18n "install_picker_restart" }}</button>
+                </div>
+            </div>
+        </div>
+        <noscript><p class="ed-body" style="margin-top:16px">{{ i18n "install_picker_noscript" }}</p></noscript>
+        <p class="ed-meta" style="margin-top:16px">{{ i18n "install_picker_note" }}</p>
+
+        <script>
+        (function () {
+            var picker = document.getElementById("host-picker");
+            if (!picker) return;
+            var results = {
+                "pikapods-low": {
+                    title: {{ i18n "install_picker_result_pikapods_title" | jsonify }},
+                    why: {{ i18n "install_picker_result_pikapods_why_low" $hostingFacts | jsonify }},
+                    cta: {{ i18n "install_pikapods_cta" | jsonify }},
+                    url: "https://www.pikapods.com/apps/churchcrm"
+                },
+                "pikapods-fine": {
+                    title: {{ i18n "install_picker_result_pikapods_title" | jsonify }},
+                    why: {{ i18n "install_picker_result_pikapods_why_fine" $hostingFacts | jsonify }},
+                    cta: {{ i18n "install_pikapods_cta" | jsonify }},
+                    url: "https://www.pikapods.com/apps/churchcrm"
+                },
+                "softaculous": {
+                    title: {{ i18n "install_picker_result_softaculous_title" | jsonify }},
+                    why: {{ i18n "install_picker_result_softaculous_why" | jsonify }},
+                    cta: {{ i18n "install_picker_result_softaculous_cta" | jsonify }},
+                    url: "https://docs.churchcrm.io/installation/softaculous"
+                },
+                "docker": {
+                    title: {{ i18n "install_picker_result_docker_title" | jsonify }},
+                    why: {{ i18n "install_picker_result_docker_why" $hostingFacts | jsonify }},
+                    cta: {{ i18n "install_picker_result_docker_cta" | jsonify }},
+                    url: "https://docs.churchcrm.io/installation/docker"
+                },
+                "weeny-low": {
+                    title: {{ i18n "install_picker_result_weeny_title" | jsonify }},
+                    why: {{ i18n "install_picker_result_weeny_why_low" | jsonify }},
+                    cta: {{ i18n "install_picker_result_weeny_cta" | jsonify }},
+                    url: "https://docs.churchcrm.io/installation/vps-cloud"
+                },
+                "weeny-fine": {
+                    title: {{ i18n "install_picker_result_weeny_title" | jsonify }},
+                    why: {{ i18n "install_picker_result_weeny_why_fine" | jsonify }},
+                    cta: {{ i18n "install_picker_result_weeny_cta" | jsonify }},
+                    url: "https://docs.churchcrm.io/installation/vps-cloud"
+                }
+            };
+            var context = null;
+            var steps = {};
+            picker.querySelectorAll(".host-picker-step").forEach(function (el) { steps[el.getAttribute("data-step")] = el; });
+            var resultBox = picker.querySelector(".host-picker-result");
+
+            function show(el) { el.hidden = false; }
+            function hide(el) { el.hidden = true; }
+            function showResult(key) {
+                var r = results[key];
+                if (!r) return;
+                resultBox.querySelector("[data-result-title]").textContent = r.title;
+                resultBox.querySelector("[data-result-why]").textContent = r.why;
+                var link = resultBox.querySelector("[data-result-link]");
+                link.textContent = r.cta;
+                link.setAttribute("href", r.url);
+                show(resultBox);
+                resultBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            }
+            function reset() {
+                context = null;
+                show(steps.q1);
+                hide(steps.docker);
+                hide(steps.budget);
+                hide(resultBox);
+            }
+            picker.addEventListener("click", function (event) {
+                var restart = event.target.closest("[data-result-restart]");
+                if (restart) { reset(); return; }
+                var btn = event.target.closest("[data-answer]");
+                if (!btn) return;
+                var answer = btn.getAttribute("data-answer");
+                if (answer === "managed" || answer === "havehost" || answer === "self") {
+                    hide(steps.docker); hide(steps.budget); hide(resultBox);
+                    if (answer === "havehost") { showResult("softaculous"); }
+                    else if (answer === "managed") { context = "managed"; show(steps.budget); steps.budget.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+                    else { context = "self"; show(steps.docker); steps.docker.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+                } else if (answer === "docker-yes") {
+                    hide(steps.budget); showResult("docker");
+                } else if (answer === "docker-no") {
+                    context = "weeny"; hide(resultBox); show(steps.budget); steps.budget.scrollIntoView({ behavior: "smooth", block: "nearest" });
+                } else if (answer === "budget-low" || answer === "budget-fine") {
+                    var suffix = answer === "budget-low" ? "low" : "fine";
+                    if (context === "managed") showResult("pikapods-" + suffix);
+                    else showResult("weeny-" + suffix);
+                }
+            });
+        })();
+        </script>
+    </section>
+
     <section id="approaches">
         <p class="ed-eyebrow">{{ i18n "install_eyebrow_approaches" }}</p>
         <h2 class="ed-h2">{{ i18n "install_approaches_title" }}</h2>
@@ -78,6 +237,7 @@
 <!-- quick jump -->
 <nav class="ed-container" aria-label="On this page" style="padding-bottom:clamp(40px,5vw,64px)">
     <div style="display:flex;flex-wrap:wrap;gap:24px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+        <a href="#pick-a-host" class="ed-meta" style="padding:12px 0">{{ i18n "install_picker_title" }}</a>
         <a href="{{ $hosting }}" class="ed-meta" style="padding:12px 0">{{ i18n "install_hosting_cta" }}</a>
         <a href="#requirements" class="ed-meta" style="padding:12px 0">{{ i18n "install_requirements" }}</a>
         <a href="#help" class="ed-meta" style="padding:12px 0">{{ i18n "install_need_help_title" }}</a>
