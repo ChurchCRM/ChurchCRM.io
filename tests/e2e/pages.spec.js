@@ -197,7 +197,7 @@ test.describe('link-in-bio landing pages', () => {
 test('church story pages keep their URLs and fit the viewport', { tag: '@responsive' }, async ({ page }) => {
   const paths = [
     '/testimonials.html',
-    '/blog/2026-04-12-missouri-church-testimonial.html',
+    '/blog/2026-06-10-missouri-church-testimonial.html',
   ];
 
   for (const path of paths) {

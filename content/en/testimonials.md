@@ -16,7 +16,7 @@ ChurchCRM has 50,000+ lifetime downloads and is used by congregations around the
 
 ### From Google Sheets to One Place: A Missouri Church's Story
 
-A growing church in Missouri outgrew their patchwork of spreadsheets and found something better. [Read their full story →](/blog/2026-04-12-missouri-church-testimonial.html)
+A growing church in Missouri outgrew their patchwork of spreadsheets and found something better. [Read their full story →](/blog/2026-06-10-missouri-church-testimonial.html)
 
 {{< testimonials >}}
 

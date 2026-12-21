@@ -16,7 +16,7 @@ ChurchCRM acumula más de 50.000 descargas y se usa en congregaciones de todo el
 
 ### De Google Sheets a una sola herramienta: la historia de una iglesia de Misuri
 
-A medida que crecía, una iglesia de Misuri necesitaba dejar atrás sus hojas de cálculo dispersas. [Lee la historia completa (en inglés) →](/blog/2026-04-12-missouri-church-testimonial.html)
+A medida que crecía, una iglesia de Misuri necesitaba dejar atrás sus hojas de cálculo dispersas. [Lee la historia completa (en inglés) →](/blog/2026-06-10-missouri-church-testimonial.html)
 
 {{< testimonials >}}
 

@@ -16,7 +16,7 @@ ChurchCRM a été téléchargé plus de 50 000 fois depuis son lancement et des 
 
 ### De Google Sheets à un outil unique : le parcours d’une Église du Missouri
 
-En grandissant, une Église du Missouri a trouvé une solution mieux adaptée que ses multiples feuilles de calcul. [Lire le récit complet (en anglais) →](/blog/2026-04-12-missouri-church-testimonial.html)
+En grandissant, une Église du Missouri a trouvé une solution mieux adaptée que ses multiples feuilles de calcul. [Lire le récit complet (en anglais) →](/blog/2026-06-10-missouri-church-testimonial.html)
 
 {{< testimonials >}}
 
