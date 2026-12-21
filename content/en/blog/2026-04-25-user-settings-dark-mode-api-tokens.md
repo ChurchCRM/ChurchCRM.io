@@ -6,7 +6,9 @@ author: "George Dawoud"
 description: "ChurchCRM 7.1.2 introduced a redesigned user settings page with per-user dark mode, accent colors, avatar uploads, and personal API token management."
 summary: "ChurchCRM 7.1.2 ships a redesigned My Settings page — every user can now set their own dark mode, accent color, language, and personal API tokens independently of other users."
 keywords: "ChurchCRM dark mode, ChurchCRM user settings, ChurchCRM API tokens, church management software personalization"
-tags: ["Settings", "API", "Release Notes"]
+categories: ["Releases & updates"]
+tags: ["Technical volunteer", "Office admin & secretary"]
+format: ["Release note"]
 featured_image: "/images/blogs/dark-mode.png"
 featured_image_alt: "ChurchCRM dashboard in dark mode"
 ---

@@ -6,7 +6,9 @@ description: "A critical PHP flaw (PHP2Shell) lets attackers run code without lo
 summary: "A critical PHP security flaw needs action today: update PHP or your Docker image, and upgrade ChurchCRM as well."
 author: "ChurchCRM Team"
 keywords: "PHP security, PHP2Shell, updates, Docker, upgrade"
-tags: ["Security", "Updates"]
+categories: ["Keeping data safe"]
+tags: ["Technical volunteer"]
+format: ["Announcement"]
 featured_image: "/images/blogs/php2shell.png"
 featured_image_alt: "ChurchCRM admin dashboard"
 social_image: ""

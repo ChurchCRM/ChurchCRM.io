@@ -7,7 +7,9 @@ author: "George Dawoud"
 description: "How the 7.0.x releases hardened security and privacy in ChurchCRM, plus practical upgrade steps to keep your congregation's data safe."
 summary: "Why staying current with ChurchCRM protects your congregation's privacy, volunteer accounts, and peace of mind."
 keywords: "church security, privacy, 2FA, updates"
-tags: ["Security", "Updates", "Privacy"]
+categories: ["Keeping data safe"]
+tags: ["Technical volunteer", "Office admin & secretary"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/7.0.0-upgrade.png"
 featured_image_alt: "Church administrator securing congregant data"
 ---

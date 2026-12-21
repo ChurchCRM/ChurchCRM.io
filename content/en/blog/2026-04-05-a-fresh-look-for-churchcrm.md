@@ -6,7 +6,9 @@ author: "George Dawoud"
 description: "ChurchCRM version 7.1.0 brings a clean, modern interface built for church admins and staff on tablets and desktops. Here's how far we've come."
 summary: "ChurchCRM 7.1.0 ships the most significant visual redesign in the project's history — here's how the interface has evolved over the past decade."
 keywords: "ChurchCRM, church management software, church admin interface, UI redesign, open source church software, version 7"
-tags: ["Release", "Design", "UI"]
+categories: ["Releases & updates"]
+tags: ["Office admin & secretary"]
+format: ["Release note"]
 featured_image: "/images/blogs/fresh-look.png"
 featured_image_alt: "ChurchCRM dashboard interface showing people, families, groups, and birthday tracking"
 ---

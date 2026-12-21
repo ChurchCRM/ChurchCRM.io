@@ -973,6 +973,30 @@ other = "Todas las etiquetas"
 [blog_browse_tags]
 other = "Explorar por etiqueta"
 
+[blog_category]
+other = "Categoría"
+
+[blog_format]
+other = "Formato"
+
+[blog_posts_filed]
+other = "artículos en"
+
+[blog_find_by_task]
+other = "Encuentra ayuda por tarea"
+
+[blog_browse_by_role]
+other = "Explorar por rol"
+
+[blog_howto_guides]
+other = "Guías paso a paso"
+
+[blog_hide_topics]
+other = "Ocultar temas"
+
+[blog_show_topics]
+other = "Mostrar temas"
+
 [trust_downloads]
 other = "Descargas"
 

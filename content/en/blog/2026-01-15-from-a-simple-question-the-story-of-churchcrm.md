@@ -8,7 +8,9 @@ summary: "How a question at a church volunteer meeting led to an open-source pro
 keywords: "churchcrm history, open source church management software story, free church software origin, churchcrm founder"
 featured_image: "/images/blogs/churchcrm-origin-story.png"
 featured_image_alt: "A church volunteer at a laptop, illustrating the early days of building ChurchCRM"
-tags: ["Community", "Open Source", "ChurchCRM Story"]
+categories: ["Stories & community"]
+tags: ["Pastor", "New to ChurchCRM"]
+format: ["Story"]
 ---
 
 <!-- TODO: Replace bracketed placeholders with your real details before publishing. -->

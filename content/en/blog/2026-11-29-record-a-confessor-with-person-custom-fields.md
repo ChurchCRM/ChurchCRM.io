@@ -7,7 +7,9 @@ description: "Set up two person custom fields for a confessor and last confessio
 summary: "Use ChurchCRM’s person custom fields to record a confessor and last confession date and limit who can see them."
 author: "ChurchCRM Team"
 keywords: "ChurchCRM person custom fields, confessor, last confession date, field permissions"
-tags: ["Church Management", "Privacy"]
+categories: ["Member records & directory"]
+tags: ["Pastor", "Office admin & secretary"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/confessor-custom-fields.png"
 featured_image_alt: "Record a Confessor: keep the confessor and last confession date on each person record, visible only to those with permission."
 social_image: "/images/blogs/confessor-custom-fields.png"

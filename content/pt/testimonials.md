@@ -16,7 +16,7 @@ O ChurchCRM já teve mais de 50 mil downloads e é usado por congregações de t
 
 ### Do Google Planilhas a um só lugar: a história de uma igreja do Missouri
 
-Com o crescimento da congregação, uma igreja do Missouri precisou trocar suas diversas planilhas por uma solução melhor. [Leia a história completa (em inglês) →](/blog/2026-04-12-missouri-church-testimonial.html)
+Com o crescimento da congregação, uma igreja do Missouri precisou trocar suas diversas planilhas por uma solução melhor. [Leia a história completa (em inglês) →](/blog/2026-06-10-missouri-church-testimonial.html)
 
 {{< testimonials >}}
 

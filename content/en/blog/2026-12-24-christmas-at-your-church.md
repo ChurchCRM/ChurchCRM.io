@@ -6,7 +6,9 @@ description: "A Christmas greeting from ChurchCRM, and a look at three quiet way
 summary: "Christmas is the biggest week of the church year, and it runs on volunteers. Here is how ChurchCRM quietly helps with the rosters, the check-in line, and the visitors who come once a year, plus a Merry Christmas from the people who build it."
 author: "ChurchCRM Team"
 keywords: "christmas eve service, church volunteers, church check-in, first-time visitors, ChurchCRM christmas"
-tags: ["Events", "Volunteers", "People"]
+categories: ["Check-in & big days"]
+tags: ["Pastor", "Volunteer coordinator"]
+format: ["Story"]
 featured_image: "/images/blogs/christmas-at-your-church.png"
 featured_image_alt: "Christmas at your church, in ChurchCRM: the People dashboard, where your families, groups, events, and check-ins all live in one place."
 social_image: "/images/blogs/christmas-at-your-church.png"

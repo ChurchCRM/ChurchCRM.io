@@ -3,7 +3,7 @@
     <a href="{{ .RelPermalink }}" class="ed-post-row">
         <span class="ed-post-row__body">
             <span class="ed-eyebrow" style="margin:0 0 10px;display:block">
-                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ with .Params.author }} · {{ . }}{{ end }}
+                {{ with (.GetTerms "categories") }}{{ range first 1 . }}<span class="ed-post-row__cat">{{ .LinkTitle }}</span> · {{ end }}{{ end }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ with .Params.author }} · {{ . }}{{ end }}{{ with (.GetTerms "format") }}{{ range first 1 . }} <span class="ed-post-badge">{{ .LinkTitle }}</span>{{ end }}{{ end }}
             </span>
             <span class="ed-post-row__title">{{ .Title }}</span>
             <span class="ed-meta" style="display:block;margin-top:10px;max-width:60ch">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | truncate 180 }}{{ end }}</span>

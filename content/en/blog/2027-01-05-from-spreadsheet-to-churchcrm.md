@@ -6,7 +6,9 @@ description: "January is when churches finally move the member list out of the s
 summary: "If your church list lives in a spreadsheet, January is a good month to move it. Save the list as a CSV file, run ChurchCRM's import wizard, check the result before it counts, and your people are ready for a directory, groups, and your first mailing."
 author: "ChurchCRM Team"
 keywords: "church spreadsheet, import members CSV, move to ChurchCRM, church directory software, church membership list"
-tags: ["People", "Data Import", "Church Management"]
+categories: ["Moving to ChurchCRM"]
+tags: ["Office admin & secretary", "New to ChurchCRM"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/from-spreadsheet.png"
 featured_image_alt: "From spreadsheet to ChurchCRM: the People dashboard, where your church list lives once it leaves the spreadsheet."
 social_image: "/images/blogs/from-spreadsheet.png"

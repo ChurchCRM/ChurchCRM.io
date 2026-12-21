@@ -6,7 +6,9 @@ description: "ChurchCRM runs on free tiers from GitHub, Docker, CodeRabbit, and 
 summary: "The free SaaS tools that let a volunteer-maintained ChurchCRM stay free for churches worldwide."
 author: "George Dawoud"
 keywords: "open source SaaS, free tiers for open source, ChurchCRM infrastructure, GitHub Actions, Docker Hub, CodeRabbit, PostHog, Google Analytics, Metricool, Canva, Discord, Softaculous"
-tags: ["Open Source", "Community", "Infrastructure"]
+categories: ["Stories & community"]
+tags: ["Technical volunteer"]
+format: ["Story"]
 featured_image: "/images/blogs/free-stack-social-1200x630.png"
 featured_image_alt: "Thank you to the free SaaS tools powering ChurchCRM"
 social_image: "/images/blogs/free-stack-social-1200x630.png"

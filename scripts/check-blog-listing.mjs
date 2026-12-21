@@ -5,8 +5,9 @@
  * Runs against a built Hugo site (the `public/` directory produced by
  * `hugo --minify`) and asserts that every published blog post is both
  * rendered and linked from its language's blog index (/blog/ or
- * /<lang>/blog/). Topic chips must also match the tags and counts of
- * published posts written in that language.
+ * /<lang>/blog/). The index sidebar's topic links (workflow categories
+ * and persona tags) must also match the terms and counts of the
+ * published posts listed on that index.
  *
  * Hugo silently skips posts that are `draft: true`, dated in the future,
  * or past their `expiryDate` -- the build succeeds, the post just isn't
@@ -119,27 +120,34 @@ for (const lang of readdirSync(contentDir)) {
       fail(`${label} is not linked from ${prefix}/blog/`);
     } else {
       pass(`${permalink} is rendered and listed on ${prefix}/blog/`);
-      if ((fm.language || lang) === lang) {
-        const html = readFileSync(path.join(publicDir, permalink), "utf8");
-        const tags = html.match(/<p[^>]*ed-post-tags[^>]*>([\s\S]*?)<\/p>/)?.[1] || "";
-        const links = tags.matchAll(/<a href=(?:"([^"]+)"|([^\s>]+))/g);
-        for (const link of new Set(Array.from(links, (match) => match[1] || match[2]))) {
-          expectedTopics.set(link, (expectedTopics.get(link) || 0) + 1);
-        }
+      // Every post listed on the index contributes its category and
+      // persona tag links to the sidebar, including the legacy translated
+      // posts filed in the English folder: the sidebar counts what the
+      // index lists, which is what the archive pages show.
+      const html = readFileSync(path.join(publicDir, permalink), "utf8");
+      const tags = html.match(/<p[^>]*ed-post-tags[^>]*>([\s\S]*?)<\/p>/)?.[1] || "";
+      const links = tags.matchAll(/<a href=(?:"([^"]+)"|([^\s>]+))/g);
+      for (const link of new Set(Array.from(links, (match) => match[1] || match[2]))) {
+        expectedTopics.set(link, (expectedTopics.get(link) || 0) + 1);
       }
     }
   }
 
   for (const file of indexPages) {
     const html = readFileSync(file, "utf8");
-    const chips = [...html.matchAll(/<a href=(?:"([^"]+)"|([^\s>]+)) class=(?:"ed-device-toggle-btn"|ed-device-toggle-btn)[^>]*>[^<]* \((\d+)\)<\/a>/g)];
-    const actualTopics = new Map(chips.map((match) => [match[1] || match[2], Number(match[3])]));
+    const navTags = [...html.matchAll(/<a\b[^>]*class=(?:"[^"]*ed-blog-nav-link[^"]*"|ed-blog-nav-link)[^>]*>/g)];
+    const actualTopics = new Map();
+    for (const match of navTags) {
+      const href = match[0].match(/href=(?:"([^"]+)"|([^\s>]+))/)?.slice(1).find(Boolean);
+      const count = Number(match[0].match(/data-count=(?:"(\d+)"|(\d+))/)?.slice(1).find(Boolean));
+      if (href && !Number.isNaN(count)) actualTopics.set(href, count);
+    }
     const label = path.relative(publicDir, file);
-    if (chips.length !== actualTopics.size || actualTopics.size !== expectedTopics.size ||
+    if (navTags.length !== actualTopics.size || actualTopics.size !== expectedTopics.size ||
         [...expectedTopics].some(([link, count]) => actualTopics.get(link) !== count)) {
-      fail(`${label} topic chips do not match the language's published posts`);
+      fail(`${label} sidebar topics do not match the published posts listed on the index`);
     } else {
-      pass(`${label} lists ${actualTopics.size} topics with accurate locale counts`);
+      pass(`${label} lists ${actualTopics.size} sidebar topics with accurate counts`);
     }
   }
 }

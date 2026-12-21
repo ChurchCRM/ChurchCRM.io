@@ -973,6 +973,30 @@ other = "جميع الوسوم"
 [blog_browse_tags]
 other = "تصفح حسب الوسم"
 
+[blog_category]
+other = "التصنيف"
+
+[blog_format]
+other = "النوع"
+
+[blog_posts_filed]
+other = "مقالات في"
+
+[blog_find_by_task]
+other = "ابحث عن المساعدة حسب المهمة"
+
+[blog_browse_by_role]
+other = "تصفح حسب الدور"
+
+[blog_howto_guides]
+other = "أدلة إرشادية"
+
+[blog_hide_topics]
+other = "إخفاء المواضيع"
+
+[blog_show_topics]
+other = "إظهار المواضيع"
+
 [trust_downloads]
 other = "التنزيلات"
 

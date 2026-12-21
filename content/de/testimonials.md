@@ -16,7 +16,7 @@ ChurchCRM wurde insgesamt mehr als 50.000 Mal heruntergeladen und wird von Gemei
 
 ### Von Google Tabellen zu einem zentralen System: die Geschichte einer Gemeinde aus Missouri
 
-Für eine wachsende Gemeinde in Missouri wurden viele einzelne Tabellen mit der Zeit unübersichtlich. Sie fand eine Lösung, die besser zu ihr passte. [Vollständigen Bericht auf Englisch lesen →](/blog/2026-04-12-missouri-church-testimonial.html)
+Für eine wachsende Gemeinde in Missouri wurden viele einzelne Tabellen mit der Zeit unübersichtlich. Sie fand eine Lösung, die besser zu ihr passte. [Vollständigen Bericht auf Englisch lesen →](/blog/2026-06-10-missouri-church-testimonial.html)
 
 {{< testimonials >}}
 

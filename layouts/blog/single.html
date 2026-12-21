@@ -14,9 +14,14 @@
     </p>
     <h1 class="ed-h2" style="font-size:clamp(30px,4vw,46px)">{{ .Title }}</h1>
 
-    {{ with .Params.tags }}
+    {{ $cats := .GetTerms "categories" }}
+    {{ $tags := .GetTerms "tags" }}
+    {{ $formats := .GetTerms "format" }}
+    {{ if or $cats $tags $formats }}
     <p class="ed-meta ed-post-tags" style="margin-top:14px">
-        {{ range . }}<a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}.html">#{{ . }}</a>{{ end }}
+        {{ range $cats }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+        {{ range $tags }}<a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}
+        {{ range $formats }}<span class="ed-post-badge">{{ .LinkTitle }}</span>{{ end }}
     </p>
     {{ end }}
 

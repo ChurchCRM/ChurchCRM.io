@@ -6,7 +6,9 @@ description: "ChurchCRM got a makeover—a new logo and visual identity that ref
 summary: "Meet ChurchCRM's new look: faith and community, a warmer visual style, and the same open-source heart."
 author: "Lindsay Fahmi"
 keywords: "ChurchCRM logo, ChurchCRM brand, open source church management software, ChurchCRM community"
-tags: ["Community", "Open Source", "Brand"]
+categories: ["Stories & community"]
+tags: ["Pastor"]
+format: ["Announcement"]
 featured_image: "/images/blogs/churchcrm-glow-up-1200x500.png"
 featured_image_alt: "ChurchCRM got a glow-up: introducing the new ChurchCRM logo and visual identity"
 ---

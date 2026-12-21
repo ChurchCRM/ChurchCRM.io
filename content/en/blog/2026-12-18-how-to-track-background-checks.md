@@ -6,7 +6,9 @@ description: "Track background checks in ChurchCRM with two date custom fields: 
 summary: "Give every background check a completion date and an expiry date on the person record, keep the checked team in a group, and run one monthly export so renewals never catch your church by surprise."
 author: "ChurchCRM Team"
 keywords: "ChurchCRM background checks, volunteer background check tracking, church safeguarding records, DBS tracking, person custom fields"
-tags: ["People", "Volunteers", "Church Management"]
+categories: ["Keeping data safe"]
+tags: ["Volunteer coordinator", "Sunday school & kids ministry"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/background-checks.png"
 featured_image_alt: "Track background checks in ChurchCRM: two date fields on each person record show whose check is current and whose is coming due."
 social_image: "/images/blogs/background-checks.png"

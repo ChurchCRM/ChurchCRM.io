@@ -6,7 +6,9 @@ description: "Church volunteer scheduling in ChurchCRM: qualified teams, schedul
 summary: "Build the rota once, then let it look after itself: volunteers answer their own requests, a substitute is found inside the schedule instead of a group text, and the coordinator sees every gap days ahead."
 author: "ChurchCRM Team"
 keywords: "church volunteer scheduling, find a substitute volunteer, church volunteer rota, volunteer scheduling software, ChurchCRM ministries"
-tags: ["Volunteers", "Member Portal", "Church Management"]
+categories: ["Scheduling volunteers"]
+tags: ["Volunteer coordinator"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/volunteer-scheduling.png"
 featured_image_alt: "Volunteer scheduling in ChurchCRM: the Ministry Dashboard lists every spot that still needs filling and every request still waiting for a reply."
 social_image: "/images/blogs/volunteer-scheduling.png"

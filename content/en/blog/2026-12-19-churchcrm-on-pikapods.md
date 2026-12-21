@@ -6,7 +6,9 @@ description: "ChurchCRM on PikaPods: a one-click hosted home for your church's m
 summary: "PikaPods runs ChurchCRM for you: start in under a minute, sign in, add your families, and let the platform handle updates while backups can run nightly to storage your church controls."
 author: "ChurchCRM Team"
 keywords: "ChurchCRM hosting, PikaPods, one-click ChurchCRM install, hosted church management software, church software hosting"
-tags: ["Hosting", "Getting Started", "Church Management"]
+categories: ["Moving to ChurchCRM"]
+tags: ["Technical volunteer", "New to ChurchCRM"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/pikapods.png"
 featured_image_alt: "ChurchCRM in one click on PikaPods: ready in under a minute, with updates handled and nightly backups to storage you control."
 social_image: "/images/blogs/pikapods.png"

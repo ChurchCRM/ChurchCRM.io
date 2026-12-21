@@ -1,26 +1,43 @@
 {{ define "main" }}
-<section class="ed-container ed-section ed-section--flush-top" style="max-width: 900px;">
+{{ $label := i18n "blog_tag" | default "Tag" }}
+{{ $phrase := i18n "blog_posts_tagged" | default "posts tagged" }}
+{{ if eq .Data.Plural "categories" }}
+    {{ $label = i18n "blog_category" | default "Category" }}
+    {{ $phrase = i18n "blog_posts_filed" | default "posts filed under" }}
+{{ else if eq .Data.Plural "format" }}
+    {{ $label = i18n "blog_format" | default "Format" }}
+    {{ $phrase = i18n "blog_posts_filed" | default "posts filed under" }}
+{{ end }}
+<section class="ed-container ed-section ed-section--flush-top" style="max-width: 1180px;">
     <nav aria-label="breadcrumb" class="breadcrumb" style="margin-bottom:18px">
         <a href="{{ "/" | relLangURL }}">{{ i18n "nav_home" }}</a>
         <span aria-hidden="true"> / </span>
         <a href="{{ "blog/" | relLangURL }}">{{ i18n "nav_blog" }}</a>
         <span aria-hidden="true"> / </span>
-        <span>{{ i18n "blog_tag" | default "Tag" }}: {{ .Title }}</span>
+        <span>{{ $label }}: {{ .Title }}</span>
     </nav>
-    <p class="ed-eyebrow">{{ i18n "blog_tag" | default "Tag" }}</p>
-    <h1 class="ed-h2">{{ .Title }}</h1>
-    <p class="ed-lead">{{ len .Pages }} {{ i18n "blog_posts_tagged" | default "posts tagged" }} &ldquo;{{ .Title }}&rdquo;</p>
 
-    {{ if .Pages }}
-    <ul style="list-style:none;padding:0;margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--rule)">
-        {{ range .Pages.ByDate.Reverse }}{{ partial "blog-post-row.html" . }}{{ end }}
-    </ul>
-    {{ else }}
-    <p class="ed-body" style="margin-top:32px">{{ i18n "blog_no_posts" }}</p>
-    {{ end }}
+    <div class="ed-blog-layout">
+        <aside class="ed-blog-sidebar">
+            {{ partial "blog-sidebar.html" (dict "Page" . "Current" .RelPermalink) }}
+        </aside>
+        <div class="ed-blog-main">
+            <p class="ed-eyebrow">{{ $label }}</p>
+            <h1 class="ed-h2">{{ .Title }}</h1>
+            {{ with .Params.description }}<p class="ed-lead">{{ . }}</p>{{ else }}<p class="ed-lead">{{ len .Pages }} {{ $phrase }} &ldquo;{{ .Title }}&rdquo;</p>{{ end }}
 
-    <p style="margin-top:clamp(40px,5vw,64px)">
-        <a href="{{ "blog/" | relLangURL }}" class="ed-textlink" style="margin-top:0">&larr; {{ i18n "blog_back_to_blog" }}</a>
-    </p>
+            {{ if .Pages }}
+            <ul class="ed-blog-list">
+                {{ range .Pages.ByDate.Reverse }}{{ partial "blog-post-row.html" . }}{{ end }}
+            </ul>
+            {{ else }}
+            <p class="ed-body" style="margin-top:32px">{{ i18n "blog_no_posts" }}</p>
+            {{ end }}
+
+            <p style="margin-top:clamp(40px,5vw,64px)">
+                <a href="{{ "blog/" | relLangURL }}" class="ed-textlink" style="margin-top:0">&larr; {{ i18n "blog_back_to_blog" }}</a>
+            </p>
+        </div>
+    </div>
 </section>
 {{ end }}

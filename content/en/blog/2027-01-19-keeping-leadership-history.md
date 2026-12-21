@@ -6,7 +6,9 @@ description: "Keep your church's leadership history in ChurchCRM with groups and
 summary: "Groups already hold your church's leadership story. Give each leadership body a group with its own roles, keep current leaders on the roster, and move people to a past leaders group when a term ends, so years of service stay on record."
 author: "ChurchCRM Team"
 keywords: "church leadership records, past pastors list, elder deacon trustee records, ChurchCRM groups, church leadership history"
-tags: ["Groups", "People", "Church Management"]
+categories: ["Member records & directory"]
+tags: ["Office admin & secretary", "Pastor"]
+format: ["How-to guide"]
 featured_image: "/images/blogs/leadership-history.png"
 featured_image_alt: "Keeping leadership history in ChurchCRM: the People dashboard, where groups hold your current leaders and the record of everyone who has served."
 social_image: "/images/blogs/leadership-history.png"
