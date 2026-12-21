@@ -2,8 +2,8 @@
 title: "Where to Host ChurchCRM"
 description: "The places that can run ChurchCRM, in plain words: try the demo, install in one click, have a service set it up for you, free hosting for nonprofit churches, or run your own server."
 date: "2026-12-06"
-lastmod: "2026-12-19"
-keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, PikaPods, RepoCloud, Weeny Cloud, free nonprofit hosting, Docker"
+lastmod: "2026-12-21"
+keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, Installatron, PikaPods, RepoCloud, Weeny Cloud, free nonprofit hosting, Docker"
 ---
 
 ChurchCRM is free, open-source software (MIT license). It costs nothing to download or use, in 49 languages, for your people, families, groups, events, attendance, and giving and financial tracking.
@@ -12,11 +12,12 @@ What your church needs is a place for it to run. That place usually costs a few 
 
 ## The short answer
 
-If your church has no technical staff, start with PikaPods or, if you already pay for web hosting, Softaculous. Both have ChurchCRM running with almost no work from you.
+If your church has no technical staff, start with PikaPods or, if you already pay for web hosting, a one-click installer such as Softaculous or Installatron. Both routes have ChurchCRM running with almost no work from you.
 
 | Choice | Best for | Cost | Who looks after the server |
 | --- | --- | --- | --- |
 | Softaculous | Churches that already pay for web hosting | Included with your hosting | Your hosting company |
+| Installatron | Churches that already pay for web hosting | Included with your hosting | Your hosting company |
 | PikaPods | Running right away, with no server to look after | From US$2.35 a month | PikaPods |
 | RepoCloud | Your own server, with the install done for you | See RepoCloud for current pricing | You |
 | Weeny Cloud | A one-click deploy on a small server of your own, with a short setup to finish | US$8 a month for the 4 GB plan | You |
@@ -41,6 +42,12 @@ These services have ChurchCRM running for you with almost no work. They set up t
 If your church already pays for web hosting, check whether its control panel includes **Softaculous**, a one-click installer found in many hosting accounts.
 
 Softaculous carries the current ChurchCRM release. You fill in a short form, and it sets up the files and the database (the place where ChurchCRM keeps your church's information) for you. The [Softaculous install guide](https://docs.churchcrm.io/installation/softaculous) walks through it step by step.
+
+### Installatron
+
+If your church already pays for web hosting, check whether its control panel includes **Installatron**, a one-click installer offered by many hosting companies.
+
+Installatron carries the current ChurchCRM release. You fill in a short form, and it sets up the files and the database (the place where ChurchCRM keeps your church's information) for you.
 
 ### PikaPods
 
