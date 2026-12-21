@@ -1,6 +1,6 @@
 ---
 title: "Moving from ChurchInfo to ChurchCRM"
-date: "2026-09-16"
+date: "2026-08-12"
 aliases:
   - /blog/2026-07-11-churchinfo-upgrade-guide.html
 lastmod: "2026-11-28"

@@ -72,7 +72,7 @@ test.describe('main pages use CDN captures in the page language', () => {
 
   test('blog post images and sharing tags use the CDN', async ({ page }) => {
     const hits = trackLocalScreenshotRequests(page);
-    await page.goto('/blog/2026-05-06-managing-inactive-and-deceased-members.html', { waitUntil: 'domcontentloaded' });
+    await page.goto('/blog/2026-09-19-managing-inactive-and-deceased-members.html', { waitUntil: 'domcontentloaded' });
     const og = await page.locator('meta[property="og:image"]').getAttribute('content');
     const tw = await page.locator('meta[name="twitter:image"]').getAttribute('content');
     expect(og).toMatch(/^https:\/\/cdn\.churchcrm\.io\/screenshots\/en\/desktop\/.+\.png$/);

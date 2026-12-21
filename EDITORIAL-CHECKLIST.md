@@ -60,6 +60,7 @@ Rules that do not bend:
 ## Dates: one post per day, weekly rhythm
 
 - **Maximum one post per day.** No two posts ever share a calendar date. Check the existing dates in `content/en/blog` before picking one.
+- **Dates only move forward, never back.** A post's date may be pushed later, never earlier.
 - The blog runs on a **weekly cadence**: one post per week, future-dated, merged ahead of time. The site rebuilds daily and publishes each post on its date.
 - Never bunch. Three posts in one week and none for a month makes the blog look new and thin, which is the thing we are fixing. If a second post is ready early, date it into the next free week.
 - Release notes are the one exception to spreading: a release note stays within a few days of its release. Everything else is evergreen and takes the next free weekly slot.

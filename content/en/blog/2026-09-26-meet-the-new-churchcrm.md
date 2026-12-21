@@ -1,8 +1,6 @@
 ---
 title: "Meet the New ChurchCRM"
-date: 2026-08-12
-aliases:
-  - /blog/2026-09-26-meet-the-new-churchcrm.html
+date: 2026-09-26
 draft: false
 description: "ChurchCRM got a makeover—a new logo and visual identity that reflect what the project has become and what it has always stood for."
 summary: "Meet ChurchCRM's new look: faith and community, a warmer visual style, and the same open-source heart."

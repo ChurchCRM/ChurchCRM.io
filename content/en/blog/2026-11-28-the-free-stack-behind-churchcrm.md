@@ -1,8 +1,6 @@
 ---
 title: "The Free Stack Behind ChurchCRM"
-date: 2026-11-21
-aliases:
-  - /blog/2026-11-28-the-free-stack-behind-churchcrm.html
+date: 2026-11-28
 draft: false
 description: "ChurchCRM runs on free tiers from GitHub, Docker, CodeRabbit, and PostHog, with free tools for website analytics, social scheduling, design, community support, and one-click installs. Here is the stack that keeps a volunteer project free for every church."
 summary: "The free SaaS tools that let a volunteer-maintained ChurchCRM stay free for churches worldwide."

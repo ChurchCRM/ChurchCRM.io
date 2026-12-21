@@ -1,8 +1,6 @@
 ---
 title: "How to Mark a Member Inactive or Deceased in ChurchCRM"
-date: "2026-05-06"
-aliases:
-  - /blog/2026-09-19-managing-inactive-and-deceased-members.html
+date: "2026-09-19"
 lastmod: "2026-11-28"
 author: "George Dawoud"
 description: "A step-by-step guide to deactivating a member or recording a death date in ChurchCRM, and how each status shows up across your People records."
