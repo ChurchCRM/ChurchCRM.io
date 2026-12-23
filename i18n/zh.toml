@@ -634,6 +634,12 @@ other = "通过 Softaculous 一键安装"
 
 [install_method_softaculous_desc]
 other = "如果您教会的主机带有 Softaculous，只需点击几下即可安装 ChurchCRM。无需上传文件，也无需设置数据库。"
+[install_method_installatron]
+other = "Installatron"
+[install_method_installatron_desc]
+other = "Many hosting control panels include Installatron. It installs ChurchCRM for you and sets up the database, so there is no database step."
+[install_approach_installatron_who]
+other = "You already have web hosting"
 
 [install_method_cpanel]
 other = "通过 cPanel 手动安装"

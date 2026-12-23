@@ -624,6 +624,12 @@ other = "One click on Weeny Cloud and ChurchCRM is running. Your church's data, 
 other = "Softaculous one-click"
 [install_method_softaculous_desc]
 other = "If your church's hosting includes Softaculous, you install ChurchCRM with a few clicks. There are no files to upload and no database to set up."
+[install_method_installatron]
+other = "Installatron"
+[install_method_installatron_desc]
+other = "Many hosting control panels include Installatron. It installs ChurchCRM for you and sets up the database, so there is no database step."
+[install_approach_installatron_who]
+other = "You already have web hosting"
 [install_approach_softaculous_who]
 other = "Best if your church has no technical staff."
 [install_method_pikapods]

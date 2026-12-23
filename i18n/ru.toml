@@ -634,6 +634,12 @@ other = "Установка в один клик через Softaculous"
 
 [install_method_softaculous_desc]
 other = "Если хостинг вашей церкви включает Softaculous, ChurchCRM устанавливается за несколько кликов. Не нужно загружать файлы и настраивать базу данных."
+[install_method_installatron]
+other = "Installatron"
+[install_method_installatron_desc]
+other = "Many hosting control panels include Installatron. It installs ChurchCRM for you and sets up the database, so there is no database step."
+[install_approach_installatron_who]
+other = "You already have web hosting"
 
 [install_method_cpanel]
 other = "Ручная установка через cPanel"
