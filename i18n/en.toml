@@ -76,7 +76,7 @@ other = "100% Free"
 other = "Open source, no licensing fees"
 
 [feature_languages]
-other = "49 Languages"
+other = "50 Languages"
 
 [feature_languages_desc]
 other = "Serve diverse congregations globally"
@@ -462,7 +462,7 @@ other = "Organize ministry groups and track volunteer opportunity sign-ups."
 other = "Global Language Support"
 
 [demo_lang_subtitle]
-other = "ChurchCRM is translated into 49 locales by volunteers, and the translations keep improving with every release."
+other = "ChurchCRM is translated into 50 locales by volunteers, and the translations keep improving with every release."
 
 [demo_lang_missing]
 other = "Missing your language?"
@@ -1440,7 +1440,7 @@ other = "You own your data."
 other = "Self-hosted and open source. Export anytime. Never dependent on a vendor."
 
 [prod_why_lang_title]
-other = "49 languages."
+other = "50 languages."
 
 [prod_why_lang_body]
 other = "Community-built translations. Auto-detect. Per-user language choice."
@@ -1464,7 +1464,7 @@ other = "No feature dump. Here are the real jobs ChurchCRM helps churches do."
 other = "Manage your people and families"
 
 [prod_wf_people_body]
-other = "Keep a single, searchable directory of members and families. Track contact info, notes, pastoral care, and photos. Search by name, address, or phone number."
+other = "Keep a single, searchable directory of members and families. Track contact info, notes, pastoral care, and photos. Search by name, address, or phone number. Import your records from a spreadsheet with a preview first, and merge duplicates."
 
 [prod_wf_groups_title]
 other = "Organize groups and ministries"
@@ -1476,13 +1476,13 @@ other = "Track small groups, bible studies, committees, volunteers, and ministry
 other = "Plan events and track attendance"
 
 [prod_wf_events_body]
-other = "Create and manage events, track attendance for services and programs, and use self-service kiosks for check-in. Works for Sunday School, Bible studies, youth groups, and more."
+other = "Create and manage events, track attendance for services and programs, and use self-service kiosks for check-in. Works for Sunday School, Bible studies, youth groups, and more. Give each event a location and room from your church's own list of places."
 
 [prod_wf_giving_title]
 other = "Track giving and finances"
 
 [prod_wf_giving_body]
-other = "Manage giving, deposits and pledges, and produce financial reports."
+other = "Manage giving, deposits and pledges, and produce financial reports. Members can pledge and see their own gifts and statements in the Member Portal, when your church turns it on."
 
 [prod_wf_volunteers_title]
 other = "Volunteers and member onboarding"
@@ -1512,7 +1512,7 @@ other = "<strong>Want to own their data</strong>: no vendor lock-in, no subscrip
 other = "<strong>Prefer self-hosting or simple hosting</strong>: can deploy to affordable shared hosting or their own server."
 
 [prod_fit_4]
-other = "<strong>Work in multiple languages</strong>: benefit from community translations in 49 languages."
+other = "<strong>Work in multiple languages</strong>: benefit from community translations in 50 languages."
 
 [prod_fit_not]
 other = "<strong>ChurchCRM may not be the fit if:</strong> Your church needs integrated email campaigns, paid mobile apps, vendor phone support, or turnkey event ticketing. Other products may be a better fit for those needs."
@@ -1608,10 +1608,10 @@ other = "Export hub"
 other = "Download member records as a CSV, export data for migration, or save a full database backup from one page."
 
 [prod_pf_lang_title]
-other = "49 languages"
+other = "50 languages"
 
 [prod_pf_lang_body]
-other = "Use ChurchCRM in any of 49 languages translated by volunteers. ChurchCRM can detect your browser language, and each user can choose their own language."
+other = "Use ChurchCRM in any of 50 languages translated by volunteers. ChurchCRM can detect your browser language, and each user can choose their own language."
 
 [prod_shots_title]
 other = "Screenshots"
@@ -2105,3 +2105,6 @@ other = "Back to top"
 
 [shots_close]
 other = "Close"
+
+[footer_languages]
+other = "Languages"

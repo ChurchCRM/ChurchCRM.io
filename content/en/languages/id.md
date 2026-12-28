@@ -1,0 +1,22 @@
+---
+title: "Aplikasi gereja gratis dalam Bahasa Indonesia | ChurchCRM"
+description: "Aplikasi database gereja gratis dan open source untuk data jemaat, kelompok, kehadiran dan persembahan. ChurchCRM tersedia dalam Bahasa Indonesia."
+h1: "Aplikasi database jemaat gereja gratis"
+lead: "Simpan data jemaat gereja Anda di satu tempat. Tanpa biaya lisensi dan tanpa langganan."
+people_h: "Data jemaat dan keluarga"
+people_b: "Catat data anggota jemaat, keluarga dan tamu."
+groups_h: "Kelompok dan kehadiran"
+groups_b: "Kelola komsel, kelas Sekolah Minggu, acara dan kehadiran."
+giving_h: "Keuangan persembahan"
+giving_b: "Catat persembahan dan janji iman, lalu buat laporan."
+run_h: "Cara menggunakannya"
+run_b: "Perangkat lunaknya gratis. Anda memerlukan web hosting, yang mungkin berbayar; beberapa penyedia memasangnya dengan sekali klik. Panduan penyiapan awal terbuka dalam bahasa peramban Anda."
+demo: "Coba demo"
+install: "Pasang ChurchCRM"
+note: "Demo dan panduan pemasangan saat ini berbahasa Inggris."
+appendSiteTitle: false
+pageLang: "id"
+pageLocale: "id_ID"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

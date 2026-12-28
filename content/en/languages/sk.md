@@ -1,0 +1,22 @@
+---
+title: "Bezplatný softvér pre cirkevné zbory v slovenčine | ChurchCRM"
+description: "Bezplatný open source softvér na evidenciu členov, skupín, dochádzky a darov. ChurchCRM je preložený do slovenčiny."
+h1: "Bezplatný softvér na správu zboru v slovenčine"
+lead: "Majte údaje o zbore na jednom mieste. Bez licenčných poplatkov a predplatného."
+people_h: "Členovia a rodiny"
+people_b: "Veďte evidenciu členov, rodín a návštevníkov."
+groups_h: "Skupiny a dochádzka"
+groups_b: "Spravujte skupiny, nedeľnú školu, podujatia a dochádzku."
+giving_h: "Dary"
+giving_b: "Zaznamenávajte dary a prísľuby a vytvárajte prehľady."
+run_h: "Ako ho používať"
+run_b: "Softvér je zadarmo. Potrebujete webhosting, ktorý môže byť platený; niektorí poskytovatelia ho nainštalujú jedným kliknutím. Sprievodca nastavením sa spustí v jazyku vášho prehliadača."
+demo: "Vyskúšať demo"
+install: "Nainštalovať ChurchCRM"
+note: "Demo a návod na inštaláciu sú zatiaľ v angličtine."
+appendSiteTitle: false
+pageLang: "sk"
+pageLocale: "sk_SK"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

@@ -1,0 +1,22 @@
+---
+title: "Gratis kerksoftware in het Nederlands | ChurchCRM"
+description: "Gratis opensourcesoftware voor leden, groepen, aanwezigheid en giften. ChurchCRM is vertaald in het Nederlands."
+h1: "Gratis software voor kerkadministratie in het Nederlands"
+lead: "Houd de gegevens van uw gemeente op één plek. Geen licentiekosten en geen abonnement."
+people_h: "Leden en gezinnen"
+people_b: "Houd gegevens bij van leden, gezinnen en bezoekers."
+groups_h: "Groepen en aanwezigheid"
+groups_b: "Beheer groepen, zondagsschool, evenementen en aanwezigheid."
+giving_h: "Giften"
+giving_b: "Registreer giften en toezeggingen en maak rapporten."
+run_h: "Zo gebruikt u het"
+run_b: "De software is gratis. U hebt webhosting nodig, wat geld kan kosten; sommige aanbieders installeren het met één klik. De installatiewizard start in de taal van uw browser."
+demo: "Probeer de demo"
+install: "ChurchCRM installeren"
+note: "De demo en de installatiehandleiding zijn nu in het Engels."
+appendSiteTitle: false
+pageLang: "nl"
+pageLocale: "nl_NL"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

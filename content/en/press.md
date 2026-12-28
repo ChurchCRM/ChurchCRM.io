@@ -16,9 +16,9 @@ ChurchCRM is free, open-source church management software built by churches and 
 
 **Tagline** (77 characters, for capped fields): Free, open-source church management software built by churches and volunteers
 
-**One line:** Free, open-source church management software, built by a community of churches and volunteers, in 49 languages.
+**One line:** Free, open-source church management software, built by a community of churches and volunteers, in 50 languages.
 
-**Short description:** ChurchCRM is free, open-source church management software, built by a community of churches and volunteers. It keeps people and families, groups, events and attendance, giving and financial tracking, volunteers, and reports in one place, so church leaders spend more time with people and less time managing the church. It runs on your own hosting in 49 languages, and the software itself costs nothing. Try the live demo in your browser, no signup and nothing to install.
+**Short description:** ChurchCRM is free, open-source church management software, built by a community of churches and volunteers. It keeps people and families, groups, events and attendance, giving and financial tracking, volunteers, and reports in one place, so church leaders spend more time with people and less time managing the church. It runs on your own hosting in 50 languages, and the software itself costs nothing. Try the live demo in your browser, no signup and nothing to install.
 
 **Longer description:** ChurchCRM helps churches organize people and families, groups, events, attendance, giving, volunteers, and reports in one place. It is free under the MIT license, with no license cost at any size and no per-member fees, and it is built and maintained by volunteers and the churches who use it.
 
@@ -26,7 +26,7 @@ Because a church installs ChurchCRM on its own hosting, member data stays under 
 
 Members get self-service through the Member Portal, signing in with an emailed code or passkey instead of a password. Volunteers can accept, decline, and find substitutes for their Sunday assignments there too, so a coordinator is not chasing replies in a group text. Giving and finances are tracked in depth, including pledges, deposits, and year-end statements; ChurchCRM tracks giving and does not process online donations.
 
-ChurchCRM is responsive on phones and tablets, runs in 49 languages, and is ready for churches around the world.
+ChurchCRM is responsive on phones and tablets, runs in 50 languages, and is ready for churches around the world.
 
 ## Facts
 
@@ -47,10 +47,10 @@ The full fact sheet, including what has changed recently, is here as a file: **[
 
 ## What it covers
 
-- People and family records, with custom fields
+- People and family records, with custom fields, duplicate merging, and guided imports with a preview
 - Groups, Sunday school, and attendance, including check-in
-- Events and calendars
-- Giving and financial tracking, including pledges, deposits, and year-end statements. ChurchCRM tracks giving; it does not process online donations.
+- Events and calendars, with locations and rooms
+- Giving and financial tracking, including pledges (which members can record in the Member Portal), deposits, bank transfer gifts, and year-end statements per household or per person. ChurchCRM tracks giving; it does not process online donations.
 - Volunteer scheduling: ministries, teams, positions and qualifications, schedules that follow the calendar, and a Member Portal where volunteers accept, decline, and find substitutes
 - Member self-service through the Member Portal, with sign-in by emailed code or passkey, no password
 - Email to members and groups

@@ -16,9 +16,9 @@ O ChurchCRM é um software gratuito e de código aberto para gestão de igrejas,
 
 **Slogan** (77 caracteres, para campos com limite): Software gratuito e de código aberto para gestão de igrejas, criado por igrejas e voluntários
 
-**Uma linha:** Software gratuito e de código aberto para gestão de igrejas, criado por uma comunidade de igrejas e voluntários, em 49 idiomas.
+**Uma linha:** Software gratuito e de código aberto para gestão de igrejas, criado por uma comunidade de igrejas e voluntários, em 50 idiomas.
 
-**Descrição curta:** O ChurchCRM é um software gratuito e de código aberto para gestão de igrejas, criado por uma comunidade de igrejas e voluntários. Ele mantém em um só lugar pessoas e famílias, grupos, eventos e presença, doações e controle financeiro, voluntários e relatórios, para que os líderes da igreja passem mais tempo com as pessoas e menos tempo administrando. Ele roda na sua própria hospedagem em 49 idiomas, e o software em si não custa nada. Experimente a demonstração ao vivo no seu navegador, sem cadastro e sem instalar nada.
+**Descrição curta:** O ChurchCRM é um software gratuito e de código aberto para gestão de igrejas, criado por uma comunidade de igrejas e voluntários. Ele mantém em um só lugar pessoas e famílias, grupos, eventos e presença, doações e controle financeiro, voluntários e relatórios, para que os líderes da igreja passem mais tempo com as pessoas e menos tempo administrando. Ele roda na sua própria hospedagem em 50 idiomas, e o software em si não custa nada. Experimente a demonstração ao vivo no seu navegador, sem cadastro e sem instalar nada.
 
 **Descrição longa:** O ChurchCRM ajuda as igrejas a organizar pessoas e famílias, grupos, eventos, presença, doações, voluntários e relatórios em um só lugar. É gratuito sob a licença MIT, sem custo de licença em qualquer tamanho e sem taxas por membro, e é criado e mantido por voluntários e pelas igrejas que o usam.
 
@@ -26,7 +26,7 @@ Como uma igreja instala o ChurchCRM na sua própria hospedagem, os dados dos seu
 
 Os membros têm autoatendimento pelo Portal do Membro, entrando com um código enviado por e-mail ou uma chave de acesso em vez de uma senha. Os voluntários também podem aceitar, recusar e encontrar substitutos para as suas escalas de domingo ali, para que um coordenador não precise correr atrás de respostas em um grupo de mensagens. Doações e finanças são registradas em profundidade, incluindo compromissos, depósitos e demonstrativos de fim de ano; o ChurchCRM registra as doações e não processa doações online.
 
-O ChurchCRM é responsivo em telefones e tablets, funciona em 49 idiomas e está pronto para igrejas em todo o mundo.
+O ChurchCRM é responsivo em telefones e tablets, funciona em 50 idiomas e está pronto para igrejas em todo o mundo.
 
 ## Fatos
 

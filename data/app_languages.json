@@ -1,0 +1,356 @@
+[
+ {
+  "code": "af",
+  "name": "Afrikaans",
+  "english": "Afrikaans",
+  "path": "/languages/af.html",
+  "variants": [
+   "Afrikaans"
+  ]
+ },
+ {
+  "code": "sq",
+  "name": "Shqip",
+  "english": "Albanian",
+  "path": "/languages/sq.html",
+  "variants": [
+   "Albanian"
+  ]
+ },
+ {
+  "code": "am",
+  "name": "አማርኛ",
+  "english": "Amharic",
+  "path": "/languages/am.html",
+  "variants": [
+   "Amharic - Ethiopia"
+  ]
+ },
+ {
+  "code": "ar",
+  "name": "العربية",
+  "english": "Arabic",
+  "path": "/ar/",
+  "variants": [
+   "Arabic - Egypt"
+  ]
+ },
+ {
+  "code": "zh",
+  "name": "中文",
+  "english": "Chinese",
+  "path": "/zh/",
+  "variants": [
+   "Chinese - China",
+   "Chinese - Taiwan"
+  ]
+ },
+ {
+  "code": "hr",
+  "name": "Hrvatski",
+  "english": "Croatian",
+  "path": "/languages/hr.html",
+  "variants": [
+   "Croatian"
+  ]
+ },
+ {
+  "code": "cs",
+  "name": "Čeština",
+  "english": "Czech",
+  "path": "/languages/cs.html",
+  "variants": [
+   "Czech"
+  ]
+ },
+ {
+  "code": "nl",
+  "name": "Nederlands",
+  "english": "Dutch",
+  "path": "/languages/nl.html",
+  "variants": [
+   "Dutch - Netherlands"
+  ]
+ },
+ {
+  "code": "en",
+  "name": "English",
+  "english": "English",
+  "path": "/",
+  "variants": [
+   "English - Australia",
+   "English - Canada",
+   "English - Great Britain",
+   "English - Jamaica",
+   "English - South Africa",
+   "English - United States"
+  ]
+ },
+ {
+  "code": "et",
+  "name": "Eesti",
+  "english": "Estonian",
+  "path": "/languages/et.html",
+  "variants": [
+   "Estonian"
+  ]
+ },
+ {
+  "code": "tl",
+  "name": "Filipino",
+  "english": "Filipino",
+  "path": "/languages/tl.html",
+  "variants": [
+   "Filipino - Philippines"
+  ]
+ },
+ {
+  "code": "fi",
+  "name": "Suomi",
+  "english": "Finnish",
+  "path": "/languages/fi.html",
+  "variants": [
+   "Finnish"
+  ]
+ },
+ {
+  "code": "fr",
+  "name": "Français",
+  "english": "French",
+  "path": "/fr/",
+  "variants": [
+   "French - Canada",
+   "French - France"
+  ]
+ },
+ {
+  "code": "de",
+  "name": "Deutsch",
+  "english": "German",
+  "path": "/de/",
+  "variants": [
+   "German - Germany"
+  ]
+ },
+ {
+  "code": "el",
+  "name": "Ελληνικά",
+  "english": "Greek",
+  "path": "/languages/el.html",
+  "variants": [
+   "Greek"
+  ]
+ },
+ {
+  "code": "he",
+  "name": "עברית",
+  "english": "Hebrew",
+  "path": "/languages/he.html",
+  "variants": [
+   "Hebrew"
+  ]
+ },
+ {
+  "code": "hi",
+  "name": "हिन्दी",
+  "english": "Hindi",
+  "path": "/languages/hi.html",
+  "variants": [
+   "Hindi - India"
+  ]
+ },
+ {
+  "code": "hu",
+  "name": "Magyar",
+  "english": "Hungarian",
+  "path": "/languages/hu.html",
+  "variants": [
+   "Hungarian"
+  ]
+ },
+ {
+  "code": "id",
+  "name": "Bahasa Indonesia",
+  "english": "Indonesian",
+  "path": "/languages/id.html",
+  "variants": [
+   "Indonesian - Indonesia"
+  ]
+ },
+ {
+  "code": "it",
+  "name": "Italiano",
+  "english": "Italian",
+  "path": "/languages/it.html",
+  "variants": [
+   "Italian - Italy"
+  ]
+ },
+ {
+  "code": "ja",
+  "name": "日本語",
+  "english": "Japanese",
+  "path": "/languages/ja.html",
+  "variants": [
+   "Japanese"
+  ]
+ },
+ {
+  "code": "ko",
+  "name": "한국어",
+  "english": "Korean",
+  "path": "/languages/ko.html",
+  "variants": [
+   "Korean"
+  ]
+ },
+ {
+  "code": "ml",
+  "name": "മലയാളം",
+  "english": "Malayalam",
+  "path": "/languages/ml.html",
+  "variants": [
+   "Malayalam - India"
+  ]
+ },
+ {
+  "code": "nb",
+  "name": "Norsk bokmål",
+  "english": "Norwegian",
+  "path": "/languages/nb.html",
+  "variants": [
+   "Norwegian"
+  ]
+ },
+ {
+  "code": "pl",
+  "name": "Polski",
+  "english": "Polish",
+  "path": "/languages/pl.html",
+  "variants": [
+   "Polish"
+  ]
+ },
+ {
+  "code": "pt",
+  "name": "Português",
+  "english": "Portuguese",
+  "path": "/pt/",
+  "variants": [
+   "Portuguese - Brazil",
+   "Portuguese - Portugal"
+  ]
+ },
+ {
+  "code": "ro",
+  "name": "Română",
+  "english": "Romanian",
+  "path": "/languages/ro.html",
+  "variants": [
+   "Romanian - Romania"
+  ]
+ },
+ {
+  "code": "ru",
+  "name": "Русский",
+  "english": "Russian",
+  "path": "/ru/",
+  "variants": [
+   "Russian"
+  ]
+ },
+ {
+  "code": "sk",
+  "name": "Slovak",
+  "english": "Slovak",
+  "path": "/languages/sk.html",
+  "variants": [
+   "Slovak"
+  ]
+ },
+ {
+  "code": "es",
+  "name": "Español",
+  "english": "Spanish",
+  "path": "/es/",
+  "variants": [
+   "Spanish - Argentina",
+   "Spanish - Colombia",
+   "Spanish - El Salvador",
+   "Spanish - Mexico",
+   "Spanish - Spain"
+  ]
+ },
+ {
+  "code": "sw",
+  "name": "Kiswahili",
+  "english": "Swahili",
+  "path": "/languages/sw.html",
+  "variants": [
+   "Swahili"
+  ]
+ },
+ {
+  "code": "sv",
+  "name": "Svenska",
+  "english": "Swedish",
+  "path": "/languages/sv.html",
+  "variants": [
+   "Swedish"
+  ]
+ },
+ {
+  "code": "ta",
+  "name": "தமிழ்",
+  "english": "Tamil",
+  "path": "/languages/ta.html",
+  "variants": [
+   "Tamil - India"
+  ]
+ },
+ {
+  "code": "te",
+  "name": "తెలుగు",
+  "english": "Telugu",
+  "path": "/languages/te.html",
+  "variants": [
+   "Telugu - India"
+  ]
+ },
+ {
+  "code": "th",
+  "name": "ไทย",
+  "english": "Thai",
+  "path": "/languages/th.html",
+  "variants": [
+   "Thai"
+  ]
+ },
+ {
+  "code": "tr",
+  "name": "Türkçe",
+  "english": "Turkish",
+  "path": "/languages/tr.html",
+  "variants": [
+   "Turkish"
+  ]
+ },
+ {
+  "code": "uk",
+  "name": "Українська",
+  "english": "Ukrainian",
+  "path": "/languages/uk.html",
+  "variants": [
+   "Ukrainian"
+  ]
+ },
+ {
+  "code": "vi",
+  "name": "Tiếng Việt",
+  "english": "Vietnamese",
+  "path": "/languages/vi.html",
+  "variants": [
+   "Vietnamese"
+  ]
+ }
+]

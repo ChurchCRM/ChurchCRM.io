@@ -1,0 +1,22 @@
+---
+title: "Darmowy program dla kościoła po polsku | ChurchCRM"
+description: "Darmowe oprogramowanie open source do ewidencji członków, grup, obecności i ofiar. ChurchCRM jest przetłumaczony na polski."
+h1: "Darmowy program do zarządzania kościołem po polsku"
+lead: "Trzymaj dane swojego zboru w jednym miejscu. Bez opłat licencyjnych i abonamentu."
+people_h: "Członkowie i rodziny"
+people_b: "Prowadź ewidencję członków, rodzin i gości."
+groups_h: "Grupy i obecność"
+groups_b: "Zarządzaj grupami, szkółką niedzielną, wydarzeniami i obecnością."
+giving_h: "Ofiary"
+giving_b: "Zapisuj ofiary i zobowiązania oraz twórz raporty."
+run_h: "Jak z niego korzystać"
+run_b: "Program jest darmowy. Potrzebny jest hosting, który może być płatny; niektórzy dostawcy instalują go jednym kliknięciem. Kreator konfiguracji uruchamia się w języku przeglądarki."
+demo: "Wypróbuj demo"
+install: "Zainstaluj ChurchCRM"
+note: "Demo i instrukcja instalacji są na razie po angielsku."
+appendSiteTitle: false
+pageLang: "pl"
+pageLocale: "pl_PL"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

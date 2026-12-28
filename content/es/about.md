@@ -69,7 +69,7 @@ ChurchCRM es un sistema integral de gestión de iglesias (ChMS) que permite a la
 - **Coordinar el ministerio** organizando grupos y haciendo seguimiento de las inscripciones a actividades de voluntariado
 - **Dar acceso a los miembros** mediante un portal donde pueden actualizar sus propios datos
 - **Generar informes** sobre tendencias de asistencia y donaciones, recibir recordatorios de cumpleaños y exportar datos
-- **Usar ChurchCRM en tu idioma**, con traducciones de voluntarios para 49 variantes lingüísticas y regionales, que mejoran con cada versión
+- **Usar ChurchCRM en tu idioma**, con traducciones de voluntarios para 50 variantes lingüísticas y regionales, que mejoran con cada versión
 
 ---
 

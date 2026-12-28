@@ -1,0 +1,24 @@
+{{ define "main" }}
+<section class="ed-container" style="padding-block: clamp(56px,8vw,120px) clamp(32px,4vw,48px)">
+    <div class="ed-narrow">
+        <p class="ed-eyebrow"><a href="/languages/" lang="en" dir="ltr">All languages</a></p>
+        <h1 class="ed-display" style="font-size:clamp(32px,4.6vw,56px)">{{ .Params.h1 }}</h1>
+        <p class="ed-lead" style="max-width:640px">{{ .Params.lead }}</p>
+        <div class="ed-actions">
+            <a href="/demo.html" class="btn-ed" data-ga-location="language_landing">{{ .Params.demo }}</a>
+            <a href="/install.html" class="btn-ed-outline" data-ga-location="language_landing">{{ .Params.install }}</a>
+        </div>
+        <p class="ed-meta" style="margin-top:16px">{{ .Params.note }}</p>
+    </div>
+</section>
+
+<section class="ed-container ed-section ed-section--flush-top">
+    <div class="ed-value-grid" style="border-top-color:var(--rule);margin-top:0">
+        <div><h2 class="ed-h3">{{ .Params.people_h }}</h2><p style="color:var(--muted-2026)">{{ .Params.people_b }}</p></div>
+        <div><h2 class="ed-h3">{{ .Params.groups_h }}</h2><p style="color:var(--muted-2026)">{{ .Params.groups_b }}</p></div>
+        <div><h2 class="ed-h3">{{ .Params.giving_h }}</h2><p style="color:var(--muted-2026)">{{ .Params.giving_b }}</p></div>
+        <div><h2 class="ed-h3">{{ .Params.run_h }}</h2><p style="color:var(--muted-2026)">{{ .Params.run_b }}</p></div>
+    </div>
+    <p style="margin-top:32px" dir="ltr"><a href="https://discord.gg/tuWyFzj3Nj" class="ed-textlink" target="_blank" rel="noopener noreferrer">Discord</a></p>
+</section>
+{{ end }}

@@ -1,0 +1,22 @@
+---
+title: "Gratis menighetsprogram på norsk | ChurchCRM"
+description: "Gratis programvare med åpen kildekode for medlemmer, grupper, oppmøte og gaver. ChurchCRM er oversatt til norsk bokmål."
+h1: "Gratis program for menighetsadministrasjon på norsk"
+lead: "Samle menighetens opplysninger på ett sted. Ingen lisensavgift og ikke noe abonnement."
+people_h: "Medlemmer og familier"
+people_b: "Hold oversikt over medlemmer, familier og besøkende."
+groups_h: "Grupper og oppmøte"
+groups_b: "Administrer grupper, søndagsskole, arrangementer og oppmøte."
+giving_h: "Gaver"
+giving_b: "Registrer gaver og givertilsagn og lag rapporter."
+run_h: "Slik tar du det i bruk"
+run_b: "Programvaren er gratis. Du trenger webhotell, som kan koste penger; noen leverandører installerer det med ett klikk. Oppsettsveiviseren starter på nettleserens språk."
+demo: "Prøv demoen"
+install: "Installer ChurchCRM"
+note: "Demoen og installasjonsveiledningen er foreløpig på engelsk."
+appendSiteTitle: false
+pageLang: "nb"
+pageLocale: "nb_NO"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

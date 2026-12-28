@@ -60,7 +60,7 @@ other = "100% Gratuito"
 other = "Código abierto, sin costos de licencia"
 
 [feature_languages]
-other = "49 Idiomas"
+other = "50 Idiomas"
 
 [feature_languages_desc]
 other = "Sirve a congregaciones diversas en todo el mundo"
@@ -446,7 +446,7 @@ other = "Organiza grupos de ministerio y sigue las inscripciones a oportunidades
 other = "Soporte de Idiomas Global"
 
 [demo_lang_subtitle]
-other = "ChurchCRM está traducido a 49 variantes de idioma y región por voluntarios, y las traducciones mejoran con cada versión."
+other = "ChurchCRM está traducido a 50 variantes de idioma y región por voluntarios, y las traducciones mejoran con cada versión."
 
 [demo_lang_missing]
 other = "¿Falta tu idioma?"
@@ -1325,7 +1325,7 @@ other = "<strong>Quieren ser dueños de sus datos</strong> — sin dependencia d
 other = "<strong>Prefieren autoalojamiento o hosting simple</strong> — pueden desplegarlo en hosting compartido económico o en su propio servidor."
 
 [prod_fit_4]
-other = "<strong>Trabajan en varios idiomas</strong> — se benefician de traducciones hechas por la comunidad en 49 idiomas."
+other = "<strong>Trabajan en varios idiomas</strong> — se benefician de traducciones hechas por la comunidad en 50 idiomas."
 
 [prod_fit_intro]
 other = "ChurchCRM funciona mejor para iglesias que:"
@@ -1364,10 +1364,10 @@ other = "Los quioscos de autoservicio para el registro de entrada ahora funciona
 other = "Quiosco para todos los grupos"
 
 [prod_pf_lang_body]
-other = "Traducciones aportadas por la comunidad en 49 idiomas, con detección automática del navegador, anulación de idioma por usuario y agrupación regional para encontrar tu idioma rápidamente."
+other = "Traducciones aportadas por la comunidad en 50 idiomas, con detección automática del navegador, anulación de idioma por usuario y agrupación regional para encontrar tu idioma rápidamente."
 
 [prod_pf_lang_title]
-other = "49 idiomas"
+other = "50 idiomas"
 
 [prod_pf_maps_body]
 other = "Mapas interactivos vía OpenStreetMap — sin cuenta de Google, sin clave API, sin facturación. Geocodificación con Nominatim integrada. Funciona de inmediato en cada instalación."
@@ -1409,13 +1409,13 @@ other = "Probar la demo en vivo"
 other = "Capturas de pantalla"
 
 [prod_wf_events_body]
-other = "Crea y gestiona eventos, registra la asistencia a servicios y programas, y usa quioscos de autoservicio para el registro de entrada. Funciona para Escuela Dominical, estudios bíblicos, grupos juveniles y más."
+other = "Crea y gestiona eventos, registra la asistencia a servicios y programas, y usa quioscos de autoservicio para el registro de entrada. Funciona para Escuela Dominical, estudios bíblicos, grupos juveniles y más. Asigna a cada evento un lugar y una sala de la lista de tu iglesia."
 
 [prod_wf_events_title]
 other = "Planifica eventos y registra la asistencia"
 
 [prod_wf_giving_body]
-other = "Gestiona donaciones, depósitos y compromisos, y genera informes financieros."
+other = "Gestiona donaciones, depósitos y compromisos, y genera informes financieros. Los miembros pueden registrar compromisos y ver sus ofrendas y certificados en el Portal de miembros, si tu iglesia lo activa."
 
 [prod_wf_giving_title]
 other = "Controla las ofrendas y las finanzas"
@@ -1427,7 +1427,7 @@ other = "Da seguimiento a pequeños grupos, estudios bíblicos, comités, volunt
 other = "Organiza grupos y ministerios"
 
 [prod_wf_people_body]
-other = "Mantén un directorio único y buscable de miembros y familias. Registra información de contacto, notas, cuidado pastoral y fotos. Busca por nombre, dirección o número de teléfono."
+other = "Mantén un directorio único y buscable de miembros y familias. Registra información de contacto, notas, cuidado pastoral y fotos. Busca por nombre, dirección o número de teléfono. Importa tus registros desde una hoja de cálculo con vista previa y combina duplicados."
 
 [prod_wf_people_title]
 other = "Gestiona a tus personas y familias"
@@ -1466,7 +1466,7 @@ other = "Gratis. Sin suscripción."
 other = "Traducciones hechas por la comunidad. Detección automática. Elección de idioma por usuario."
 
 [prod_why_lang_title]
-other = "49 idiomas."
+other = "50 idiomas."
 
 [prod_workflows_eyebrow]
 other = "Flujos de trabajo comunes"
@@ -1738,3 +1738,6 @@ other = "¿Prefieres ver cómo se hace el trabajo en lugar de mirar pantallas?"
 
 [shots_workflows_link]
 other = "Ver los flujos de trabajo (en inglés)"
+
+[footer_languages]
+other = "Idiomas"

@@ -1,0 +1,22 @@
+---
+title: "Program gratuit pentru biserici în română | ChurchCRM"
+description: "Software gratuit și open source pentru membri, grupuri, prezență și donații. ChurchCRM este tradus în română."
+h1: "Program gratuit de administrare a bisericii în română"
+lead: "Păstrați datele bisericii într-un singur loc. Fără taxă de licență și fără abonament."
+people_h: "Membri și familii"
+people_b: "Țineți evidența membrilor, familiilor și vizitatorilor."
+groups_h: "Grupuri și prezență"
+groups_b: "Administrați grupuri, școala duminicală, evenimente și prezență."
+giving_h: "Donații"
+giving_b: "Înregistrați donațiile și promisiunile și creați rapoarte."
+run_h: "Cum îl folosiți"
+run_b: "Programul este gratuit. Aveți nevoie de găzduire web, care poate costa; unii furnizori îl instalează cu un singur clic. Asistentul de configurare pornește în limba browserului."
+demo: "Încercați demonstrația"
+install: "Instalați ChurchCRM"
+note: "Demonstrația și ghidul de instalare sunt deocamdată în engleză."
+appendSiteTitle: false
+pageLang: "ro"
+pageLocale: "ro_RO"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

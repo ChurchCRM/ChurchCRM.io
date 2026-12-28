@@ -1,0 +1,22 @@
+---
+title: "Gratis församlingsprogram på svenska | ChurchCRM"
+description: "Gratis programvara med öppen källkod för medlemmar, grupper, närvaro och gåvor. ChurchCRM är översatt till svenska."
+h1: "Gratis program för församlingsadministration på svenska"
+lead: "Samla församlingens uppgifter på ett ställe. Ingen licensavgift och inget abonnemang."
+people_h: "Medlemmar och familjer"
+people_b: "Håll register över medlemmar, familjer och besökare."
+groups_h: "Grupper och närvaro"
+groups_b: "Hantera grupper, söndagsskola, evenemang och närvaro."
+giving_h: "Gåvor"
+giving_b: "Registrera gåvor och löften och skapa rapporter."
+run_h: "Så kommer du igång"
+run_b: "Programmet är gratis. Du behöver webbhotell, vilket kan kosta pengar; vissa leverantörer installerar det med ett klick. Installationsguiden startar på webbläsarens språk."
+demo: "Prova demon"
+install: "Installera ChurchCRM"
+note: "Demon och installationsguiden finns än så länge på engelska."
+appendSiteTitle: false
+pageLang: "sv"
+pageLocale: "sv_SE"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

@@ -60,7 +60,7 @@ other = "100 % gratuit"
 other = "Open source, sans frais de licence"
 
 [feature_languages]
-other = "49 langues"
+other = "50 langues"
 
 [feature_languages_desc]
 other = "Au service de congrégations diverses dans le monde entier"
@@ -446,7 +446,7 @@ other = "Organisez les groupes de ministère et suivez les inscriptions aux acti
 other = "Support Linguistique Mondial"
 
 [demo_lang_subtitle]
-other = "ChurchCRM est traduit en 49 langues et variantes régionales par des bénévoles, et les traductions s’améliorent à chaque version."
+other = "ChurchCRM est traduit en 50 langues et variantes régionales par des bénévoles, et les traductions s’améliorent à chaque version."
 
 [demo_lang_missing]
 other = "Votre langue manque ?"
@@ -1325,7 +1325,7 @@ other = "<strong>Veulent être propriétaires de leurs données</strong> — san
 other = "<strong>Préfèrent l'auto-hébergement ou un hébergement simple</strong> — peuvent le déployer sur un hébergement mutualisé abordable ou leur propre serveur."
 
 [prod_fit_4]
-other = "<strong>Travaillent en plusieurs langues</strong> — profitent de traductions communautaires dans 49 langues."
+other = "<strong>Travaillent en plusieurs langues</strong> — profitent de traductions communautaires dans 50 langues."
 
 [prod_fit_intro]
 other = "ChurchCRM fonctionne le mieux pour les églises qui :"
@@ -1364,10 +1364,10 @@ other = "Les bornes d'enregistrement en libre-service fonctionnent désormais av
 other = "Borne pour tous les groupes"
 
 [prod_pf_lang_body]
-other = "Traductions apportées par la communauté dans 49 langues, avec détection automatique du navigateur, choix de langue par utilisateur, et regroupement régional pour trouver votre langue rapidement."
+other = "Traductions apportées par la communauté dans 50 langues, avec détection automatique du navigateur, choix de langue par utilisateur, et regroupement régional pour trouver votre langue rapidement."
 
 [prod_pf_lang_title]
-other = "49 langues"
+other = "50 langues"
 
 [prod_pf_maps_body]
 other = "Cartes interactives via OpenStreetMap — pas de compte Google, pas de clé API, pas de facturation. Géocodage Nominatim intégré. Fonctionne immédiatement sur chaque installation."
@@ -1409,13 +1409,13 @@ other = "Essayer la démo en direct"
 other = "Captures d'écran"
 
 [prod_wf_events_body]
-other = "Créez et gérez des événements, suivez la présence aux services et programmes, et utilisez des bornes en libre-service pour l'enregistrement. Fonctionne pour l'école du dimanche, les études bibliques, les groupes de jeunes, et plus."
+other = "Créez et gérez des événements, suivez la présence aux services et programmes, et utilisez des bornes en libre-service pour l'enregistrement. Fonctionne pour l'école du dimanche, les études bibliques, les groupes de jeunes, et plus. Attribuez à chaque événement un lieu et une salle depuis la liste de votre église."
 
 [prod_wf_events_title]
 other = "Planifiez des événements et suivez la présence"
 
 [prod_wf_giving_body]
-other = "Gérez les dons, les dépôts et les promesses de dons, et produisez des rapports financiers."
+other = "Gérez les dons, les dépôts et les promesses de dons, et produisez des rapports financiers. Les membres peuvent s'engager et consulter leurs dons et relevés dans le portail des membres, si votre église l'active."
 
 [prod_wf_giving_title]
 other = "Suivez les dons et les finances"
@@ -1427,7 +1427,7 @@ other = "Suivez les petits groupes, études bibliques, comités, bénévoles et 
 other = "Organisez groupes et ministères"
 
 [prod_wf_people_body]
-other = "Tenez un annuaire unique et consultable des membres et des familles. Suivez les coordonnées, notes, accompagnement pastoral et photos. Recherchez par nom, adresse ou numéro de téléphone."
+other = "Tenez un annuaire unique et consultable des membres et des familles. Suivez les coordonnées, notes, accompagnement pastoral et photos. Recherchez par nom, adresse ou numéro de téléphone. Importez vos fiches depuis un tableur avec aperçu et fusionnez les doublons."
 
 [prod_wf_people_title]
 other = "Gérez vos membres et vos familles"
@@ -1466,7 +1466,7 @@ other = "Gratuit. Sans abonnement."
 other = "Traductions communautaires. Détection automatique. Choix de la langue par utilisateur."
 
 [prod_why_lang_title]
-other = "49 langues."
+other = "50 langues."
 
 [prod_workflows_eyebrow]
 other = "Flux de travail courants"
@@ -1738,3 +1738,6 @@ other = "Vous préférez voir le travail se faire plutôt que parcourir les écr
 
 [shots_workflows_link]
 other = "Voir les parcours en vidéo (en anglais)"
+
+[footer_languages]
+other = "Langues"

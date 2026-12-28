@@ -1,0 +1,22 @@
+---
+title: "Programu ya bure ya kanisa kwa Kiswahili | ChurchCRM"
+description: "Programu huria na ya bure ya kusimamia waumini, vikundi, mahudhurio na matoleo. ChurchCRM imetafsiriwa kwa Kiswahili."
+h1: "Programu ya bure ya usimamizi wa kanisa kwa Kiswahili"
+lead: "Tunza taarifa za waumini wako mahali pamoja. Hakuna ada ya leseni wala malipo ya kila mwezi."
+people_h: "Waumini na familia"
+people_b: "Weka kumbukumbu za waumini, familia na wageni."
+groups_h: "Vikundi na mahudhurio"
+groups_b: "Simamia vikundi, Shule ya Jumapili, matukio na mahudhurio."
+giving_h: "Matoleo"
+giving_b: "Andika matoleo na ahadi, kisha toa ripoti."
+run_h: "Jinsi ya kuitumia"
+run_b: "Programu ni bure. Unahitaji huduma ya kuhifadhi tovuti (hosting), ambayo inaweza kugharimu pesa; baadhi ya watoa huduma huiweka kwa mbofyo mmoja. Mchawi wa usanidi huanza kwa lugha ya kivinjari chako."
+demo: "Jaribu onyesho"
+install: "Sakinisha ChurchCRM"
+note: "Onyesho na mwongozo wa usakinishaji kwa sasa viko kwa Kiingereza."
+appendSiteTitle: false
+pageLang: "sw"
+pageLocale: "sw"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

@@ -44,7 +44,7 @@
 {{- if $social.width }}<meta property="og:image:width" content="{{ $social.width }}">
 <meta property="og:image:height" content="{{ $social.height }}">{{- end }}
 <meta property="og:image:alt" content="{{ $social.alt }}">
-<meta property="og:locale" content="{{ .Language.Params.locale | default .Language.Lang }}">
+<meta property="og:locale" content="{{ .Params.pageLocale | default .Language.Params.locale | default .Language.Lang }}">
 {{ range .Translations -}}
 <meta property="og:locale:alternate" content="{{ .Language.Params.locale | default .Language.Lang }}">
 {{- end }}
@@ -108,7 +108,7 @@
                 "Financial reports and analytics",
                 "Role-based permissions and privacy controls",
                 "CSV import/export and data backup",
-                "Fully translated across 49 locales"
+                "Fully translated across 50 locales"
             ],
             "sameAs": [
                 "https://github.com/ChurchCRM/CRM",
@@ -154,7 +154,7 @@
             "@type": "WebPage",
             "url": "{{ .Permalink }}",
             "name": {{ $pageTitle | jsonify | safeJS }},
-            "inLanguage": "{{ .Language.Lang }}"
+            "inLanguage": "{{ .Params.pageLang | default .Language.Lang }}"
         }
     ]
 }
@@ -222,6 +222,13 @@
 </script>
 {{- end }}
 
+{{ if .Params.pageLang -}}
+<!-- Language landing pages are alternates of each other; none is English, so x-default is the page itself -->
+{{ range .CurrentSection.RegularPages -}}
+<link rel="alternate" hreflang="{{ .Params.pageLang }}" href="{{ .Permalink }}" />
+{{ end -}}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
+{{ else -}}
 <!-- Alternate language links for SEO -->
 {{ range .AllTranslations -}}
 {{- $hrefLangURL := .Permalink -}}
@@ -234,6 +241,7 @@
 {{- $xDefault := strings.TrimSuffix "index.html" .Permalink -}}
 {{- range .AllTranslations }}{{ if eq .Language.Lang "en" }}{{ $xDefault = strings.TrimSuffix "index.html" .Permalink }}{{ end }}{{ end }}
 <link rel="alternate" hreflang="x-default" href="{{ $xDefault }}" />
+{{ end -}}
 <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }} RSS" href="{{ "index.xml" | absLangURL }}" />
 
 <!-- Resource hints -->

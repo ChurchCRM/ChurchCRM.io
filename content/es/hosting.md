@@ -6,7 +6,7 @@ lastmod: "2026-12-19"
 keywords: "alojamiento ChurchCRM, instalar ChurchCRM, Softaculous, PikaPods, RepoCloud, Weeny Cloud, alojamiento gratuito para organizaciones sin fines de lucro, Docker"
 ---
 
-ChurchCRM es software gratuito y de código abierto (licencia MIT). No cuesta nada descargarlo ni usarlo, en 49 idiomas, para sus personas, familias, grupos, eventos, asistencia, donaciones y control financiero.
+ChurchCRM es software gratuito y de código abierto (licencia MIT). No cuesta nada descargarlo ni usarlo, en 50 idiomas, para sus personas, familias, grupos, eventos, asistencia, donaciones y control financiero.
 
 Lo que su iglesia necesita es un lugar donde pueda funcionar. Ese lugar suele costar unos pocos dólares al mes. Esta página enumera las opciones, de la más fácil a la más avanzada.
 

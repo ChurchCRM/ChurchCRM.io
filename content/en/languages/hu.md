@@ -1,0 +1,22 @@
+---
+title: "Ingyenes gyülekezeti szoftver magyarul | ChurchCRM"
+description: "Ingyenes, nyílt forráskódú szoftver tagok, csoportok, jelenlét és adományok kezelésére. A ChurchCRM magyarra van fordítva."
+h1: "Ingyenes gyülekezetkezelő szoftver magyarul"
+lead: "Tartsa a gyülekezet adatait egy helyen. Nincs licencdíj és nincs előfizetés."
+people_h: "Tagok és családok"
+people_b: "Vezessen nyilvántartást a tagokról, családokról és látogatókról."
+groups_h: "Csoportok és jelenlét"
+groups_b: "Kezelje a csoportokat, a vasárnapi iskolát, az eseményeket és a jelenlétet."
+giving_h: "Adományok"
+giving_b: "Rögzítse az adományokat és felajánlásokat, és készítsen kimutatásokat."
+run_h: "Így használhatja"
+run_b: "A szoftver ingyenes. Webtárhelyre van szükség, amely fizetős lehet; egyes szolgáltatók egy kattintással telepítik. A telepítővarázsló a böngészője nyelvén indul."
+demo: "Próbálja ki a demót"
+install: "ChurchCRM telepítése"
+note: "A demó és a telepítési útmutató egyelőre angol nyelvű."
+appendSiteTitle: false
+pageLang: "hu"
+pageLocale: "hu_HU"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

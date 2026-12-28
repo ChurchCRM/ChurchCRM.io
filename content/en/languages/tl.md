@@ -1,0 +1,22 @@
+---
+title: "Libreng software para sa simbahan sa Filipino | ChurchCRM"
+description: "Libre at open source na software para sa mga miyembro, grupo, pagdalo at kaloob. Isinalin ang ChurchCRM sa Filipino."
+h1: "Libreng software sa pamamahala ng simbahan sa Filipino"
+lead: "Itago ang impormasyon ng inyong kongregasyon sa iisang lugar. Walang bayad sa lisensya at walang subscription."
+people_h: "Mga miyembro at pamilya"
+people_b: "Magtala ng mga miyembro, pamilya at bisita."
+groups_h: "Mga grupo at pagdalo"
+groups_b: "Pamahalaan ang mga grupo, Sunday School, mga aktibidad at pagdalo."
+giving_h: "Mga kaloob"
+giving_b: "Itala ang mga kaloob at pangako at gumawa ng mga ulat."
+run_h: "Paano ito gamitin"
+run_b: "Libre ang software. Kailangan ninyo ng web hosting, na maaaring may bayad; may mga provider na nag-i-install nito sa isang click. Nagsisimula ang setup wizard sa wika ng inyong browser."
+demo: "Subukan ang demo"
+install: "I-install ang ChurchCRM"
+note: "Nasa Ingles pa ang demo at gabay sa pag-install."
+appendSiteTitle: false
+pageLang: "tl"
+pageLocale: "tl_PH"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

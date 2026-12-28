@@ -25,10 +25,10 @@ ChurchCRM helps a church keep its people, families, groups, events, attendance, 
 
 ## What it covers
 
-- People and family records, with custom fields
+- People and family records, with custom fields, duplicate merging, and guided imports with a preview
 - Groups, Sunday school, and attendance, including check-in
-- Events and calendars
-- Giving and financial tracking, including pledges, deposits, and year-end statements. ChurchCRM tracks giving; it does not process online donations.
+- Events and calendars, with locations and rooms
+- Giving and financial tracking, including pledges (which members can record in the Member Portal), deposits, bank transfer gifts, and year-end statements per household or per person. ChurchCRM tracks giving; it does not process online donations.
 - Volunteer scheduling: ministries, teams, positions and qualifications, schedules that follow the calendar, and a Member Portal where volunteers accept, decline, and find substitutes
 - Member self-service through the Member Portal, with sign-in by emailed code or passkey, no password
 - Email to members and groups
@@ -37,7 +37,7 @@ ChurchCRM helps a church keep its people, families, groups, events, attendance, 
 
 ## What changed recently
 
-Much of the recent work went into making ChurchCRM easier for a church to run: installing it, trying the demo, and keeping it going no longer takes a technical volunteer the way it once did. Self-service tools for members and better tools for the volunteers who run Sunday morning were added because churches kept asking for them, and the system is kept ready for churches around the world, in 49 languages.
+Much of the recent work went into making ChurchCRM easier for a church to run: installing it, trying the demo, and keeping it going no longer takes a technical volunteer the way it once did. Self-service tools for members and better tools for the volunteers who run Sunday morning were added because churches kept asking for them, and the system is kept ready for churches around the world, in 50 languages.
 
 ## Support and community
 

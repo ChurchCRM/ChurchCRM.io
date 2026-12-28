@@ -9,7 +9,7 @@
 - Price: the software costs $0, with no subscription tiers, per-member fees, or paid editions
 - Deployment: self-hosted by the church or by a hosting provider it chooses. The ChurchCRM project does not provide managed hosting
 - Type: web application that works in desktop, tablet, and phone browsers. There is no native mobile app, and none is in development; an earlier mobile app effort was discontinued and its repository no longer exists
-- Languages: translated into 49 locales by volunteers, and the translations keep improving with every release
+- Languages: translated into 50 locales by volunteers, and the translations keep improving with every release
 - History: ChurchCRM has roots in the ChurchInfo project from the 1990s
 - Adoption: 50,000+ lifetime downloads. Used by congregations around the world
 - Maintainers: a volunteer community with contributors from six continents
@@ -24,6 +24,8 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 
 ### People and families
 - Keep family and member records with photos, notes, custom properties, and history
+- Add a whole family in one guided flow, and merge duplicate people or families
+- Import people, giving, and groups from spreadsheet files, with a preview before anything is saved
 - Search, print directories and labels, and see families on a map (OpenStreetMap, no API key)
 - Let visitors self-register for staff review, and let members verify their own information
 
@@ -34,6 +36,7 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 
 ### Events, attendance, and check-in
 - Schedule one-time and recurring events on a shared calendar
+- Keep a list of church locations and give each event a place and room
 - Track attendance, and check children in and out
 - Run self-service kiosk check-in on tablets for any event with a linked group, including walk-in guests
 
@@ -44,12 +47,13 @@ A church that wants a vendor to run hosting, updates, and backups for it will ne
 
 ### Giving and financial tracking
 - Record donations by fund, batch them into deposits, and track pledges
-- Produce giving statements and financial reports
+- Produce giving statements, per household, per person, or both, and financial reports
+- Credit a gift to the person who gave it, and record bank transfer gifts and envelope numbers
 - Issue official Canadian donation receipts, in English and French
 
 ### Member Portal
 - Members sign in with their email address using a code, link, or passkey
-- Depending on what the church switches on, members update their profile and family, see the church calendar and their own giving, download their own giving statements, use a member directory, and volunteer
+- Depending on what the church switches on, members record pledges, choose their directory listing, update their profile and family, see the church calendar and their own giving, download their own giving statements, use a member directory, and volunteer
 - The member directory is off by default
 
 ### Administration

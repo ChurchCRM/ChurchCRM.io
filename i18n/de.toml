@@ -64,7 +64,7 @@ other = "100% kostenlos"
 other = "Open Source, keine Lizenzgebühren"
 
 [feature_languages]
-other = "49 Sprachen"
+other = "50 Sprachen"
 
 [feature_languages_desc]
 other = "Vielfältige Gemeinden weltweit bedienen"
@@ -450,7 +450,7 @@ other = "Organisieren Sie Gemeindegruppen und verfolgen Sie Anmeldungen für fre
 other = "Globale Sprachunterstützung"
 
 [demo_lang_subtitle]
-other = "ChurchCRM wird von Freiwilligen in 49 Sprach- und Regionaleinstellungen übersetzt, und die Übersetzungen werden mit jeder Version besser."
+other = "ChurchCRM wird von Freiwilligen in 50 Sprach- und Regionaleinstellungen übersetzt, und die Übersetzungen werden mit jeder Version besser."
 
 [demo_lang_missing]
 other = "Ihre Sprache fehlt?"
@@ -1328,7 +1328,7 @@ other = "<strong>Ihre Daten selbst besitzen wollen</strong> — kein Anbieter-Lo
 other = "<strong>Eigenhosting oder einfaches Hosting bevorzugen</strong> — können auf günstigem Shared Hosting oder eigenem Server bereitgestellt werden."
 
 [prod_fit_4]
-other = "<strong>In mehreren Sprachen arbeiten</strong> — profitieren von Community-Übersetzungen in 49 Sprachen."
+other = "<strong>In mehreren Sprachen arbeiten</strong> — profitieren von Community-Übersetzungen in 50 Sprachen."
 
 [prod_fit_intro]
 other = "ChurchCRM eignet sich am besten für Gemeinden, die:"
@@ -1367,10 +1367,10 @@ other = "Selbstbedienungs-Check-in-Kioske funktionieren jetzt mit jedem Gruppent
 other = "Kiosk für alle Gruppen"
 
 [prod_pf_lang_body]
-other = "Von der Community beigetragene Übersetzungen in 49 Sprachen, mit automatischer Browsererkennung, sprachlichen Überschreibungen pro Nutzer und regionaler Gruppierung, um Ihre Sprache schnell zu finden."
+other = "Von der Community beigetragene Übersetzungen in 50 Sprachen, mit automatischer Browsererkennung, sprachlichen Überschreibungen pro Nutzer und regionaler Gruppierung, um Ihre Sprache schnell zu finden."
 
 [prod_pf_lang_title]
-other = "49 Sprachen"
+other = "50 Sprachen"
 
 [prod_pf_maps_body]
 other = "Interaktive Karten über OpenStreetMap — kein Google-Konto, kein API-Schlüssel, keine Abrechnung. Nominatim-Geocodierung integriert. Funktioniert sofort bei jeder Installation."
@@ -1412,13 +1412,13 @@ other = "Live-Demo ausprobieren"
 other = "Screenshots"
 
 [prod_wf_events_body]
-other = "Veranstaltungen erstellen und verwalten, Anwesenheit bei Gottesdiensten und Programmen erfassen und Selbstbedienungskioske für den Check-in nutzen. Funktioniert für Sonntagsschule, Bibelstudien, Jugendgruppen und mehr."
+other = "Veranstaltungen erstellen und verwalten, Anwesenheit bei Gottesdiensten und Programmen erfassen und Selbstbedienungskioske für den Check-in nutzen. Funktioniert für Sonntagsschule, Bibelstudien, Jugendgruppen und mehr. Geben Sie jeder Veranstaltung einen Ort und Raum aus der Liste Ihrer Gemeinde."
 
 [prod_wf_events_title]
 other = "Veranstaltungen planen und Anwesenheit erfassen"
 
 [prod_wf_giving_body]
-other = "Verwalten Sie Spenden, Einzahlungen und Zusagen und erstellen Sie Finanzberichte."
+other = "Verwalten Sie Spenden, Einzahlungen und Zusagen und erstellen Sie Finanzberichte. Mitglieder können im Mitgliederportal Zusagen erfassen und ihre Spenden und Bescheinigungen sehen, wenn Ihre Gemeinde das aktiviert."
 
 [prod_wf_giving_title]
 other = "Spenden und Finanzen im Blick behalten"
@@ -1430,7 +1430,7 @@ other = "Kleingruppen, Bibelstudien, Ausschüsse, Freiwillige und Dienstteams ve
 other = "Gruppen und Dienste organisieren"
 
 [prod_wf_people_body]
-other = "Führen Sie ein einziges, durchsuchbares Verzeichnis von Mitgliedern und Familien. Erfassen Sie Kontaktdaten, Notizen, seelsorgerliche Betreuung und Fotos. Suchen Sie nach Name, Adresse oder Telefonnummer."
+other = "Führen Sie ein einziges, durchsuchbares Verzeichnis von Mitgliedern und Familien. Erfassen Sie Kontaktdaten, Notizen, seelsorgerliche Betreuung und Fotos. Suchen Sie nach Name, Adresse oder Telefonnummer. Importieren Sie Ihre Daten mit Vorschau aus einer Tabelle und führen Sie Dubletten zusammen."
 
 [prod_wf_people_title]
 other = "Verwalten Sie Ihre Mitglieder und Familien"
@@ -1469,7 +1469,7 @@ other = "Kostenlos. Kein Abo."
 other = "Von der Community erstellte Übersetzungen. Automatische Erkennung. Sprachwahl pro Nutzer."
 
 [prod_why_lang_title]
-other = "49 Sprachen."
+other = "50 Sprachen."
 
 [prod_workflows_eyebrow]
 other = "Häufige Arbeitsabläufe"
@@ -1741,3 +1741,6 @@ other = "Sehen Sie lieber bei der Arbeit zu, statt durch Ansichten zu blättern?
 
 [shots_workflows_link]
 other = "Arbeitsabläufe ansehen (Englisch)"
+
+[footer_languages]
+other = "Sprachen"
