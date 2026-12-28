@@ -8,7 +8,7 @@
 <section class="ed-container ed-section ed-section--flush-top">
     <ul class="ed-list ed-list--lg">
         {{- range hugo.Data.app_languages }}
-        <li style="display:block;padding:18px 0"><a href="{{ .path }}" style="display:block"><span class="ed-list-label" style="display:block"><bdi lang="{{ .code }}">{{ .name }}</bdi></span></a><span class="ed-meta" style="display:block">{{ delimit .variants ", " }}</span></li>
+        <li style="display:block;padding:18px 0"><a href="{{ .path }}" hreflang="{{ .code }}" style="display:block"><span class="ed-list-label" style="display:block"><bdi lang="{{ .code }}">{{ .name }}</bdi></span></a><span class="ed-meta" style="display:block">{{ delimit .variants ", " }}</span></li>
         {{- end }}
     </ul>
 </section>

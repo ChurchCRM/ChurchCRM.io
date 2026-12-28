@@ -18,7 +18,13 @@
     {{- if ge $page.Sitemap.Priority 0.0 }}
     <priority>{{ $page.Sitemap.Priority }}</priority>
     {{- end }}
-    {{- if $page.Params.pageLang }}
+    {{- if eq $page.Section "languages" }}
+    {{- $hub := "languages/" | absURL }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="{{ $hub }}"
+                />
     {{- range $page.CurrentSection.RegularPages }}
     <xhtml:link
                 rel="alternate"
@@ -29,7 +35,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="x-default"
-                href="{{ $loc }}"
+                href="{{ $hub }}"
                 />
     {{- else if $page.IsTranslated }}
     {{- $xDefault := $loc }}

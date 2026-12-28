@@ -14,7 +14,7 @@ The implementation lives in `layouts/partials/head.html` and `layouts/sitemap.xm
 
 ## Language landing pages
 
-`content/en/languages/<code>.md` pages set `pageLang` and `pageLocale`. They are hreflang alternates of each other, not of the site's full translations, and each one's `x-default` is itself. When a language becomes a full site translation, remove its landing page and add an alias from the old URL.
+`content/en/languages/<code>.md` pages set `pageLang` and `pageLocale`. They and the `/languages/` hub (their `en` and `x-default`) are hreflang alternates of each other, not of the site's full translations. When a language becomes a full site translation, remove its landing page and add an alias from the old URL.
 
 ## Adding or renaming content
 

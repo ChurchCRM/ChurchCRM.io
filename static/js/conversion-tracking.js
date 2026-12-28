@@ -77,6 +77,16 @@
     if (!link) return;
     tagDocsLink(link);
 
+    // Only the language menu and the /languages/ list put hreflang on a link.
+    var language = link.getAttribute("hreflang");
+    if (language && typeof window.gtag === "function") {
+      window.gtag("event", "select_language", {
+        selected_language: language,
+        source_page: window.location.pathname,
+      });
+      return;
+    }
+
     var match = classify(link.getAttribute("href"));
     if (!match && /^https?:$/.test(link.protocol) && link.hostname !== window.location.hostname) {
       match = { event: "outbound_click", params: { link_domain: link.hostname } };
