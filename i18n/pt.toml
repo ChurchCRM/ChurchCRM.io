@@ -1741,3 +1741,9 @@ other = "Assistir aos fluxos de trabalho (em inglês)"
 
 [footer_languages]
 other = "Idiomas"
+
+[docker_faq_title]
+other = "Perguntas que as igrejas fazem sobre o Docker"
+
+[install_docker_cta]
+other = "Ver a página do Docker"

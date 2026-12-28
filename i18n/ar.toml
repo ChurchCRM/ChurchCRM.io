@@ -1741,3 +1741,9 @@ other = "شاهد سير العمل (بالإنجليزية)"
 
 [footer_languages]
 other = "اللغات"
+
+[docker_faq_title]
+other = "أسئلة تطرحها الكنائس حول Docker"
+
+[install_docker_cta]
+other = "عرض صفحة Docker"

@@ -2,7 +2,7 @@
 title: "Wo ChurchCRM laufen kann"
 description: "Die Orte, an denen ChurchCRM laufen kann, in einfachen Worten: Demo ausprobieren, mit einem Klick installieren, einen Dienst die Einrichtung übernehmen lassen, kostenloses Hosting für gemeinnützige Gemeinden, oder Ihr eigener Server."
 date: "2026-12-06"
-lastmod: "2026-12-19"
+lastmod: "2026-12-28"
 keywords: "ChurchCRM Hosting, ChurchCRM installieren, Softaculous, PikaPods, RepoCloud, Weeny Cloud, kostenloses Hosting für gemeinnützige Organisationen, Docker"
 ---
 
@@ -86,7 +86,7 @@ Das kostenlose Angebot deckt das Hosting-Konto. Ein Domainname ist getrennt, wen
 
 ChurchCRM veröffentlicht ein offizielles Docker-Paket, und die Einrichtung, die wir dokumentieren, ist ein unterstützter Weg, ChurchCRM für eine echte Gemeinde zu betreiben.
 
-Sie geben einige Einstellungen an, und Docker erstellt die Datenbank aus diesen Einstellungen für Sie. Die [Docker-Anleitung](https://docs.churchcrm.io/installation/docker) behandelt die Einrichtung.
+Sie geben einige Einstellungen an, und Docker erstellt die Datenbank aus diesen Einstellungen für Sie. Die [Docker-Anleitung](https://docs.churchcrm.io/installation/docker) behandelt die Einrichtung. Unsere [Docker-Seite](/de/docker.html) erklärt Docker in klaren Worten und vergleicht Anbieter nach Region mit dem Betrieb in Eigenregie.
 
 ### Ihr eigener Server
 

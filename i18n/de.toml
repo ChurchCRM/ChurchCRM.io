@@ -1744,3 +1744,9 @@ other = "Arbeitsabläufe ansehen (Englisch)"
 
 [footer_languages]
 other = "Sprachen"
+
+[docker_faq_title]
+other = "Fragen, die Gemeinden zu Docker stellen"
+
+[install_docker_cta]
+other = "Zur Docker-Seite"

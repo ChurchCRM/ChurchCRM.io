@@ -1741,3 +1741,9 @@ other = "Смотреть рабочие процессы (на английск
 
 [footer_languages]
 other = "Языки"
+
+[docker_faq_title]
+other = "Вопросы церквей о Docker"
+
+[install_docker_cta]
+other = "Страница о Docker"

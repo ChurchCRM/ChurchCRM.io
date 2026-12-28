@@ -2108,3 +2108,9 @@ other = "Close"
 
 [footer_languages]
 other = "Languages"
+
+[docker_faq_title]
+other = "Questions churches ask about Docker"
+
+[install_docker_cta]
+other = "See the Docker page"

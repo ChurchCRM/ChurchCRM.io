@@ -212,11 +212,11 @@
                     <p>{{ i18n "install_method_weeny_desc" }}</p>
                     <span class="ed-textlink">{{ i18n "install_approach_docs" }} &rarr;</span>
                 </a>
-                <a href="https://docs.churchcrm.io/installation/docker" target="_blank" rel="noopener noreferrer" class="ed-decision" data-ga-location="install_method">
+                <a href="{{ "docker.html" | relLangURL }}" class="ed-decision" data-ga-location="install_method">
                     <h4>{{ i18n "install_method_docker" }}</h4>
                     <p class="ed-decision-audience">{{ i18n "install_approach_docker_who" }}</p>
                     <p>{{ i18n "install_method_docker_desc" $hostingFacts }}</p>
-                    <span class="ed-textlink">{{ i18n "install_approach_docs" }} &rarr;</span>
+                    <span class="ed-textlink">{{ i18n "install_docker_cta" }} &rarr;</span>
                 </a>
             </div>
             <p class="ed-meta" style="margin-top:16px">{{ i18n "install_pikapods_disclosure" }}</p>

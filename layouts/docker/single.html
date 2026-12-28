@@ -1,0 +1,41 @@
+{{ define "main" }}
+<article class="ed-container ed-section ed-section--flush-top" style="max-width: 820px;">
+    <h1 class="ed-h2" style="margin-bottom: clamp(16px, 2vw, 24px);">{{ .Title }}</h1>
+    {{ with .Description }}<p class="ed-lead" style="margin-bottom: clamp(28px, 4vw, 48px);">{{ . }}</p>{{ end }}
+    <div class="blog-content">
+        {{ .Content }}
+        {{ with .Params.faqs }}
+        <h2 id="questions">{{ i18n "docker_faq_title" }}</h2>
+        {{ range . }}
+        <h3>{{ .q }}</h3>
+        {{ .a | markdownify }}
+        {{ end }}
+        {{ end }}
+    </div>
+    <p style="margin-top: clamp(40px, 5vw, 64px); padding-top: 28px; border-top: 1px solid var(--rule);">
+        <a href="{{ "/" | relLangURL }}" class="ed-textlink" style="margin-top: 0;">&larr; {{ i18n "nav_home" }}</a>
+    </p>
+</article>
+
+{{ with .Params.faqs }}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {{- range $index, $faq := . }}
+        {{- if gt $index 0 }},{{ end }}
+        {
+            "@type": "Question",
+            "name": {{ $faq.q | jsonify | safeJS }},
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": {{ $faq.a | markdownify | plainify | jsonify | safeJS }}
+            }
+        }
+        {{- end }}
+    ]
+}
+</script>
+{{ end }}
+{{ end }}
