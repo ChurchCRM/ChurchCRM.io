@@ -1,0 +1,22 @@
+---
+title: "Türkçe ücretsiz kilise yazılımı | ChurchCRM"
+description: "Üyeler, gruplar, katılım ve bağışlar için ücretsiz açık kaynaklı yazılım. ChurchCRM Türkçeye çevrilmiştir."
+h1: "Türkçe ücretsiz kilise yönetim programı"
+lead: "Topluluğunuzun bilgilerini tek yerde tutun. Lisans ücreti ve abonelik yok."
+people_h: "Üyeler ve aileler"
+people_b: "Üye, aile ve ziyaretçi kayıtlarını tutun."
+groups_h: "Gruplar ve katılım"
+groups_b: "Grupları, pazar okulunu, etkinlikleri ve katılımı yönetin."
+giving_h: "Bağışlar"
+giving_b: "Bağışları ve taahhütleri kaydedin, rapor alın."
+run_h: "Nasıl kullanılır"
+run_b: "Yazılım ücretsizdir. Ücretli olabilen bir web barındırma hizmeti gerekir; bazı sağlayıcılar tek tıkla kurar. Kurulum sihirbazı tarayıcınızın dilinde açılır."
+demo: "Demoyu deneyin"
+install: "ChurchCRM'i kurun"
+note: "Demo ve kurulum kılavuzu şimdilik İngilizcedir."
+appendSiteTitle: false
+pageLang: "tr"
+pageLocale: "tr_TR"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

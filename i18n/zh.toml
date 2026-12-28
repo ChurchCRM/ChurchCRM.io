@@ -60,7 +60,7 @@ other = "完全免费"
 other = "开源软件，无需授权费用"
 
 [feature_languages]
-other = "支持 49 种语言"
+other = "支持 50 种语言"
 
 [feature_languages_desc]
 other = "服务全球多元化的会众"
@@ -446,7 +446,7 @@ other = "组织事工小组并跟踪志愿服务报名。"
 other = "全球语言支持"
 
 [demo_lang_subtitle]
-other = "ChurchCRM 由志愿者翻译为 49 种语言及地区版本，翻译质量随每个版本不断改进。"
+other = "ChurchCRM 由志愿者翻译为 50 种语言及地区版本，翻译质量随每个版本不断改进。"
 
 [demo_lang_missing]
 other = "没有您的语言？"
@@ -1325,7 +1325,7 @@ other = "<strong>希望掌控自己的数据</strong>——不受供应商绑定
 other = "<strong>倾向自行托管或简单托管</strong>——可部署在经济实惠的共享主机或自有服务器上。"
 
 [prod_fit_4]
-other = "<strong>使用多种语言工作</strong>——受益于 49 种语言的社区翻译。"
+other = "<strong>使用多种语言工作</strong>——受益于 50 种语言的社区翻译。"
 
 [prod_fit_intro]
 other = "ChurchCRM 最适合这样的教会："
@@ -1364,10 +1364,10 @@ other = "自助签到亭现已支持所有小组类型——查经班、青年�
 other = "适用于所有小组的签到亭"
 
 [prod_pf_lang_body]
-other = "由社区贡献的 49 种语言翻译，支持浏览器自动检测、按用户覆盖语言设置，以及按地区分组以快速找到你的语言。"
+other = "由社区贡献的 50 种语言翻译，支持浏览器自动检测、按用户覆盖语言设置，以及按地区分组以快速找到你的语言。"
 
 [prod_pf_lang_title]
-other = "49 种语言"
+other = "50 种语言"
 
 [prod_pf_maps_body]
 other = "通过 OpenStreetMap 提供的交互式地图——无需 Google 账号、无需 API 密钥、无需付费。内置 Nominatim 地理编码。每次安装后即可立即使用。"
@@ -1409,13 +1409,13 @@ other = "试用在线演示"
 other = "截图展示"
 
 [prod_wf_events_body]
-other = "创建并管理活动，记录礼拜与项目的出席情况，并使用自助签到亭。适用于主日学、查经班、青年小组等。"
+other = "创建并管理活动，记录礼拜与项目的出席情况，并使用自助签到亭。适用于主日学、查经班、青年小组等。每项活动可从教会的场所清单中指定地点和房间。"
 
 [prod_wf_events_title]
 other = "规划活动并记录出席"
 
 [prod_wf_giving_body]
-other = "管理奉献、存款和认捐，并生成财务报告。"
+other = "管理奉献、存款和认捐，并生成财务报告。教会开启后，会友可在会友门户中认献，并查看自己的奉献记录和奉献报表。"
 
 [prod_wf_giving_title]
 other = "跟踪奉献与财务"
@@ -1427,7 +1427,7 @@ other = "追踪小组、查经班、委员会、志愿者与事工团队。管�
 other = "组织小组与事工"
 
 [prod_wf_people_body]
-other = "维护一个统一、可搜索的会员和家庭名录。记录联系方式、备注、牧养关怀记录与照片。可按姓名、地址或电话号码搜索。"
+other = "维护一个统一、可搜索的会员和家庭名录。记录联系方式、备注、牧养关怀记录与照片。可按姓名、地址或电话号码搜索。可从电子表格导入记录（先预览），并合并重复资料。"
 
 [prod_wf_people_title]
 other = "管理你的会众与家庭"
@@ -1466,7 +1466,7 @@ other = "免费，无需订阅。"
 other = "社区打造的翻译。自动检测。按用户选择语言。"
 
 [prod_why_lang_title]
-other = "49 种语言。"
+other = "50 种语言。"
 
 [prod_workflows_eyebrow]
 other = "常见工作流程"
@@ -1738,3 +1738,6 @@ other = "比起浏览界面，更想看实际操作？"
 
 [shots_workflows_link]
 other = "观看工作流程（英文）"
+
+[footer_languages]
+other = "语言"

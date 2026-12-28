@@ -37,7 +37,7 @@ faqs:
     a: >-
       La plupart des questions sur Discord reçoivent une réponse en quelques heures. [Discord](https://discord.gg/tuWyFzj3Nj) · [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) · [Signaler les vulnérabilités en privé via GitHub Security Advisories](https://github.com/ChurchCRM/CRM/security/advisories/new). Seule la dernière version est prise en charge. Les correctifs de sécurité sont livrés dans de nouvelles versions. Les anciennes versions restent accessibles sans correctif ni rétroportage.
   - q: "Qu'est-ce qui a changé dans ChurchCRM 7.x ?"
-    a: "La principale nouveauté est une interface entièrement repensée (Tabler/Bootstrap 5), le mode sombre, un système de plugins, des cartes via OpenStreetMap sans clé d'API et la prise en charge de 49 langues."
+    a: "La principale nouveauté est une interface entièrement repensée (Tabler/Bootstrap 5), le mode sombre, un système de plugins, des cartes via OpenStreetMap sans clé d'API et la prise en charge de 50 langues."
 
   - q: "Ai-je besoin d'une clé API Google Maps ?"
     a: "Non. Les cartes utilisent OpenStreetMap et Leaflet — aucune clé API n'est nécessaire."

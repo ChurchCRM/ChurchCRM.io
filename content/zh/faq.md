@@ -37,7 +37,7 @@ faqs:
     a: >-
       Discord 上的大多数问题会在几小时内得到回复。 [Discord](https://discord.gg/tuWyFzj3Nj) · [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) · [通过 GitHub Security Advisories 私下报告漏洞](https://github.com/ChurchCRM/CRM/security/advisories/new). 仅支持最新版本。安全修复随新版本发布。旧版本仍可获取，但不会收到补丁或回移修复。
   - q: "ChurchCRM 7.x 有哪些变化？"
-    a: "最大的变化是全面重新设计的界面（Tabler/Bootstrap 5），包括深色模式、插件系统、无需 API 密钥的 OpenStreetMap 地图，以及支持 49 种语言。"
+    a: "最大的变化是全面重新设计的界面（Tabler/Bootstrap 5），包括深色模式、插件系统、无需 API 密钥的 OpenStreetMap 地图，以及支持 50 种语言。"
 
   - q: "我需要 Google Maps API 密钥吗？"
     a: "不需要。地图使用 OpenStreetMap 和 Leaflet，无需任何 API 密钥。"

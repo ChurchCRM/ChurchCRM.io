@@ -16,9 +16,9 @@ ChurchCRM est un logiciel gratuit et open source de gestion d'église, créé pa
 
 **Slogan** (77 caractères, pour les champs limités) : Logiciel gratuit et open source de gestion d'église, créé par des églises et des bénévoles
 
-**En une ligne :** Logiciel gratuit et open source de gestion d'église, créé par une communauté d'églises et de bénévoles, en 49 langues.
+**En une ligne :** Logiciel gratuit et open source de gestion d'église, créé par une communauté d'églises et de bénévoles, en 50 langues.
 
-**Description courte :** ChurchCRM est un logiciel gratuit et open source de gestion d'église, créé par une communauté d'églises et de bénévoles. Il garde au même endroit les personnes et les familles, les groupes, les événements et la présence, les dons et le suivi financier, les bénévoles et les rapports, pour que les responsables d'église passent plus de temps avec les personnes et moins de temps à administrer. Il fonctionne sur votre propre hébergement en 49 langues, et le logiciel lui-même ne coûte rien. Essayez la démo en direct dans votre navigateur, sans inscription et sans rien installer.
+**Description courte :** ChurchCRM est un logiciel gratuit et open source de gestion d'église, créé par une communauté d'églises et de bénévoles. Il garde au même endroit les personnes et les familles, les groupes, les événements et la présence, les dons et le suivi financier, les bénévoles et les rapports, pour que les responsables d'église passent plus de temps avec les personnes et moins de temps à administrer. Il fonctionne sur votre propre hébergement en 50 langues, et le logiciel lui-même ne coûte rien. Essayez la démo en direct dans votre navigateur, sans inscription et sans rien installer.
 
 **Description longue :** ChurchCRM aide les églises à organiser les personnes et les familles, les groupes, les événements, la présence, les dons, les bénévoles et les rapports au même endroit. Il est gratuit sous licence MIT, sans coût de licence à aucune taille et sans frais par membre, et il est créé et maintenu par des bénévoles et les églises qui l'utilisent.
 
@@ -26,7 +26,7 @@ Parce qu'une église installe ChurchCRM sur son propre hébergement, les donnée
 
 Les membres disposent d'un libre-service via le Portail des membres, en se connectant avec un code envoyé par e-mail ou une clé d'accès au lieu d'un mot de passe. Les bénévoles peuvent aussi y accepter, refuser et trouver des remplaçants pour leurs services du dimanche, pour qu'un coordinateur n'ait pas à courir après les réponses dans un groupe de discussion. Les dons et les finances sont suivis en profondeur, y compris les engagements, les dépôts et les relevés de fin d'année ; ChurchCRM suit les dons et ne traite pas les dons en ligne.
 
-ChurchCRM s'adapte aux téléphones et aux tablettes, fonctionne en 49 langues et est prêt pour les églises du monde entier.
+ChurchCRM s'adapte aux téléphones et aux tablettes, fonctionne en 50 langues et est prêt pour les églises du monde entier.
 
 ## Les faits
 

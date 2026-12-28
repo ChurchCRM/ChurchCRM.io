@@ -1,0 +1,22 @@
+---
+title: "Bezplatný software pro sbory v češtině | ChurchCRM"
+description: "Bezplatný open source software pro členy, skupiny, docházku a dary. ChurchCRM je přeložen do češtiny."
+h1: "Bezplatný software pro správu sboru v češtině"
+lead: "Mějte údaje o svém sboru na jednom místě. Bez licenčních poplatků a předplatného."
+people_h: "Členové a rodiny"
+people_b: "Veďte evidenci členů, rodin a návštěvníků."
+groups_h: "Skupiny a docházka"
+groups_b: "Spravujte skupiny, nedělní školu, akce a docházku."
+giving_h: "Dary"
+giving_b: "Zaznamenávejte dary a přísliby a vytvářejte přehledy."
+run_h: "Jak ho používat"
+run_b: "Software je zdarma. Potřebujete webhosting, který může být placený; někteří poskytovatelé ho nainstalují jedním kliknutím. Průvodce instalací se spustí v jazyce vašeho prohlížeče."
+demo: "Vyzkoušet demo"
+install: "Nainstalovat ChurchCRM"
+note: "Demo a návod k instalaci jsou zatím v angličtině."
+appendSiteTitle: false
+pageLang: "cs"
+pageLocale: "cs_CZ"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

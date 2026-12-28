@@ -1,0 +1,22 @@
+---
+title: "Program falas për kisha në shqip | ChurchCRM"
+description: "Program falas me kod të hapur për anëtarët, grupet, pjesëmarrjen dhe dhurimet. ChurchCRM është përkthyer në shqip."
+h1: "Program falas për administrimin e kishës në shqip"
+lead: "Mbajini të dhënat e kongregacionit në një vend. Pa tarifë licence dhe pa abonim."
+people_h: "Anëtarët dhe familjet"
+people_b: "Mbani regjistra për anëtarët, familjet dhe vizitorët."
+groups_h: "Grupet dhe pjesëmarrja"
+groups_b: "Menaxhoni grupet, shkollën e së dielës, aktivitetet dhe pjesëmarrjen."
+giving_h: "Dhurimet"
+giving_b: "Regjistroni dhurimet dhe premtimet dhe nxirrni raporte."
+run_h: "Si ta përdorni"
+run_b: "Programi është falas. Ju duhet hosting në internet, i cili mund të kushtojë; disa ofrues e instalojnë me një klikim. Ndihmësi i instalimit hapet në gjuhën e shfletuesit tuaj."
+demo: "Provoni demonstrimin"
+install: "Instaloni ChurchCRM"
+note: "Demonstrimi dhe udhëzuesi i instalimit janë aktualisht në anglisht."
+appendSiteTitle: false
+pageLang: "sq"
+pageLocale: "sq_AL"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

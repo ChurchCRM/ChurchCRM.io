@@ -1,0 +1,22 @@
+---
+title: "Besplatan program za crkve na hrvatskom | ChurchCRM"
+description: "Besplatan softver otvorenog koda za članove, grupe, prisutnost i darove. ChurchCRM je preveden na hrvatski."
+h1: "Besplatan program za upravljanje crkvom na hrvatskom"
+lead: "Držite podatke svoje zajednice na jednom mjestu. Bez licence i bez pretplate."
+people_h: "Članovi i obitelji"
+people_b: "Vodite evidenciju članova, obitelji i posjetitelja."
+groups_h: "Grupe i prisutnost"
+groups_b: "Upravljajte grupama, vjeronaukom, događajima i prisutnošću."
+giving_h: "Darovi"
+giving_b: "Bilježite darove i obećanja te izrađujte izvještaje."
+run_h: "Kako ga koristiti"
+run_b: "Softver je besplatan. Potreban vam je web hosting, koji se može plaćati; neki pružatelji instaliraju ga jednim klikom. Čarobnjak za postavljanje pokreće se na jeziku vašeg preglednika."
+demo: "Isprobajte demo"
+install: "Instalirajte ChurchCRM"
+note: "Demo i upute za instalaciju trenutačno su na engleskom."
+appendSiteTitle: false
+pageLang: "hr"
+pageLocale: "hr_HR"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

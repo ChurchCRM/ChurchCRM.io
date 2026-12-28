@@ -6,7 +6,7 @@ lastmod: "2026-12-19"
 keywords: "ChurchCRM 托管, 部署 ChurchCRM, Softaculous, PikaPods, RepoCloud, Weeny Cloud, 非营利免费托管, Docker"
 ---
 
-ChurchCRM 是免费的开源软件（MIT 许可证）。下载和使用都不花钱，提供 49 种语言，用于管理您的人员、家庭、小组、活动、出勤、奉献和财务。
+ChurchCRM 是免费的开源软件（MIT 许可证）。下载和使用都不花钱，提供 50 种语言，用于管理您的人员、家庭、小组、活动、出勤、奉献和财务。
 
 您的教会需要一个让它运行的地方。这个地方通常每月花费几美元。本页列出各种选择，从最简单的开始。
 

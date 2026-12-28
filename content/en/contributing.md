@@ -50,7 +50,7 @@ Improve explanations, examples, and screenshots in the [documentation repository
 
 ### Translate
 
-1. Pick a language from the 49 locales in the [CRM repository](https://github.com/ChurchCRM/CRM)
+1. Pick a language from the 50 locales in the [CRM repository](https://github.com/ChurchCRM/CRM)
 2. Translate or improve the strings in that locale's files
 3. Open a pull request with your changes
 

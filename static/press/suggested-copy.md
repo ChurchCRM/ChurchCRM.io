@@ -8,11 +8,11 @@ Free, open-source church management software built by churches and volunteers
 
 ## One line
 
-Free, open-source church management software, built by a community of churches and volunteers, in 49 languages.
+Free, open-source church management software, built by a community of churches and volunteers, in 50 languages.
 
 ## Short description
 
-ChurchCRM is free, open-source church management software, built by a community of churches and volunteers. It keeps people and families, groups, events and attendance, giving and financial tracking, volunteers, and reports in one place, so church leaders spend more time with people and less time managing the church. It runs on your own hosting in 49 languages, and the software itself costs nothing. Try the live demo in your browser, no signup and nothing to install.
+ChurchCRM is free, open-source church management software, built by a community of churches and volunteers. It keeps people and families, groups, events and attendance, giving and financial tracking, volunteers, and reports in one place, so church leaders spend more time with people and less time managing the church. It runs on your own hosting in 50 languages, and the software itself costs nothing. Try the live demo in your browser, no signup and nothing to install.
 
 ## Longer description
 
@@ -22,7 +22,7 @@ Because a church installs ChurchCRM on its own hosting, member data stays under 
 
 Members get self-service through the Member Portal, signing in with an emailed code or passkey instead of a password. Volunteers can accept, decline, and find substitutes for their Sunday assignments there too, so a coordinator is not chasing replies in a group text. Giving and finances are tracked in depth, including pledges, deposits, and year-end statements; ChurchCRM tracks giving and does not process online donations.
 
-ChurchCRM is responsive on phones and tablets, runs in 49 languages, and is ready for churches around the world.
+ChurchCRM is responsive on phones and tablets, runs in 50 languages, and is ready for churches around the world.
 
 ## Quick fields
 
@@ -30,7 +30,7 @@ ChurchCRM is responsive on phones and tablets, runs in 49 languages, and is read
 - Free trial: Yes. The live demo is the free trial: https://churchcrm.io/demo.html
 - Deployment: Self-hosted, with one-click and managed install options
 - System requirements: A web server with PHP and MySQL or MariaDB (MariaDB 10.11 or MySQL 8.4 and above fully supported). Docker available.
-- Languages: 49
+- Languages: 50
 - Founded: 2014
 - Category: Church Management
 - License: MIT

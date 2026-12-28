@@ -1,0 +1,15 @@
+{{ define "main" }}
+<section class="ed-container" style="padding-block: clamp(56px,8vw,120px) clamp(32px,4vw,48px)">
+    <div class="ed-narrow">
+        <h1 class="ed-display" style="font-size:clamp(32px,4.6vw,56px)">ChurchCRM in your language</h1>
+        <p class="ed-lead" style="max-width:640px">ChurchCRM is free, open-source church management software. Pick your language. The app also includes the regional settings listed under each one.</p>
+    </div>
+</section>
+<section class="ed-container ed-section ed-section--flush-top">
+    <ul class="ed-list ed-list--lg">
+        {{- range hugo.Data.app_languages }}
+        <li style="display:block;padding:18px 0"><a href="{{ .path }}" style="display:block"><span class="ed-list-label" style="display:block"><bdi lang="{{ .code }}">{{ .name }}</bdi></span></a><span class="ed-meta" style="display:block">{{ delimit .variants ", " }}</span></li>
+        {{- end }}
+    </ul>
+</section>
+{{ end }}

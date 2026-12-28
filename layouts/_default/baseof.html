@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="{{ .Language.Lang }}" dir="{{ cond (in (slice "ar") .Language.Lang) "rtl" "ltr" }}">
+{{- $lang := .Params.pageLang | default .Language.Lang }}
+<html lang="{{ $lang }}" dir="{{ cond (in (slice "ar" "he") $lang) "rtl" "ltr" }}">
 <head>
     {{- partial "head" . -}}
 </head>

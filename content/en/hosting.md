@@ -6,7 +6,7 @@ lastmod: "2026-12-21"
 keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, Installatron, PikaPods, RepoCloud, Weeny Cloud, free nonprofit hosting, Docker"
 ---
 
-ChurchCRM is free, open-source software (MIT license). It costs nothing to download or use, in 49 languages, for your people, families, groups, events, attendance, and giving and financial tracking.
+ChurchCRM is free, open-source software (MIT license). It costs nothing to download or use, in 50 languages, for your people, families, groups, events, attendance, and giving and financial tracking.
 
 What your church needs is a place for it to run. That place usually costs a few dollars a month. This page lists the choices, easiest first.
 

@@ -1,0 +1,22 @@
+---
+title: "Phần mềm quản lý hội thánh miễn phí tiếng Việt | ChurchCRM"
+description: "Phần mềm mã nguồn mở miễn phí quản lý tín hữu, nhóm, điểm danh và dâng hiến. ChurchCRM đã được dịch sang tiếng Việt."
+h1: "Phần mềm quản lý hội thánh và giáo xứ miễn phí"
+lead: "Lưu thông tin hội thánh ở một nơi. Không phí bản quyền, không phí thuê bao."
+people_h: "Tín hữu và gia đình"
+people_b: "Lưu hồ sơ tín hữu, gia đình và khách thăm."
+groups_h: "Nhóm và điểm danh"
+groups_b: "Quản lý các nhóm, lớp Trường Chúa Nhật, sự kiện và điểm danh."
+giving_h: "Dâng hiến"
+giving_b: "Ghi nhận dâng hiến và cam kết, lập báo cáo."
+run_h: "Cách sử dụng"
+run_b: "Phần mềm miễn phí. Bạn cần dịch vụ lưu trữ web, có thể mất phí; một số nhà cung cấp cài đặt chỉ với một cú nhấp. Trình hướng dẫn thiết lập mở bằng ngôn ngữ trình duyệt của bạn."
+demo: "Dùng thử bản demo"
+install: "Cài đặt ChurchCRM"
+note: "Bản demo và hướng dẫn cài đặt hiện bằng tiếng Anh."
+appendSiteTitle: false
+pageLang: "vi"
+pageLocale: "vi_VN"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

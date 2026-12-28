@@ -18,7 +18,20 @@
     {{- if ge $page.Sitemap.Priority 0.0 }}
     <priority>{{ $page.Sitemap.Priority }}</priority>
     {{- end }}
-    {{- if $page.IsTranslated }}
+    {{- if $page.Params.pageLang }}
+    {{- range $page.CurrentSection.RegularPages }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Params.pageLang }}"
+                href="{{ .Permalink }}"
+                />
+    {{- end }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="x-default"
+                href="{{ $loc }}"
+                />
+    {{- else if $page.IsTranslated }}
     {{- $xDefault := $loc }}
     {{- range $page.AllTranslations }}{{ if eq .Language.Lang "en" }}{{ $xDefault = strings.TrimSuffix "index.html" .Permalink }}{{ end }}{{ end }}
     {{- range $page.Translations }}

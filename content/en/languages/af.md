@@ -1,0 +1,22 @@
+---
+title: "Gratis kerksagteware in Afrikaans | ChurchCRM"
+description: "Gratis, oopbron-sagteware om lidmate, groepe, bywoning en offergawes te bestuur. ChurchCRM is in Afrikaans vertaal."
+h1: "Gratis kerkbestuursagteware in Afrikaans"
+lead: "Hou jou gemeente se inligting op een plek. Geen lisensiegeld en geen intekening nie."
+people_h: "Lidmate en gesinne"
+people_b: "Hou rekords van lidmate, gesinne en besoekers."
+groups_h: "Groepe en bywoning"
+groups_b: "Bestuur groepe, Sondagskoolklasse, geleenthede en bywoning."
+giving_h: "Offergawes"
+giving_b: "Teken skenkings en beloftes aan en trek verslae."
+run_h: "Hoe om dit te gebruik"
+run_b: "Die sagteware is gratis. Jy het webhuisvesting nodig, wat geld kan kos; sommige gashere installeer dit met een kliek. Die opstelassistent begin in jou blaaier se taal."
+demo: "Probeer die demo"
+install: "Installeer ChurchCRM"
+note: "Die demo en die installasiegids is tans in Engels."
+appendSiteTitle: false
+pageLang: "af"
+pageLocale: "af_ZA"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

@@ -1,0 +1,22 @@
+---
+title: "Software gratuito per chiese in italiano | ChurchCRM"
+description: "Software libero e gratuito per membri, gruppi, presenze e offerte. ChurchCRM è tradotto in italiano."
+h1: "Gestionale gratuito per la chiesa in italiano"
+lead: "Tieni i dati della tua comunità in un unico posto. Nessun costo di licenza e nessun abbonamento."
+people_h: "Membri e famiglie"
+people_b: "Gestisci le schede di membri, famiglie e visitatori."
+groups_h: "Gruppi e presenze"
+groups_b: "Gestisci gruppi, scuola domenicale, eventi e presenze."
+giving_h: "Offerte"
+giving_b: "Registra offerte e impegni e crea report."
+run_h: "Come usarlo"
+run_b: "Il software è gratuito. Serve un hosting web, che può avere un costo; alcuni provider lo installano con un clic. La procedura di configurazione si avvia nella lingua del tuo browser."
+demo: "Prova la demo"
+install: "Installa ChurchCRM"
+note: "La demo e la guida di installazione sono per ora in inglese."
+appendSiteTitle: false
+pageLang: "it"
+pageLocale: "it_IT"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

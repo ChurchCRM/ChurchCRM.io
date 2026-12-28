@@ -1,0 +1,22 @@
+---
+title: "Ilmainen seurakuntaohjelmisto suomeksi | ChurchCRM"
+description: "Ilmainen avoimen lähdekoodin ohjelmisto jäsenille, ryhmille, osallistumiselle ja lahjoituksille. ChurchCRM on käännetty suomeksi."
+h1: "Ilmainen seurakunnan hallintaohjelmisto suomeksi"
+lead: "Pidä seurakunnan tiedot yhdessä paikassa. Ei lisenssimaksuja eikä tilausta."
+people_h: "Jäsenet ja perheet"
+people_b: "Pidä kirjaa jäsenistä, perheistä ja vierailijoista."
+groups_h: "Ryhmät ja osallistuminen"
+groups_b: "Hallitse ryhmiä, pyhäkoulua, tapahtumia ja osallistumista."
+giving_h: "Lahjoitukset"
+giving_b: "Kirjaa lahjoitukset ja lupaukset ja tee raportteja."
+run_h: "Näin otat sen käyttöön"
+run_b: "Ohjelmisto on ilmainen. Tarvitset verkkohotellin, joka voi maksaa; jotkin palveluntarjoajat asentavat sen yhdellä napsautuksella. Asennusvelho käynnistyy selaimesi kielellä."
+demo: "Kokeile demoa"
+install: "Asenna ChurchCRM"
+note: "Demo ja asennusohje ovat toistaiseksi englanniksi."
+appendSiteTitle: false
+pageLang: "fi"
+pageLocale: "fi_FI"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

@@ -1,0 +1,22 @@
+---
+title: "Tasuta koguduse tarkvara eesti keeles | ChurchCRM"
+description: "Tasuta avatud lähtekoodiga tarkvara liikmete, gruppide, osaluse ja annetuste haldamiseks. ChurchCRM on tõlgitud eesti keelde."
+h1: "Tasuta koguduse haldamise tarkvara eesti keeles"
+lead: "Hoidke koguduse andmed ühes kohas. Litsentsitasu ega kuumaksu pole."
+people_h: "Liikmed ja pered"
+people_b: "Pidage liikmete, perede ja külaliste arvestust."
+groups_h: "Grupid ja osalus"
+groups_b: "Hallake gruppe, pühapäevakooli, üritusi ja osalust."
+giving_h: "Annetused"
+giving_b: "Märkige üles annetused ja lubadused ning koostage aruandeid."
+run_h: "Kuidas kasutada"
+run_b: "Tarkvara on tasuta. Vajate veebimajutust, mis võib maksta; mõni pakkuja paigaldab selle ühe klõpsuga. Seadistusviisard avaneb teie brauseri keeles."
+demo: "Proovige demot"
+install: "Paigaldage ChurchCRM"
+note: "Demo ja paigaldusjuhend on praegu inglise keeles."
+appendSiteTitle: false
+pageLang: "et"
+pageLocale: "et_EE"
+date: "2026-12-27"
+lastmod: "2026-12-27"
+---

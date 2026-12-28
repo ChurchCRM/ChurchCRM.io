@@ -16,9 +16,9 @@ ChurchCRM ist eine kostenlose, quelloffene Gemeindesoftware, gebaut von Gemeinde
 
 **Slogan** (77 Zeichen, für begrenzte Felder): Kostenlose, quelloffene Gemeindesoftware, gebaut von Gemeinden und Ehrenamtlichen
 
-**Eine Zeile:** Kostenlose, quelloffene Gemeindesoftware, gebaut von einer Gemeinschaft aus Gemeinden und Ehrenamtlichen, in 49 Sprachen.
+**Eine Zeile:** Kostenlose, quelloffene Gemeindesoftware, gebaut von einer Gemeinschaft aus Gemeinden und Ehrenamtlichen, in 50 Sprachen.
 
-**Kurzbeschreibung:** ChurchCRM ist eine kostenlose, quelloffene Gemeindesoftware, gebaut von einer Gemeinschaft aus Gemeinden und Ehrenamtlichen. Sie hält Menschen und Familien, Gruppen, Veranstaltungen und Anwesenheit, Spenden und Finanzübersicht, Ehrenamtliche und Berichte an einem Ort, damit Gemeindeleitungen mehr Zeit mit Menschen verbringen und weniger Zeit mit Verwaltung. Sie läuft auf Ihrem eigenen Hosting in 49 Sprachen, und die Software selbst kostet nichts. Probieren Sie die Live-Demo in Ihrem Browser, ohne Anmeldung und ohne Installation.
+**Kurzbeschreibung:** ChurchCRM ist eine kostenlose, quelloffene Gemeindesoftware, gebaut von einer Gemeinschaft aus Gemeinden und Ehrenamtlichen. Sie hält Menschen und Familien, Gruppen, Veranstaltungen und Anwesenheit, Spenden und Finanzübersicht, Ehrenamtliche und Berichte an einem Ort, damit Gemeindeleitungen mehr Zeit mit Menschen verbringen und weniger Zeit mit Verwaltung. Sie läuft auf Ihrem eigenen Hosting in 50 Sprachen, und die Software selbst kostet nichts. Probieren Sie die Live-Demo in Ihrem Browser, ohne Anmeldung und ohne Installation.
 
 **Längere Beschreibung:** ChurchCRM hilft Gemeinden, Menschen und Familien, Gruppen, Veranstaltungen, Anwesenheit, Spenden, Ehrenamtliche und Berichte an einem Ort zu organisieren. Es ist unter der MIT-Lizenz kostenlos, ohne Lizenzkosten in jeder Größe und ohne Gebühren pro Mitglied, und es wird von Ehrenamtlichen und den Gemeinden, die es nutzen, gebaut und gepflegt.
 
@@ -26,7 +26,7 @@ Weil eine Gemeinde ChurchCRM auf ihrem eigenen Hosting installiert, bleiben ihre
 
 Mitglieder erhalten Selbstbedienung über das Mitgliederportal und melden sich mit einem per E-Mail gesendeten Code oder einem Passkey statt eines Passworts an. Ehrenamtliche können dort auch ihre Sonntagsdienste annehmen, ablehnen und Ersatz finden, sodass ein Koordinator nicht Antworten in einem Gruppenchat hinterherlaufen muss. Spenden und Finanzen werden ausführlich erfasst, einschließlich Zusagen, Einzahlungen und Jahresendbescheinigungen; ChurchCRM erfasst Spenden und verarbeitet keine Online-Spenden.
 
-ChurchCRM ist auf Telefonen und Tablets responsiv, läuft in 49 Sprachen und ist bereit für Gemeinden auf der ganzen Welt.
+ChurchCRM ist auf Telefonen und Tablets responsiv, läuft in 50 Sprachen und ist bereit für Gemeinden auf der ganzen Welt.
 
 ## Fakten
 
