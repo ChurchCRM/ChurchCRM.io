@@ -108,7 +108,8 @@ ChurchCRM.io/
 - Site UI strings are in `i18n/*.toml`; translate keys there for each language (use the `i18n/{lang}.toml` files).
 - Content pages live in `content/{lang}/` — copy `content/en/` into a new language folder and translate.
 - `hugo.toml` already includes the configured languages and `uglyURLs = true` to preserve `.html` URLs for SEO.
-- To add a language: update `hugo.toml` languages section, add an `i18n/{lang}.toml`, and create `content/{lang}/`.
+- A language without a full translation has one landing page, `content/en/languages/<code>.md`, listed in `data/app_languages.json`. Add both when the app gains a language.
+- To add a full site language: update `hugo.toml` languages section, add an `i18n/{lang}.toml`, and create `content/{lang}/`.
 
 ## Build & Deployment
 
