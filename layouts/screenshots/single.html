@@ -90,7 +90,7 @@
 {{- range $manifest }}{{ $files = merge $files (dict .relativePath true) }}{{ end -}}
 {{- $featured := dict -}}
 {{- $featuredVideos := dict -}}
-{{- range site.Data.screenshots.groups -}}
+{{- range hugo.Data.screenshots.groups -}}
   {{- range .items }}{{ $featured = merge $featured (dict .name true) }}{{ end -}}
   {{- range .videos }}{{ $featuredVideos = merge $featuredVideos (dict .name true) }}{{ end -}}
 {{- end -}}
@@ -99,7 +99,7 @@
 <div class="ed-shot-bar">
     <div class="ed-container ed-shot-bar-inner">
         <nav class="ed-shot-nav" aria-label="{{ i18n "shots_area_aria" }}">
-            {{- range site.Data.screenshots.groups }}
+            {{- range hugo.Data.screenshots.groups }}
             <a href="#{{ .key }}">{{ i18n (printf "shots_group_%s" .key) }}</a>
             {{- end }}
         </nav>
@@ -119,7 +119,7 @@
 </div>
 
 <!-- ============ ONE SECTION PER KIND OF VISITOR ============ -->
-{{- range $gi, $group := site.Data.screenshots.groups }}
+{{- range $gi, $group := hugo.Data.screenshots.groups }}
 <section id="{{ $group.key }}" class="ed-container ed-section ed-shot-section">
     <h2 class="ed-h2">{{ i18n (printf "shots_group_%s" $group.key) }}</h2>
     <p class="ed-body" style="margin-block:12px 28px;max-width:640px">{{ i18n (printf "shots_group_%s_lead" $group.key) }}</p>

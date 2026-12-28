@@ -3,11 +3,12 @@ locale = "en-us"
 title = "ChurchCRM - Free CRM Solution for Churches"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
-disableDefaultLanguageRedirect = true
+disableDefaultSiteRedirect = true
 uglyURLs = true
 enableRobotsTXT = true
-cleanDestinationDir = true
-disableKinds = []
+
+[build.cleanDestinationDir]
+  enable = true
 
 # No /page/1/ redirect stub: its canonical ends in index.html.
 [pagination]

@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  HUGO_VERSION: "0.165.0"
+  HUGO_VERSION: "0.173.2"
   # sha256 of the .deb, from hugo_${HUGO_VERSION}_checksums.txt on the release page. Update with HUGO_VERSION.
-  HUGO_DEB_SHA256: "b4fab4477743c0f1fcfe85072a71156d78f97e4724f0d8bb3b1b1ff2f53ce3ac"
+  HUGO_DEB_SHA256: "4d0bbdb7f0ba1a5909964089bd7b610e351005e9a153034be3be644cba34c9c6"
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 permissions:
@@ -48,7 +48,7 @@ jobs:
         run: npm ci --no-audit --no-fund
 
       - name: Build production site
-        run: hugo --minify
+        run: hugo --minify --printPathWarnings --panicOnWarning
 
       - name: Validate canonical URLs, hreflang, sitemap, and redirects
         run: node scripts/check-url-normalization.mjs

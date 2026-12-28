@@ -1,6 +1,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-{{- $pageDescription := .Params.description | default .Description | default .Site.Params.description -}}
+{{- $pageDescription := .Description | default .Site.Params.description -}}
 <meta name="description" content="{{ $pageDescription }}">
 <meta name="keywords" content="{{ .Keywords | default .Site.Params.keywords }}">
 {{- $noindex := or (eq .Kind "taxonomy") .Params.noindex -}}
@@ -10,7 +10,7 @@
 {{- else -}}
 <meta name="robots" content="index, follow">
 {{- end -}}
-{{- $pageTitle := .Params.title | default .Title | default .Site.Title -}}
+{{- $pageTitle := .Title | default .Site.Title -}}
 {{- $appendSiteTitle := .Params.appendSiteTitle | default true -}}
 {{- if and $appendSiteTitle (ne .Kind "home") (ne .Layout "install") (not (in $pageTitle .Site.Title)) -}}
     {{- $pageTitle = printf "%s | %s" $pageTitle .Site.Title -}}

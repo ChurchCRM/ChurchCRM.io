@@ -12,6 +12,10 @@ ChurchCRM.io is a multilingual Hugo site hosted on GitHub Pages. Preserve existi
 
 The implementation lives in `layouts/partials/head.html` and `layouts/sitemap.xml`. Reuse it instead of adding page-specific tags.
 
+## Language landing pages
+
+`content/en/languages/<code>.md` pages set `pageLang` and `pageLocale`. They are hreflang alternates of each other, not of the site's full translations, and each one's `x-default` is itself. When a language becomes a full site translation, remove its landing page and add an alias from the old URL.
+
 ## Adding or renaming content
 
 Before changing a path, check navigation, translations, inbound references, generated taxonomy pages, and `content/redirect-mapping.csv`.
