@@ -24,7 +24,7 @@
         <div class="ed-blog-main">
             <p class="ed-eyebrow">{{ $label }}</p>
             <h1 class="ed-h2">{{ .Title }}</h1>
-            {{ with .Params.description }}<p class="ed-lead">{{ . }}</p>{{ else }}<p class="ed-lead">{{ len .Pages }} {{ $phrase }} &ldquo;{{ .Title }}&rdquo;</p>{{ end }}
+            {{ with .Description }}<p class="ed-lead">{{ . }}</p>{{ else }}<p class="ed-lead">{{ len .Pages }} {{ $phrase }} &ldquo;{{ .Title }}&rdquo;</p>{{ end }}
 
             {{ if .Pages }}
             <ul class="ed-blog-list">

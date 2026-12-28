@@ -1,5 +1,5 @@
 {{- $rendered := false -}}
-{{- range site.Data.testimonials -}}
+{{- range hugo.Data.testimonials -}}
     {{- $permission := .permission | default dict -}}
     {{- $source := strings.TrimSpace (.source_ref | default "") -}}
     {{- $record := strings.TrimSpace ($permission.record_ref | default "") -}}

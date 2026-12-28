@@ -40,7 +40,7 @@
     </p>
 </article>
 
-{{- $articleDescription := .Params.description | default .Description | default .Summary -}}
+{{- $articleDescription := .Description | default .Summary -}}
 {{- $articleAuthor := .Params.author | default "ChurchCRM" -}}
 {{- $articleSchema := dict
     "@context" "https://schema.org"

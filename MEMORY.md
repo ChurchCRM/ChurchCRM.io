@@ -116,7 +116,7 @@ Historical feature examples are not current capability evidence. Verify voluntee
 
 ## Performance and Builds
 
-- Hugo version: 0.165.0 (set in deploy.yml)
+- Hugo version: 0.173.2 (set in ci.yml and deploy.yml)
 - Build command: `hugo --minify`
 - Validation scripts:
   - `node scripts/check-url-normalization.mjs` — no trailing index.html
