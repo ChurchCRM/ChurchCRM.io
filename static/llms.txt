@@ -98,6 +98,7 @@ Congregation records are stored on the church’s installation. ChurchCRM does n
 - [Live demo](https://churchcrm.io/demo.html): Softaculous creates a private, temporary instance for each visitor. Full administrator access lets you explore every feature and core workflow with realistic sample data from 60+ families and 230+ people
 - [Languages](https://churchcrm.io/languages/): a page for each language the software is translated into, with its regional settings
 - [Install](https://churchcrm.io/install.html): choose an installation path
+- [Docker](https://churchcrm.io/docker.html): what Docker is in plain words, benefits and tradeoffs, and two paths: a confirmed Docker hosting provider (PikaPods, with Elestio coming soon; US and EU regions, plus Elestio's wider regions) or your own server with the official `churchcrm/crm` image
 - [Hosting](https://churchcrm.io/hosting.html): the places ChurchCRM can run, from one-click services to your own server
 - [Product overview video](https://www.youtube.com/watch?v=2JS45nGundY): Get Your Church Organized
 - [Church management software](https://churchcrm.io/church-management-software/): what the software covers

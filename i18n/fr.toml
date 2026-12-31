@@ -1741,3 +1741,9 @@ other = "Voir les parcours en vidéo (en anglais)"
 
 [footer_languages]
 other = "Langues"
+
+[docker_faq_title]
+other = "Questions que se posent les églises sur Docker"
+
+[install_docker_cta]
+other = "Voir la page Docker"

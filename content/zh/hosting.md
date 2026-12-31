@@ -2,7 +2,7 @@
 title: "在哪里托管 ChurchCRM"
 description: "用简单的话说明 ChurchCRM 可以运行的地方：试用演示、一键安装、让服务商为您设置、非营利教会的免费托管，或者您自己的服务器。"
 date: "2026-12-06"
-lastmod: "2026-12-19"
+lastmod: "2026-12-28"
 keywords: "ChurchCRM 托管, 部署 ChurchCRM, Softaculous, PikaPods, RepoCloud, Weeny Cloud, 非营利免费托管, Docker"
 ---
 
@@ -86,7 +86,7 @@ PikaPods 负责运行方面的事情：更新在到达您的副本之前会先�
 
 ChurchCRM 发布官方 Docker 软件包，我们记录的设置方式是受支持的、为真实教会运行 ChurchCRM 的方式。
 
-您提供一些设置，Docker 就会根据这些设置为您创建数据库。 [Docker 指南](https://docs.churchcrm.io/installation/docker) 介绍了设置方法。
+您提供一些设置，Docker 就会根据这些设置为您创建数据库。 [Docker 指南](https://docs.churchcrm.io/installation/docker) 介绍了设置方法。 我们的 [Docker 页面](/zh/docker.html) 用通俗的话解释 Docker，并按区域比较托管服务商与自行运行的方式。
 
 ### 您自己的服务器
 

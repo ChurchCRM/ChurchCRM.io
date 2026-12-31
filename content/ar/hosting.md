@@ -2,7 +2,7 @@
 title: "أين تستضيف ChurchCRM"
 description: "الأماكن التي يمكن أن يعمل فيها ChurchCRM، بكلمات بسيطة: جرّب العرض التجريبي، ثبّت بنقرة واحدة، دع خدمة تُعدّه لك، استضافة مجانية للكنائس غير الربحية، أو خادمك الخاص."
 date: "2026-12-06"
-lastmod: "2026-12-19"
+lastmod: "2026-12-28"
 keywords: "استضافة ChurchCRM, نشر ChurchCRM, Softaculous, PikaPods, RepoCloud, Weeny Cloud, استضافة مجانية لغير الربحية, Docker"
 ---
 
@@ -86,7 +86,7 @@ ChurchCRM برنامج مجاني ومفتوح المصدر (ترخيص MIT). ل
 
 ينشر ChurchCRM حزمة Docker رسمية، والإعداد الذي نوثّقه هو طريقة مدعومة لتشغيل ChurchCRM لكنيسة حقيقية.
 
-تقدّم بعض الإعدادات، وينشئ Docker قاعدة البيانات نيابة عنك من تلك الإعدادات. يغطي [دليل Docker](https://docs.churchcrm.io/installation/docker) الإعداد.
+تقدّم بعض الإعدادات، وينشئ Docker قاعدة البيانات نيابة عنك من تلك الإعدادات. يغطي [دليل Docker](https://docs.churchcrm.io/installation/docker) الإعداد. تشرح [صفحة Docker](/ar/docker.html) لدينا Docker بكلمات واضحة، وتقارن مزودي الاستضافة بحسب المنطقة مع التشغيل بأنفسكم.
 
 ### خادمك الخاص
 

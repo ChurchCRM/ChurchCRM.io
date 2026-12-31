@@ -2,7 +2,7 @@
 title: "Where to Host ChurchCRM"
 description: "The places that can run ChurchCRM, in plain words: try the demo, install in one click, have a service set it up for you, free hosting for nonprofit churches, or run your own server."
 date: "2026-12-06"
-lastmod: "2026-12-21"
+lastmod: "2026-12-28"
 keywords: "ChurchCRM hosting, deploy ChurchCRM, Softaculous, Installatron, PikaPods, RepoCloud, Weeny Cloud, free nonprofit hosting, Docker"
 ---
 
@@ -22,7 +22,7 @@ If your church has no technical staff, start with PikaPods or, if you already pa
 | RepoCloud | Your own server, with the install done for you | See RepoCloud for current pricing | You |
 | Weeny Cloud | A one-click deploy on a small server of your own, with a short setup to finish | US$8 a month for the 4 GB plan | You |
 | InterServer | Verified nonprofit churches in the United States | Free hosting account; a domain name is separate | InterServer |
-| Docker | Churches with someone who can look after a server | The cost of your server | You |
+| [Docker](/docker.html) | Churches with someone who can look after a server | The cost of your server | You |
 | Your own server (VPS) | Full control over the setup | The cost of your server | You |
 
 ---
@@ -93,7 +93,7 @@ The free offer covers the hosting account. A domain name is separate if your chu
 
 ChurchCRM publishes an official Docker package, and the setup we document is a supported way to run ChurchCRM for a real church.
 
-You provide a few settings, and Docker creates the database for you from those settings. The [Docker guide](https://docs.churchcrm.io/installation/docker) covers the setup.
+You provide a few settings, and Docker creates the database for you from those settings. The [Docker guide](https://docs.churchcrm.io/installation/docker) covers the setup. Our [Docker page](/docker.html) explains Docker in plain words and compares hosting providers by region with running it yourself.
 
 ### Your own server
 

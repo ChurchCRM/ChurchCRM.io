@@ -1741,3 +1741,9 @@ other = "观看工作流程（英文）"
 
 [footer_languages]
 other = "语言"
+
+[docker_faq_title]
+other = "教会常问的 Docker 问题"
+
+[install_docker_cta]
+other = "查看 Docker 页面"
