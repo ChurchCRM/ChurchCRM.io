@@ -22,7 +22,13 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', '{{ .Site.Params.googleAnalyticsID }}');
+{{- $pageLanguage := .Params.pageLang | default .Language.Lang }}
+{{- $contentGroup := index (dict "en" "English" "es" "Spanish" "pt" "Portuguese" "zh" "Chinese" "fr" "French" "ru" "Russian" "de" "German" "ar" "Arabic") .Language.Lang }}
+{{- if eq .Section "languages" }}
+  {{- $contentGroup = "Language Selector" }}
+  {{- with where hugo.Data.app_languages "code" (.Params.pageLang | default "") }}{{ $contentGroup = (index . 0).english }}{{ end }}
+{{- end }}
+  gtag('config', '{{ .Site.Params.googleAnalyticsID }}', { content_group: '{{ $contentGroup }}', page_language: '{{ $pageLanguage }}' });
 </script>
 
 <title>{{ $pageTitle }}</title>
@@ -222,12 +228,14 @@
 </script>
 {{- end }}
 
-{{ if .Params.pageLang -}}
-<!-- Language landing pages are alternates of each other; none is English, so x-default is the page itself -->
+{{ if eq .Section "languages" -}}
+<!-- The /languages/ hub and its pages are alternates of each other; the English hub is x-default -->
+{{ $hub := "languages/" | absURL -}}
+<link rel="alternate" hreflang="en" href="{{ $hub }}" />
 {{ range .CurrentSection.RegularPages -}}
 <link rel="alternate" hreflang="{{ .Params.pageLang }}" href="{{ .Permalink }}" />
 {{ end -}}
-<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
+<link rel="alternate" hreflang="x-default" href="{{ $hub }}" />
 {{ else -}}
 <!-- Alternate language links for SEO -->
 {{ range .AllTranslations -}}

@@ -110,3 +110,9 @@ npm run test:e2e
 ```
 
 Browser tests should inspect `window.dataLayer`; the inline `gtag()` wrapper overwrites pre-navigation stubs. Local tests validate classification and data-layer pushes, not receipt inside the GA4 property. Property-level verification requires GA4 Realtime or DebugView access.
+
+## Language
+
+- `select_language`: a click in the header language menu or the `/languages/` list (links with `hreflang`). Parameters: `selected_language`, `source_page`.
+- Every event carries `content_group` (GA4 built-in) and `page_language`, set in `layouts/partials/head.html`.
+- `page_language`, `selected_language` and `source_page` show in reports only once registered in GA4 as event-scoped custom dimensions.
