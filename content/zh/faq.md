@@ -11,7 +11,7 @@ faqs:
 
   - q: "我需要自己的服务器吗？还是可以将 ChurchCRM 安装在本地计算机上？"
     a: >-
-      您可以自行托管 ChurchCRM，或选择独立托管服务商。项目不提供托管服务。费用取决于服务商和方案，已有兼容账户可能无需额外付费。容量取决于会众规模、使用情况、配置和托管资源。 系统要求：<https://docs.churchcrm.io/installation/system-requirements>。 如需安装在本地计算机上，请使用 Docker：<https://docs.churchcrm.io/installation/docker>
+      您可以自行托管 ChurchCRM，或选择独立托管服务商。项目不提供托管服务。费用取决于服务商和方案，已有兼容账户可能无需额外付费。容量取决于会众规模、使用情况、配置和托管资源。 系统要求：<https://docs.churchcrm.io/installation/system-requirements>。 对于共享主机，请使用 Softaculous：<https://docs.churchcrm.io/installation/softaculous>。对于 VPS，Docker Compose 是标准方案：<https://docs.churchcrm.io/installation/docker>
 
   - q: "安装前可以在哪里体验 ChurchCRM？"
     a: >-
