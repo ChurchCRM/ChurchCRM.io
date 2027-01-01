@@ -11,7 +11,7 @@ faqs:
 
   - q: "¿Necesito mi propio servidor, o puedo instalar ChurchCRM en mi computadora local?"
     a: >-
-      Puedes alojar ChurchCRM por tu cuenta o elegir un proveedor independiente. El proyecto no ofrece alojamiento administrado. El costo depende del proveedor y el plan, y una cuenta compatible existente puede evitar gastos adicionales. La capacidad depende del tamaño de la congregación, el uso, la configuración y los recursos del alojamiento. requisitos del sistema: <https://docs.churchcrm.io/installation/system-requirements>. Para instalarlo en una computadora local, usa Docker: <https://docs.churchcrm.io/installation/docker>
+      Puedes alojar ChurchCRM por tu cuenta o elegir un proveedor independiente. El proyecto no ofrece alojamiento administrado. El costo depende del proveedor y el plan, y una cuenta compatible existente puede evitar gastos adicionales. La capacidad depende del tamaño de la congregación, el uso, la configuración y los recursos del alojamiento. requisitos del sistema: <https://docs.churchcrm.io/installation/system-requirements>. Para alojamiento compartido, usa Softaculous: <https://docs.churchcrm.io/installation/softaculous>. Para un VPS, Docker Compose es la vía estándar: <https://docs.churchcrm.io/installation/docker>
 
   - q: "¿Dónde puedo probar ChurchCRM antes de instalarlo?"
     a: >-

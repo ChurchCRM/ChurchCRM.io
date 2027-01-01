@@ -11,7 +11,7 @@ faqs:
 
   - q: "Brauche ich einen eigenen Server, oder kann ich ChurchCRM auf meinem lokalen Computer installieren?"
     a: >-
-      Sie betreiben ChurchCRM selbst oder wählen einen unabhängigen Hosting-Anbieter. Das Projekt bietet kein Managed Hosting an. Die Kosten hängen von Anbieter und Tarif ab. Ein vorhandenes kompatibles Hosting-Konto kann ohne Zusatzkosten genutzt werden. Die Kapazität hängt von Gemeindegröße, Nutzung, Konfiguration und Hosting-Ressourcen ab. Systemanforderungen: <https://docs.churchcrm.io/installation/system-requirements>. Für die Installation auf einem lokalen Computer nutzen Sie Docker: <https://docs.churchcrm.io/installation/docker>
+      Sie betreiben ChurchCRM selbst oder wählen einen unabhängigen Hosting-Anbieter. Das Projekt bietet kein Managed Hosting an. Die Kosten hängen von Anbieter und Tarif ab. Ein vorhandenes kompatibles Hosting-Konto kann ohne Zusatzkosten genutzt werden. Die Kapazität hängt von Gemeindegröße, Nutzung, Konfiguration und Hosting-Ressourcen ab. Systemanforderungen: <https://docs.churchcrm.io/installation/system-requirements>. Für Shared Hosting nutzen Sie Softaculous: <https://docs.churchcrm.io/installation/softaculous>. Für einen VPS ist Docker Compose der Standardweg: <https://docs.churchcrm.io/installation/docker>
 
   - q: "Wo kann ich ChurchCRM vor der Installation testen?"
     a: >-
