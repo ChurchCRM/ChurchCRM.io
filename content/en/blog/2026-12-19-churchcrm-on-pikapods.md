@@ -1,6 +1,7 @@
 ---
 title: "ChurchCRM in one click: a guide to running your church's software on PikaPods"
 date: 2026-12-19
+lastmod: "2027-01-02"
 draft: false
 description: "ChurchCRM on PikaPods: a one-click hosted home for your church's member records, giving, groups and check-ins, ready in under a minute, with updates handled and no server to look after."
 summary: "PikaPods runs ChurchCRM for you: start in under a minute, sign in, add your families, and let the platform handle updates while backups can run nightly to storage your church controls."
@@ -34,7 +35,7 @@ Three things are worth knowing up front:
 ## Starting, step by step
 
 **1. Open the ChurchCRM page on PikaPods.**
-Go to https://www.pikapods.com/apps/churchcrm and choose "Run ChurchCRM". Creating an account takes an email address and a password. PikaPods starts you with a $5 welcome credit, so the first stretch costs nothing while you look around.
+Start from our [install page](https://churchcrm.io/install.html?utm_source=blog&utm_medium=referral) and choose the PikaPods route, then choose "Run ChurchCRM". Creating an account takes an email address and a password. PikaPods starts you with a $5 welcome credit, so the first stretch costs nothing while you look around.
 
 **2. Create your pod.**
 Pick the region closest to your church, US or EU. The starting size is fine for most congregations; a pod can grow later if your church does. PikaPods pricing is hourly with no subscription, starting at $2.35 a month, and you can stop a pod at any time.
@@ -87,6 +88,6 @@ Export your files and database, and go. That option is written into how ChurchCR
 
 If your church has been waiting because installation felt like an IT project, the wait is over. One click on PikaPods, a pod ready in under a minute, updates handled, nightly backups available to storage you control, a flat hosting cost from $2.35 a month, and your church's data still entirely your church's.
 
-Start here: https://www.pikapods.com/apps/churchcrm
+Start here: https://churchcrm.io/install.html?utm_source=blog&utm_medium=referral
 
 Or look first: the free demo at https://churchcrm.io/demo.html shows ChurchCRM running with sample data, no sign-up needed.
