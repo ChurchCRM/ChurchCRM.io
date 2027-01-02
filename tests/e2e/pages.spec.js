@@ -174,6 +174,54 @@ test('both Start Demo buttons send a single launch event with their location', a
   ]);
 });
 
+test('Install Docker card sends docker_click and onward docs link sends docs_click', async ({ page }) => {
+  await page.route('https://www.googletagmanager.com/**', (route) => route.abort());
+  await page.goto('/install.html', { waitUntil: 'domcontentloaded' });
+
+  const dockerCard = page.locator('a[data-ga-location="install_method"][href*="docker.html"]');
+  await expect(dockerCard).toHaveCount(1);
+  await dockerCard.evaluate((a) => a.addEventListener('click', (event) => event.preventDefault()));
+  await dockerCard.click();
+
+  const installEvents = await page.evaluate(() =>
+    window.dataLayer
+      .filter((event) => event[0] === 'event' && event[1] === 'docker_click')
+      .map((event) => ({
+        name: event[1],
+        cta_location: event[2]?.cta_location,
+        page_path: event[2]?.page_path,
+        link_url: event[2]?.link_url,
+      }))
+  );
+  expect(installEvents).toHaveLength(1);
+  expect(installEvents[0].cta_location).toBe('install_method');
+  expect(installEvents[0].page_path).toBe('/install.html');
+  expect(installEvents[0].link_url).toMatch(/\/docker\.html$/);
+
+  await page.goto('/docker.html', { waitUntil: 'domcontentloaded' });
+  const docsLink = page.locator('article a[href^="https://docs.churchcrm.io/installation/docker"]').first();
+  await expect(docsLink).toBeVisible();
+  await docsLink.evaluate((a) => a.addEventListener('click', (event) => event.preventDefault()));
+  await docsLink.click();
+
+  const docsEvents = await page.evaluate(() =>
+    window.dataLayer
+      .filter((event) => event[0] === 'event' && event[1] === 'docs_click')
+      .map((event) => ({
+        name: event[1],
+        cta_location: event[2]?.cta_location,
+        page_path: event[2]?.page_path,
+        link_url: event[2]?.link_url,
+      }))
+  );
+  expect(docsEvents).toHaveLength(1);
+  expect(docsEvents[0].cta_location).toBe('page_content');
+  expect(docsEvents[0].page_path).toBe('/docker.html');
+  expect(docsEvents[0].link_url).toContain('https://docs.churchcrm.io/installation/docker');
+  expect(docsEvents[0].link_url).toContain('utm_source=churchcrm_io');
+  expect(docsEvents[0].link_url).toContain('utm_content=page_content');
+});
+
 test.describe('link-in-bio landing pages', () => {
   for (const network of ['instagram', 'facebook', 'linkedin', 'x']) {
     test(`/${network}.html tags network on view and CTA clicks`, async ({ page }) => {
