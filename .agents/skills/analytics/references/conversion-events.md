@@ -9,6 +9,7 @@ All events include `link_url`, trimmed `link_text`, `cta_location`, and `page_pa
 | `demo_click` | Any-language `/demo.html` link |
 | `demo_launch` | Softaculous `/demos` link |
 | `install_click` | Any-language `/install.html` link |
+| `docker_click` | Any-language `/docker.html` link |
 | `learn_click` | Product-page or `#features` link; also includes `learn_type` |
 | `docs_click` | Link to `docs.churchcrm.io` |
 | `github_release_click` | CRM GitHub releases link; evaluated before the general GitHub rule |
@@ -37,6 +38,10 @@ Fired when an HTTP(S) link to `softaculous.com/demos` or a path beneath it is cl
 ### `install_click`
 
 Fired when a link to `/install.html` (any language) is clicked. Matches `/install\.html(?:[?#]|$)/`.
+
+### `docker_click`
+
+Fired when a link to `/docker.html` (any language) is clicked, such as the Docker card on `/install.html` (`cta_location: "install_method"`) or links from `/hosting.html`. Matches `/docker\.html(?:[?#]|$)/`. Onward links from the Docker landing page to `docs.churchcrm.io` continue to fire `docs_click`.
 
 ### `learn_click`
 
@@ -82,6 +87,7 @@ On social link-in-bio pages (`/instagram`, `/facebook`, `/linkedin`, `/x`) a `li
 | `link_in_bio` | Explicit — CTAs on the social link-in-bio pages |
 | `demo_hero` | Explicit — the Start Demo button in the demo page hero |
 | `demo_experience` | Explicit — the Start Demo button in the demo page experience section |
+| `install_method` | Explicit — installation method cards on `/install.html` (including the Docker card) |
 | `navbar` | Auto-detected — link is inside a `<nav>` element |
 | `footer` | Auto-detected — link is inside a `<footer>` element |
 | `page_content` | Default — everything else (gallery cards, in-page CTAs, install/demo page buttons, etc.) |

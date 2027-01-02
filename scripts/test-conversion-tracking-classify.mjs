@@ -61,10 +61,13 @@ const mustMatch = [
   ["/es/demo.html", "demo_click"],
   ["/install.html", "install_click"],
   ["/de/install.html", "install_click"],
+  ["/docker.html", "docker_click"],
+  ["/de/docker.html", "docker_click"],
   ["/church-management-software/", "learn_click"],
   ["/#features", "learn_click"],
   ["https://docs.churchcrm.io", "docs_click"],
   ["https://docs.churchcrm.io/installation/softaculous", "docs_click"],
+  ["https://docs.churchcrm.io/installation/docker", "docs_click"],
   ["https://github.com/ChurchCRM/CRM", "github_click"],
   ["https://github.com/ChurchCRM/CRM/issues", "github_click"],
   ["https://github.com/ChurchCRM/CRM/discussions", "github_click"],
@@ -79,6 +82,7 @@ const mustNotMatch = [
   "/about.html",
   "https://www.facebook.com/getChurchCRM",
   "mailto:info@churchcrm.io",
+  "https://hub.docker.com/r/churchcrm/crm",
 ];
 
 let failures = 0;
@@ -92,6 +96,26 @@ for (const location of ["demo_hero", "demo_experience"]) {
     failures++;
   }
 }
+
+const installPage = readFileSync(path.join(PUBLIC_DIR, "install.html"), "utf8");
+const installDockerLinks = [...installPage.matchAll(/<a\s[^>]*>/g)]
+  .filter(([tag]) => /\bdata-ga-location=["']?install_method(?=["'\s>])/.test(tag))
+  .map(([tag]) => tag.match(/\bhref=["']?([^"'\s>]+)/)?.[1])
+  .filter((href) => classify(href)?.event === "docker_click");
+if (installDockerLinks.length !== 1) {
+  console.log(`FAIL: expected one docker_click link at install_method on /install.html, got ${installDockerLinks.length}`);
+  failures++;
+}
+
+const dockerPage = readFileSync(path.join(PUBLIC_DIR, "docker.html"), "utf8");
+const dockerDocsLinks = [...dockerPage.matchAll(/<a\s[^>]*>/g)]
+  .map(([tag]) => tag.match(/\bhref=["']?([^"'\s>]+)/)?.[1])
+  .filter((href) => href === "https://docs.churchcrm.io/installation/docker" && classify(href)?.event === "docs_click");
+if (dockerDocsLinks.length === 0) {
+  console.log("FAIL: expected onward docs_click link to https://docs.churchcrm.io/installation/docker on /docker.html");
+  failures++;
+}
+
 for (const [href, expected] of mustMatch) {
   const result = classify(href);
   if (!result || result.event !== expected) {

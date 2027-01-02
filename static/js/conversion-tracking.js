@@ -28,6 +28,9 @@
     if (/\/install\.html(?:[?#]|$)/.test(href)) {
       return { event: "install_click" };
     }
+    if (/\/docker\.html(?:[?#]|$)/.test(href)) {
+      return { event: "docker_click" };
+    }
     if (/\/church-management-software\/?(?:[?#]|$)/.test(href)) {
       return { event: "learn_click", params: { learn_type: "product_page" } };
     }
