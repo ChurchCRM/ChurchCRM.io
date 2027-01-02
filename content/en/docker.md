@@ -2,7 +2,7 @@
 title: "ChurchCRM on Docker: Easy Install, Benefits and Hosting Providers"
 description: "Run ChurchCRM with Docker the easy way. Plain-words guide to what Docker is, the benefits and tradeoffs, and two paths: a confirmed hosting provider or your own server."
 date: "2026-12-28"
-lastmod: "2026-12-28"
+lastmod: "2027-01-02"
 layout: docker
 keywords: "ChurchCRM Docker, church management software Docker, Docker Compose church software, self-hosted church software, PikaPods, Elestio, ChurchCRM hosting"
 faqs:
@@ -61,7 +61,7 @@ You do not need to know how the box is built. The ChurchCRM team publishes the o
 | --- | --- | --- |
 | Best for | Churches without technical staff | Churches with someone comfortable running a server |
 | Who sets up Docker | The provider | You |
-| Updates and backups | The provider's job (see each provider below) | Your job |
+| Updates and backups | The provider handles updates; on PikaPods, your church connects its storage and enables backups (see each provider below) | Your job |
 | Where to start | [Providers below](#provider) | [Own-server steps](#own-server) |
 
 <h2 id="provider">Path 1: use a Docker hosting provider</h2>

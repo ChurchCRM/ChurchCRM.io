@@ -2,7 +2,7 @@
 title: "ChurchCRM avec Docker : installation facile, avantages et hébergeurs"
 description: "Exécutez ChurchCRM avec Docker simplement. Guide en mots clairs : ce qu'est Docker, avantages et inconvénients, et deux voies : un hébergeur confirmé ou votre propre serveur."
 date: "2026-12-28"
-lastmod: "2026-12-28"
+lastmod: "2027-01-02"
 layout: docker
 keywords: "ChurchCRM Docker, logiciel de gestion d'église Docker, Docker Compose, logiciel d'église auto-hébergé, PikaPods, Elestio, hébergement ChurchCRM"
 faqs:
@@ -61,7 +61,7 @@ Vous n'avez pas besoin de savoir comment la boîte est fabriquée. L'équipe Chu
 | --- | --- | --- |
 | Idéal pour | Les églises sans personnel technique | Les églises avec quelqu'un à l'aise avec un serveur |
 | Qui configure Docker | L'hébergeur | Vous |
-| Mises à jour et sauvegardes | Le travail de l'hébergeur (voir chaque hébergeur ci-dessous) | Votre travail |
+| Mises à jour et sauvegardes | L'hébergeur gère les mises à jour ; sur PikaPods, votre église connecte son stockage et active les sauvegardes (voir chaque hébergeur ci-dessous) | Votre travail |
 | Par où commencer | [Hébergeurs ci-dessous](#provider) | [Étapes avec serveur propre](#own-server) |
 
 <h2 id="provider">Voie 1 : passer par un hébergeur Docker</h2>
