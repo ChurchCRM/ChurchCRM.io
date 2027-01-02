@@ -2,7 +2,7 @@
 title: "使用 Docker 运行 ChurchCRM：轻松安装、优势与托管服务商"
 description: "用 Docker 轻松运行 ChurchCRM。通俗指南：Docker 是什么、优势与取舍，以及两条路径：选择已确认的托管服务商，或使用您自己的服务器。"
 date: "2026-12-28"
-lastmod: "2026-12-28"
+lastmod: "2027-01-02"
 layout: docker
 keywords: "ChurchCRM Docker, 教会管理软件 Docker, Docker Compose, 自托管教会软件, PikaPods, Elestio, ChurchCRM 托管"
 faqs:
@@ -61,7 +61,7 @@ ChurchCRM 是免费的开源教会管理软件，Docker 是运行它最受欢迎
 | --- | --- | --- |
 | 最适合 | 没有技术人员的教会 | 有人熟悉服务器的教会 |
 | 谁来设置 Docker | 服务商 | 您 |
-| 更新与备份 | 服务商负责（见下方各服务商） | 您负责 |
+| 更新与备份 | 服务商负责更新；在 PikaPods 上，需要由教会连接自己的存储并开启备份（见下方各服务商） | 您负责 |
 | 从哪里开始 | [见下方服务商](#provider) | [自有服务器步骤](#own-server) |
 
 <h2 id="provider">路径 1：使用 Docker 托管服务商</h2>
